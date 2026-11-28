@@ -1,28 +1,30 @@
-import type { Ref } from "react";
+import { useState, type Ref } from "react";
 import { toItemRef } from "../../stores/compare";
 import type { MenuItem } from "../../types/venues";
-import { servingLabel } from "../../utils/macros";
 import { sectionOf } from "../../utils/menuQuery";
 import { FoodImage } from "../media/FoodImage";
 import { ItemActions } from "../items/ItemActions";
 import { Icon } from "../ui/icons";
+import { ShareBadge, SizePicker } from "./SizePicker";
 
 export function MenuCard({
-  item,
+  variants,
   restaurantName,
   restaurantSlug,
-  highlighted,
+  focusItemId,
   cardRef,
 }: {
-  item: MenuItem;
+  /** The dish's sizes; one item when it has no sizes. */
+  variants: MenuItem[];
   restaurantName: string;
   restaurantSlug: string;
-  highlighted: boolean;
+  focusItemId: string | null;
   cardRef?: Ref<HTMLLIElement>;
 }) {
-  const subline =
-    item.description ??
-    (servingLabel(item) ?? "");
+  const [picked, setPicked] = useState(() => variants.find((v) => v.id === focusItemId)?.id ?? variants[0].id);
+  const item = variants.find((v) => v.id === picked) ?? variants[0];
+  const highlighted = variants.some((v) => v.id === focusItemId);
+  const subline = [item.description, item.servingG != null ? `${item.servingG} g serving` : null].filter(Boolean).join(" · ");
 
   return (
     <li
@@ -36,13 +38,16 @@ export function MenuCard({
       <div className="flex flex-1 flex-col px-5 pt-1 pb-4">
         <h3 className="text-[17px] leading-snug font-bold text-gray-900">
           {item.name}
+          {variants.length === 1 && item.size && <span className="ml-1.5 text-sm font-medium text-gray-500">{item.size}</span>}
           {item.needsCheck && (
             <span className="ml-1 inline-flex translate-y-0.5 text-warn-ink" title="These numbers don't add up in the source data.">
               <Icon name="warning" className="h-4 w-4" title="Unverified values" />
             </span>
           )}
         </h3>
+        {item.shareable && <ShareBadge className="mt-1.5" />}
         {subline && <p className="mt-1 line-clamp-2 text-sm text-gray-500">{subline}</p>}
+        {variants.length > 1 && <SizePicker variants={variants} value={item.id} onChange={setPicked} className="mt-3" />}
 
         <div className="mt-auto pt-4" />
         <dl className="grid grid-cols-4 divide-x divide-gray-200 border-t border-gray-200 pt-3 text-center">

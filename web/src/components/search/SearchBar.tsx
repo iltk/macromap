@@ -228,7 +228,7 @@ export function SearchBar({ onSelectRestaurant, onSelectItem, onSelectPlace }: S
                 <>
                   <FoodImage src={opt.hit.imageUrl} alt={opt.hit.name} tintKey={opt.hit.restaurantSlug} variant="thumb" className="h-8 w-8 shrink-0 rounded-md" />
                   <span className="min-w-0 flex-1">
-                    <span className="block truncate text-sm text-gray-900">{opt.hit.name}</span>
+                    <span className="block truncate text-sm text-gray-900">{opt.hit.name}{opt.hit.size && ` (${opt.hit.size})`}</span>
                     <span className="block truncate text-xs text-gray-500">
                       {opt.hit.restaurantName}
                       {opt.hit.calories != null && ` · ${opt.hit.calories} kcal`}

@@ -79,6 +79,6 @@ public class SearchService {
 
     private static MenuItemHit toHit(MenuItem m) {
         return new MenuItemHit(m.getId(), m.getRestaurant().getId(), m.getRestaurant().getSlug(),
-                m.getRestaurant().getName(), m.getName(), m.getCalories(), m.getProtein(), m.getImageUrl());
+                m.getRestaurant().getName(), m.getName(), m.getSizeLabel(), m.getCalories(), m.getProtein(), m.getImageUrl());
     }
 }

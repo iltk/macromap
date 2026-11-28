@@ -69,6 +69,7 @@ export interface MenuItemHit {
   restaurantSlug: string;
   restaurantName: string;
   name: string;
+  size: string | null;
   calories: number | null;
   protein: number | null;
   imageUrl: string | null;

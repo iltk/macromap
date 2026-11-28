@@ -70,7 +70,7 @@ export function RestaurantsPage() {
                 <li key={d.id}>
                   <Link to={`/restaurants/${d.restaurantSlug}?item=${d.id}`} className="flex items-baseline justify-between gap-3 px-4 py-2.5 hover:bg-row-hover">
                     <span className="min-w-0 truncate text-sm">
-                      <span className="text-gray-900">{d.name}</span>
+                      <span className="text-gray-900">{d.name}{d.size && ` (${d.size})`}</span>
                       <span className="text-gray-500"> · {d.restaurantName}</span>
                     </span>
                     <span className="shrink-0 text-xs text-gray-600 tabular-nums">

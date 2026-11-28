@@ -126,7 +126,7 @@ class RestaurantControllerTest {
     void searchPassesQueryThrough() throws Exception {
         when(searchService.search("teen")).thenReturn(new SearchResponse(
                 List.of(),
-                List.of(new SearchResponse.MenuItemHit(UUID.randomUUID(), 1L, "aw", "A&W", "Teen Burger", 500, new BigDecimal("27"), null))));
+                List.of(new SearchResponse.MenuItemHit(UUID.randomUUID(), 1L, "aw", "A&W", "Teen Burger", null, 500, new BigDecimal("27"), null))));
 
         mvc.perform(get("/api/search").param("q", "teen"))
                 .andExpect(status().isOk())

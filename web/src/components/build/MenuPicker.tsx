@@ -12,6 +12,7 @@ import { DEFAULT_QUERY, menuSections, queryMenu } from "../../utils/menuQuery";
 import { EmptyState } from "../ui/EmptyState";
 import { QtyStepper } from "../ui/QtyStepper";
 import { TabBar } from "../ui/TabBar";
+import { ShareBadge } from "../menu/SizePicker";
 
 export function MenuPicker({ restaurant, restaurants, onChange }: { restaurant: RestaurantMenu; restaurants: RestaurantSummary[]; onChange: (slug: string | null) => void }) {
   const { plan } = useOrder();
@@ -77,6 +78,7 @@ export function MenuPicker({ restaurant, restaurants, onChange }: { restaurant: 
                     {m.needsCheck && <span className="ml-1 text-warn-ink" title="These numbers don't add up in the source data.">⚠</span>}
                   </p>
                   <p className="text-xs text-gray-500 tabular-nums">
+                    {m.shareable && <ShareBadge className="mr-1.5" />}
                     {servingLabel(m) && <>{servingLabel(m)} · </>}
                     {m.calories ?? "–"} cal · <span className="text-accent-ink">{m.protein ?? "–"} g protein</span>
                   </p>

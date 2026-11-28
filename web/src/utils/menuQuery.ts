@@ -55,3 +55,30 @@ export function queryMenu(menu: MenuItem[], q: MenuQuery) {
 
   return { items };
 }
+
+/** One dish and its sizes ("Fries": Small, Medium, Large), in menu order. */
+export interface Dish {
+  key: string;
+  variants: MenuItem[];
+}
+
+/**
+ * Groups the sizes of each dish (same name and section), at the place of its first size, even when the
+ * guide lists them apart. Items without a size, or a list sorted by numbers, stay one per row.
+ */
+export function groupDishes(items: MenuItem[], sort: MenuSort): Dish[] {
+  const dishes: Dish[] = [];
+  const bySizedName = new Map<string, Dish>();
+  for (const m of items) {
+    const key = `${sectionOf(m)}\u0000${m.name}`;
+    const dish = sort === "menu" && m.size ? bySizedName.get(key) : undefined;
+    if (dish) {
+      dish.variants.push(m);
+    } else {
+      const d = { key: m.id, variants: [m] };
+      dishes.push(d);
+      if (sort === "menu" && m.size) bySizedName.set(key, d);
+    }
+  }
+  return dishes;
+}

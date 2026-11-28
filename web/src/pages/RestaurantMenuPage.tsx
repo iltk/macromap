@@ -63,7 +63,7 @@ function MenuView({ restaurant }: { restaurant: RestaurantMenu }) {
   return (
     <>
       <header className="mt-4 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
-        <div className="flex items-start gap-4">
+        <div className="flex min-w-0 items-start gap-4">
           <RestaurantLogo name={restaurant.name} brandColor={restaurant.brandColor} category={restaurant.category} logoUrl={restaurant.logoUrl} size="lg" />
           <div>
             <h1 className="text-2xl font-bold text-gray-900">{restaurant.name}</h1>
@@ -71,9 +71,10 @@ function MenuView({ restaurant }: { restaurant: RestaurantMenu }) {
             <p className="mt-1 text-sm text-gray-500">
               {menu.length} menu items · {restaurant.locationCount} locations in Ontario
             </p>
+            <SourceNote restaurant={restaurant} />
           </div>
         </div>
-        <div className="flex gap-2">
+        <div className="flex shrink-0 gap-2">
           <Link to={`/?chain=${restaurant.slug}`} className={ui.btnPrimary}>
             <Icon name="place" className="h-4 w-4" />
             View on map
@@ -153,5 +154,22 @@ function MenuView({ restaurant }: { restaurant: RestaurantMenu }) {
         </div>
       )}
     </>
+  );
+}
+
+/** Where the numbers come from, so a 2021 guide or a third-party copy doesn't look as solid as this year's official one. */
+function SourceNote({ restaurant }: { restaurant: RestaurantMenu }) {
+  if (!restaurant.source) return null;
+  const year = restaurant.sourceDate ? Number(restaurant.sourceDate.slice(0, 4)) : null;
+  const old = year != null && new Date().getFullYear() - year >= 2;
+  return (
+    <p className="mt-1 text-xs text-gray-500">
+      Nutrition from {restaurant.source}
+      {(restaurant.thirdParty || old) && (
+        <span className="ml-1.5 rounded bg-warn-soft px-1.5 py-0.5 font-medium text-warn-ink">
+          {restaurant.thirdParty ? "Not the chain's own guide" : `From ${year}: the menu may have changed`}
+        </span>
+      )}
+    </p>
   );
 }

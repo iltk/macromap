@@ -1,11 +1,12 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { toItemRef } from "../../stores/compare";
 import type { MenuItem } from "../../types/venues";
 import { proteinDensity, servingLabel } from "../../utils/macros";
-import { sectionOf, type MenuSort } from "../../utils/menuQuery";
+import { groupDishes, sectionOf, type Dish, type MenuSort } from "../../utils/menuQuery";
 import { ItemActions } from "../items/ItemActions";
 import { FoodImage } from "../media/FoodImage";
 import { MenuCard } from "./MenuCard";
+import { ShareBadge, SizePicker } from "./SizePicker";
 import { Icon } from "../ui/icons";
 
 interface Props {
@@ -22,13 +23,14 @@ interface Props {
 
 function groupBySection(items: MenuItem[], sort: MenuSort) {
   if (sort !== "menu") return [{ title: null as string | null, items }];
-  const groups: { title: string | null; items: MenuItem[] }[] = [];
+  // one group per section, in the order sections first appear (some guides list a section once per size)
+  const groups = new Map<string, MenuItem[]>();
   for (const item of items) {
-    const last = groups[groups.length - 1];
-    if (last && last.title === sectionOf(item)) last.items.push(item);
-    else groups.push({ title: sectionOf(item), items: [item] });
+    const list = groups.get(sectionOf(item));
+    if (list) list.push(item);
+    else groups.set(sectionOf(item), [item]);
   }
-  return groups;
+  return [...groups].map(([title, list]) => ({ title: title as string | null, items: list }));
 }
 
 function Warning() {
@@ -54,27 +56,8 @@ export function MenuList({ items, sort, restaurantName, restaurantSlug, focusIte
           <section key={g.title ?? "all"}>
             {g.title && <h4 className="bg-gray-50 px-4 py-1.5 text-xs font-semibold text-gray-600">{g.title}</h4>}
             <ul className="divide-y divide-gray-200">
-              {g.items.map((m) => (
-                <li key={m.id} ref={refFor(m.id)} className={`flex gap-3 px-4 py-3 ${m.id === focusItemId ? "bg-accent-soft" : ""}`}>
-                  <FoodImage section={m.menuCategory} src={m.imageUrl} alt={m.name} tintKey={sectionOf(m)} variant="thumb" className="h-14 w-14 shrink-0 rounded-md border border-gray-200" />
-                  <div className="min-w-0 flex-1">
-                  <div className="flex items-baseline justify-between gap-3">
-                    <p className="text-sm font-medium text-gray-900">
-                      {m.name}
-                      {m.needsCheck && <Warning />}
-                    </p>
-                    <p className="shrink-0 text-sm text-gray-900 tabular-nums">{m.calories ?? "–"} cal</p>
-                  </div>
-                  <p className="mt-0.5 text-xs text-gray-600 tabular-nums">
-                    <span className="font-medium text-accent-ink">{m.protein ?? "–"} g protein</span> · {m.carbs ?? "–"} g carbs ·{" "}
-                    {m.fat ?? "–"} g fat
-                    {servingLabel(m) && <span className="text-gray-400"> · {servingLabel(m)}</span>}
-                  </p>
-                  <div className="mt-1.5 -ml-2">
-                    <ItemActions item={toItemRef(m, restaurantName, restaurantSlug)} />
-                  </div>
-                  </div>
-                </li>
+              {groupDishes(g.items, sort).map((d) => (
+                <CompactDish key={d.key} dish={d} restaurantName={restaurantName} restaurantSlug={restaurantSlug} focusItemId={focusItemId} itemRef={refFor} />
               ))}
             </ul>
           </section>
@@ -90,14 +73,14 @@ export function MenuList({ items, sort, restaurantName, restaurantSlug, focusIte
           <section key={g.title ?? "all"}>
             {g.title && <h3 className="mb-3 text-base font-semibold text-gray-900">{g.title}</h3>}
             <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {g.items.map((m) => (
+              {groupDishes(g.items, sort).map((d) => (
                 <MenuCard
-                  key={m.id}
-                  item={m}
+                  key={d.key}
+                  variants={d.variants}
                   restaurantName={restaurantName}
                   restaurantSlug={restaurantSlug}
-                  highlighted={m.id === focusItemId}
-                  cardRef={refFor(m.id)}
+                  focusItemId={focusItemId}
+                  cardRef={d.variants.map((v) => refFor(v.id)).find(Boolean)}
                 />
               ))}
             </ul>
@@ -157,6 +140,7 @@ export function MenuList({ items, sort, restaurantName, restaurantSlug, focusIte
                     <span className="block text-xs text-gray-500">
                       {servingLabel(m)}
                     </span>
+                    {m.shareable && <ShareBadge className="mt-0.5" />}
                     </span>
                     </span>
                   </td>
@@ -175,5 +159,48 @@ export function MenuList({ items, sort, restaurantName, restaurantSlug, focusIte
         ))}
       </table>
     </div>
+  );
+}
+
+function CompactDish({
+  dish,
+  restaurantName,
+  restaurantSlug,
+  focusItemId,
+  itemRef,
+}: {
+  dish: Dish;
+  restaurantName: string;
+  restaurantSlug: string;
+  focusItemId: string | null;
+  itemRef: (id: string) => ((el: HTMLElement | null) => void) | undefined;
+}) {
+  const { variants } = dish;
+  const [picked, setPicked] = useState(() => variants.find((v) => v.id === focusItemId)?.id ?? variants[0].id);
+  const m = variants.find((v) => v.id === picked) ?? variants[0];
+  const focused = variants.some((v) => v.id === focusItemId);
+  const extra = [variants.length === 1 ? m.size : null, m.servingG != null ? `${m.servingG} g` : null].filter(Boolean).join(" · ");
+  return (
+    <li ref={variants.map((v) => itemRef(v.id)).find(Boolean)} className={`flex gap-3 px-4 py-3 ${focused ? "bg-accent-soft" : ""}`}>
+      <FoodImage section={m.menuCategory} src={m.imageUrl} alt={m.name} tintKey={sectionOf(m)} variant="thumb" className="h-14 w-14 shrink-0 rounded-md border border-gray-200" />
+      <div className="min-w-0 flex-1">
+        <div className="flex items-baseline justify-between gap-3">
+          <p className="text-sm font-medium text-gray-900">
+            {m.name}
+            {m.needsCheck && <Warning />}
+          </p>
+          <p className="shrink-0 text-sm text-gray-900 tabular-nums">{m.calories ?? "–"} cal</p>
+        </div>
+        <p className="mt-0.5 text-xs text-gray-600 tabular-nums">
+          <span className="font-medium text-accent-ink">{m.protein ?? "–"} g protein</span> · {m.carbs ?? "–"} g carbs · {m.fat ?? "–"} g fat
+          {extra && <span className="text-gray-400"> · {extra}</span>}
+        </p>
+        {m.shareable && <ShareBadge className="mt-1" />}
+        {variants.length > 1 && <SizePicker variants={variants} value={m.id} onChange={setPicked} className="mt-1.5" />}
+        <div className="mt-1.5 -ml-2">
+          <ItemActions item={toItemRef(m, restaurantName, restaurantSlug)} />
+        </div>
+      </div>
+    </li>
   );
 }
