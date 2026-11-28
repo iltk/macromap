@@ -13,5 +13,8 @@ export function proteinDensity(item: Pick<MenuItem, "protein" | "calories">): nu
   return (item.protein / item.calories) * 100;
 }
 
-export const needsCheck = (item: Pick<MenuItem, "source">) =>
-  Boolean(item.source?.toLowerCase().includes("needs check"));
+/** "Large · 250 g", or null when the item has neither. */
+export function servingLabel(item: Pick<MenuItem, "size" | "servingG">): string | null {
+  const parts = [item.size, item.servingG != null ? `${item.servingG} g` : null].filter(Boolean);
+  return parts.length ? parts.join(" · ") : null;
+}

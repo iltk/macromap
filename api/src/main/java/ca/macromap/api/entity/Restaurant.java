@@ -1,5 +1,7 @@
 package ca.macromap.api.entity;
 
+import java.time.LocalDate;
+
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
@@ -7,8 +9,6 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
-import java.util.ArrayList;
-import java.util.List;
 
 @Entity
 @Table(name="restaurants")
@@ -43,11 +43,17 @@ public class Restaurant {
     @Column(name = "brand_color")
     private String brandColor;
 
-    @OneToMany(mappedBy = "restaurant", cascade = CascadeType.ALL, orphanRemoval = true)
-    private List<MenuItem> menuItems = new ArrayList<>();
+    /** The nutrition guide the menu comes from, e.g. "KFC Canada nutrition chart (PDF, Oct 2026)". */
+    @Column(name = "source")
+    private String source;
 
+    @Column(name = "source_date")
+    private LocalDate sourceDate;
 
-    // TODO: Add Synchronization Helpers
+    /** The guide is a copy from a third-party site, not the chain's own. */
+    @Column(name = "third_party", nullable = false)
+    private boolean thirdParty;
+
 
 
 

@@ -1,3 +1,4 @@
+import { servingLabel } from "../utils/macros";
 import { useSyncExternalStore } from "react";
 import type { MenuItem } from "../types/venues";
 import { createPersistentStore } from "../utils/storage";
@@ -28,7 +29,7 @@ export const toItemRef = (m: MenuItem, restaurantName: string, restaurantSlug: s
   name: m.name,
   restaurantName,
   restaurantSlug,
-  servingSize: m.servingSize,
+  servingSize: servingLabel(m),
   imageUrl: m.imageUrl,
   calories: m.calories,
   protein: m.protein,

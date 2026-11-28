@@ -37,7 +37,7 @@ class MenuItemSearchImpl implements MenuItemSearch {
             }
         }
         if (q.hasMacroFilter()) {
-            sql.append(" AND (m.source IS NULL OR LOWER(m.source) NOT LIKE '%needs check%')");
+            sql.append(" AND NOT m.needs_check");
             if (q.maxCalories() != null) {
                 params.add(q.maxCalories());
                 sql.append(" AND m.calories <= ?").append(params.size());
@@ -59,7 +59,7 @@ class MenuItemSearchImpl implements MenuItemSearch {
 
         return em.createQuery(
                         "SELECT m FROM MenuItem m JOIN FETCH m.restaurant WHERE m.id IN :ids "
-                                + "ORDER BY m.restaurant.name, m.menuCategory, m.name", MenuItem.class)
+                                + "ORDER BY m.restaurant.name, m.position", MenuItem.class)
                 .setParameter("ids", ids)
                 .getResultList();
     }

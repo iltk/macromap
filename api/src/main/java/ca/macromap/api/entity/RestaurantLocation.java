@@ -34,7 +34,7 @@ public class RestaurantLocation {
     @Column(name = "longitude", nullable = false,precision = 9, scale = 6)
     private BigDecimal longitude;
 
-    @Column(name="address",nullable = false)
+    @Column(name = "address")
     private String address;
 
     @Column(name = "osm_id", unique = true)

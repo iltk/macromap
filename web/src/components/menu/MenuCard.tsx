@@ -1,7 +1,7 @@
 import type { Ref } from "react";
 import { toItemRef } from "../../stores/compare";
 import type { MenuItem } from "../../types/venues";
-import { needsCheck } from "../../utils/macros";
+import { servingLabel } from "../../utils/macros";
 import { sectionOf } from "../../utils/menuQuery";
 import { FoodImage } from "../media/FoodImage";
 import { ItemActions } from "../items/ItemActions";
@@ -22,7 +22,7 @@ export function MenuCard({
 }) {
   const subline =
     item.description ??
-    (item.servingSize ? `${item.servingSize} serving` : "");
+    (servingLabel(item) ?? "");
 
   return (
     <li
@@ -36,7 +36,7 @@ export function MenuCard({
       <div className="flex flex-1 flex-col px-5 pt-1 pb-4">
         <h3 className="text-[17px] leading-snug font-bold text-gray-900">
           {item.name}
-          {needsCheck(item) && (
+          {item.needsCheck && (
             <span className="ml-1 inline-flex translate-y-0.5 text-warn-ink" title="These numbers don't add up in the source data.">
               <Icon name="warning" className="h-4 w-4" title="Unverified values" />
             </span>

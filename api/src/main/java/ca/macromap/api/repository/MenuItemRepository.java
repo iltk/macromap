@@ -11,9 +11,6 @@ import java.util.UUID;
 @Repository
 public interface MenuItemRepository extends JpaRepository<MenuItem, UUID>, MenuItemSearch {
 
-    List<MenuItem> findByRestaurantIdOrderByMenuCategoryAscNameAsc(Long restaurantId);
-
-    @Query("SELECT m FROM MenuItem m JOIN FETCH m.restaurant ORDER BY m.restaurant.name, m.menuCategory, m.name")
-    List<MenuItem> findAllWithRestaurant();
+    List<MenuItem> findByRestaurantIdOrderByPositionAsc(Long restaurantId);
 
 }

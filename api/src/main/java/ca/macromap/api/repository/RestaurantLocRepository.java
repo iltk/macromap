@@ -26,9 +26,6 @@ public interface RestaurantLocRepository extends JpaRepository<RestaurantLocatio
 
     long countByRestaurantId(Long restaurantId);
 
-    @Query("SELECT rl FROM RestaurantLocation rl JOIN FETCH rl.restaurant")
-    List<RestaurantLocation> findAllWithRestaurant();
-
     /**
      * The nearest {@code perChain} locations of each chain within {@code meters} of the point, closest first.
      * ST_DWithin uses the GiST index on geog; distances are on a sphere, like the old haversine code.

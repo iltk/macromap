@@ -7,7 +7,7 @@ import { ui } from "../ui/styles";
 import { addToPlan, setPlanQty, useOrder } from "../../stores/order";
 import { toItemRef } from "../../stores/compare";
 import type { RestaurantMenu, RestaurantSummary } from "../../types/venues";
-import { needsCheck } from "../../utils/macros";
+import { servingLabel } from "../../utils/macros";
 import { DEFAULT_QUERY, menuSections, queryMenu } from "../../utils/menuQuery";
 import { EmptyState } from "../ui/EmptyState";
 import { QtyStepper } from "../ui/QtyStepper";
@@ -74,9 +74,10 @@ export function MenuPicker({ restaurant, restaurants, onChange }: { restaurant: 
                 <div className="min-w-0 flex-1">
                   <p className="text-sm leading-snug font-medium text-gray-900">
                     {m.name}
-                    {needsCheck(m) && <span className="ml-1 text-warn-ink" title="These numbers don't add up in the source data.">⚠</span>}
+                    {m.needsCheck && <span className="ml-1 text-warn-ink" title="These numbers don't add up in the source data.">⚠</span>}
                   </p>
                   <p className="text-xs text-gray-500 tabular-nums">
+                    {servingLabel(m) && <>{servingLabel(m)} · </>}
                     {m.calories ?? "–"} cal · <span className="text-accent-ink">{m.protein ?? "–"} g protein</span>
                   </p>
                 </div>

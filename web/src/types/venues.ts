@@ -21,15 +21,19 @@ export interface MenuItem {
   /** Short description for menu cards; null when not entered. */
   description: string | null;
   menuCategory: string | null;
-  servingSize: string | null;
+  /** "Small", "Large", 12" … when the dish comes in sizes. */
+  size: string | null;
+  servingG: number | null;
   calories: number | null;
   protein: number | null;
   carbs: number | null;
   fat: number | null;
-  source: string | null;
+  /** The source's macros don't add up to its calories. */
+  needsCheck: boolean;
+  /** A whole pizza, platter or family pack: more than one person's serving. */
+  shareable: boolean;
   /** Photo URL or app path; null = show a placeholder. */
   imageUrl: string | null;
-  /** Allergen codes; null = unknown (no data), [] = verified none. */
 }
 
 /** GET /api/locations/{id} */
@@ -93,7 +97,6 @@ export interface RestaurantSummary {
   menuItemCount: number;
   lightestCalories: number | null;
   topProtein: number | null;
-  /** Items that fit the requested goal (or all items with full macros when no goal). */
 }
 
 /** GET /api/restaurants/{slug} */
@@ -106,6 +109,10 @@ export interface RestaurantMenu {
   brandColor: string | null;
   logoUrl: string | null;
   website: string | null;
+  /** The nutrition guide the menu comes from, its date, and whether it's a third-party copy. */
+  source: string | null;
+  sourceDate: string | null;
+  thirdParty: boolean;
   locationCount: number;
   menu: MenuItem[];
 }

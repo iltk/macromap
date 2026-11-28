@@ -43,7 +43,7 @@ public class SearchService {
         return restaurants.findAllSummaries()
                 .stream()
                 .filter(r -> r.locationCount() > 0)
-                .map(r -> new Scored<>(r, q.matchScore(r.name() + " " + r.category())))
+                .map(r -> new Scored<>(r, q.matchScore(r.name())))
                 .filter(s -> s.score() > 0)
                 .sorted(Comparator.comparingInt((Scored<RestaurantSummary> s) -> s.score()).reversed())
                 .limit(RESTAURANT_HITS)
@@ -67,7 +67,7 @@ public class SearchService {
 
     private static boolean passesMacroFilters(MenuItem m, SearchQuery q) {
         if (!q.hasMacroFilter()) return true;
-        if (m.hasUnverifiedNumbers()) return false; // a macro search promises numbers we trust
+        if (m.isNeedsCheck()) return false; // a macro search promises numbers we trust
         if (q.maxCalories() != null && (m.getCalories() == null || m.getCalories() > q.maxCalories())) return false;
         if (q.minProtein() != null && (m.getProtein() == null || m.getProtein().doubleValue() < q.minProtein())) return false;
         return q.maxCarbs() == null || (m.getCarbs() != null && m.getCarbs().doubleValue() <= q.maxCarbs());

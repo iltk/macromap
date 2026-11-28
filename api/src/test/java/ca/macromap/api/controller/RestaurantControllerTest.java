@@ -56,8 +56,8 @@ class RestaurantControllerTest {
 
     @Test
     void locationDetailsIncludesMenu() throws Exception {
-        MenuItemDto item = new MenuItemDto(UUID.randomUUID(), "Teen Burger", "Beef burger with bacon", "Burger", "250 g", 500,
-                new BigDecimal("27"), new BigDecimal("36"), new BigDecimal("30"), "test", "/images/menu/aw/teen.jpg");
+        MenuItemDto item = new MenuItemDto(UUID.randomUUID(), "Teen Burger", "Beef burger with bacon", "Burger", null, new BigDecimal("250"), 500,
+                new BigDecimal("27"), new BigDecimal("36"), new BigDecimal("30"), false, false, "/images/menu/aw/teen.jpg");
         when(service.getLocationDetails(LOC_ID)).thenReturn(new LocationDetails(
                 LOC_ID, 1L, "aw", "A&W", "restaurant", "#e36b0a", null, "https://web.aw.ca/", "85 Front Street East, Toronto, ON",
                 "Toronto", null, "24/7", new BigDecimal("43.648832"), new BigDecimal("-79.372345"), List.of(item)));
@@ -88,7 +88,8 @@ class RestaurantControllerTest {
     @Test
     void restaurantMenuBySlug() throws Exception {
         when(service.getRestaurantMenu("aw")).thenReturn(new RestaurantMenu(
-                1L, "aw", "A&W", "restaurant", "Burgers", "#e36b0a", null, "https://web.aw.ca/", 68, List.of()));
+                1L, "aw", "A&W", "restaurant", "Burgers", "#e36b0a", null, "https://web.aw.ca/",
+                "A&W Canada nutrition guide", null, false, 68, List.of()));
 
         mvc.perform(get("/api/restaurants/aw"))
                 .andExpect(status().isOk())

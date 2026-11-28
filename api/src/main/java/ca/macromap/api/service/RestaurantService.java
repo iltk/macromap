@@ -54,7 +54,7 @@ public class RestaurantService {
     }
 
     private List<MenuItemDto> menuFor(Long restaurantId) {
-        return menuItemRepository.findByRestaurantIdOrderByMenuCategoryAscNameAsc(restaurantId)
+        return menuItemRepository.findByRestaurantIdOrderByPositionAsc(restaurantId)
                 .stream().map(MenuItemDto::from).toList();
     }
 }

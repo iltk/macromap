@@ -8,7 +8,6 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import java.math.BigDecimal;
-import java.time.LocalDate;
 import java.util.UUID;
 
 @Entity
@@ -35,8 +34,16 @@ public class MenuItem {
     @Column(name = "menu_category")
     private String menuCategory;
 
-    @Column(name = "serving_size")
-    private String servingSize;
+    /** Order on the chain's own menu. */
+    @Column(name = "position", nullable = false)
+    private int position;
+
+    @Column(name = "serving_g", precision = 6, scale = 1)
+    private BigDecimal servingG;
+
+    /** "Small", "Large", "12\"" when the same dish comes in sizes. */
+    @Column(name = "size_label")
+    private String sizeLabel;
 
     @Column(name = "calories")
     private Integer calories;
@@ -51,11 +58,7 @@ public class MenuItem {
     private BigDecimal fat;
 
 
-    @Column(name = "source")
-    private String source;
 
-    @Column(name = "last_verified")
-    private LocalDate lastVerified;
 
     @Column(name = "image_url")
     private String imageUrl;
@@ -63,10 +66,13 @@ public class MenuItem {
     @Column(name = "description")
     private String description;
 
-    /** The source flagged these numbers as not adding up (e.g. macros vs stated calories). */
-    public boolean hasUnverifiedNumbers() {
-        return source != null && source.toLowerCase(java.util.Locale.ROOT).contains("needs check");
-    }
+    /** The source's numbers don't add up (macros vs stated calories), so they aren't trusted. */
+    @Column(name = "needs_check", nullable = false)
+    private boolean needsCheck;
+
+    /** A whole pizza, platter or family pack: more than one person's serving. */
+    @Column(name = "shareable", nullable = false)
+    private boolean shareable;
 
 
 

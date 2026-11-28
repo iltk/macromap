@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { toItemRef } from "../../stores/compare";
 import type { MenuItem } from "../../types/venues";
-import { needsCheck, proteinDensity } from "../../utils/macros";
+import { proteinDensity, servingLabel } from "../../utils/macros";
 import { sectionOf, type MenuSort } from "../../utils/menuQuery";
 import { ItemActions } from "../items/ItemActions";
 import { FoodImage } from "../media/FoodImage";
@@ -61,14 +61,14 @@ export function MenuList({ items, sort, restaurantName, restaurantSlug, focusIte
                   <div className="flex items-baseline justify-between gap-3">
                     <p className="text-sm font-medium text-gray-900">
                       {m.name}
-                      {needsCheck(m) && <Warning />}
+                      {m.needsCheck && <Warning />}
                     </p>
                     <p className="shrink-0 text-sm text-gray-900 tabular-nums">{m.calories ?? "–"} cal</p>
                   </div>
                   <p className="mt-0.5 text-xs text-gray-600 tabular-nums">
                     <span className="font-medium text-accent-ink">{m.protein ?? "–"} g protein</span> · {m.carbs ?? "–"} g carbs ·{" "}
                     {m.fat ?? "–"} g fat
-                    {m.servingSize && <span className="text-gray-400"> · {m.servingSize}</span>}
+                    {servingLabel(m) && <span className="text-gray-400"> · {servingLabel(m)}</span>}
                   </p>
                   <div className="mt-1.5 -ml-2">
                     <ItemActions item={toItemRef(m, restaurantName, restaurantSlug)} />
@@ -152,10 +152,10 @@ export function MenuList({ items, sort, restaurantName, restaurantSlug, focusIte
                     <span className="min-w-0">
                     <span className="font-medium text-gray-900">
                       {m.name}
-                      {needsCheck(m) && <Warning />}
+                      {m.needsCheck && <Warning />}
                     </span>
                     <span className="block text-xs text-gray-500">
-                      {m.servingSize}
+                      {servingLabel(m)}
                     </span>
                     </span>
                     </span>

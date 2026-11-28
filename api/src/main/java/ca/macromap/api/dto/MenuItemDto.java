@@ -11,17 +11,21 @@ public record MenuItemDto(
         String name,
         String description,
         String menuCategory,
-        String servingSize,
+        /* "Small", "Large" etc. when the dish comes in sizes */
+        String size,
+        BigDecimal servingG,
         Integer calories,
         BigDecimal protein,
         BigDecimal carbs,
         BigDecimal fat,
-        String source,
+        /* the source's numbers don't add up */
+        boolean needsCheck,
+        /* a whole pizza, platter or family pack */
+        boolean shareable,
         String imageUrl
 ) {
     public static MenuItemDto from(MenuItem m) {
-        return new MenuItemDto(m.getId(), m.getName(), m.getDescription(), m.getMenuCategory(), m.getServingSize(),
-                m.getCalories(), m.getProtein(), m.getCarbs(), m.getFat(), m.getSource(), m.getImageUrl());
+        return new MenuItemDto(m.getId(), m.getName(), m.getDescription(), m.getMenuCategory(), m.getSizeLabel(), m.getServingG(),
+                m.getCalories(), m.getProtein(), m.getCarbs(), m.getFat(), m.isNeedsCheck(), m.isShareable(), m.getImageUrl());
     }
-
 }

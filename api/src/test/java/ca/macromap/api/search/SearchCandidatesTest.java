@@ -38,9 +38,9 @@ class SearchCandidatesTest {
         SearchQuery q = SearchQuery.parse(raw);
         Set<UUID> candidates = items.findSearchCandidates(q).stream().map(MenuItem::getId).collect(Collectors.toSet());
 
-        Set<UUID> expected = items.findAllWithRestaurant().stream()
+        Set<UUID> expected = items.findAll().stream()
                 .filter(m -> q.matchScore(m.getName() + " " + Objects.toString(m.getMenuCategory(), "") + " " + m.getRestaurant().getName()) > 0)
-                .filter(m -> !q.hasMacroFilter() || (!m.hasUnverifiedNumbers()
+                .filter(m -> !q.hasMacroFilter() || (!m.isNeedsCheck()
                         && (q.maxCalories() == null || (m.getCalories() != null && m.getCalories() <= q.maxCalories()))
                         && (q.minProtein() == null || (m.getProtein() != null && m.getProtein().doubleValue() >= q.minProtein()))
                         && (q.maxCarbs() == null || (m.getCarbs() != null && m.getCarbs().doubleValue() <= q.maxCarbs()))))
