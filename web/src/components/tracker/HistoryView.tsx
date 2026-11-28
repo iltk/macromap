@@ -1,7 +1,9 @@
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { useTracker } from "../../stores/tracker";
 import { dayKey } from "../../utils/dates";
 import { downloadText } from "../../utils/download";
+import { createBackup, restoreBackup } from "../../utils/backup";
+import { notify } from "../../stores/notify";
 import { daySeries, logToCsv, weeklyCheckIn } from "../../utils/history";
 import { DayBarChart } from "../charts/DayBarChart";
 import { ui } from "../ui/styles";
@@ -15,6 +17,18 @@ export function HistoryView({ onOpenDay }: { onOpenDay: (key: string) => void })
   const logged = points.filter((p) => p.logged);
   const avg = (f: (p: (typeof points)[number]) => number) => (logged.length ? logged.reduce((s, p) => s + f(p), 0) / logged.length : 0);
   const checkIn = useMemo(() => weeklyCheckIn(days, dayKey(), targets), [days, targets]);
+  const fileInput = useRef<HTMLInputElement>(null);
+
+  const onRestore = async (file: File | undefined) => {
+    if (!file) return;
+    if (!window.confirm("Replace the data in this browser with this backup?")) return;
+    try {
+      restoreBackup(await file.text());
+      window.location.reload(); // stores read localStorage on load
+    } catch (e) {
+      notify(e instanceof Error ? e.message : "Couldn't read that backup");
+    }
+  };
   const onTarget = targets ? logged.filter((p) => Math.abs(p.calories - targets.calories) <= targets.calories * 0.1).length : null;
 
   return (
@@ -29,9 +43,27 @@ export function HistoryView({ onOpenDay }: { onOpenDay: (key: string) => void })
             { value: "30", label: "Last 30 days" },
           ]}
         />
-        <button type="button" disabled={Object.keys(days).length === 0} onClick={() => downloadText(`macromap-log-${dayKey()}.csv`, logToCsv(days))} className={ui.btn}>
-          Export CSV
-        </button>
+        <div className="flex flex-wrap gap-2">
+          <button type="button" disabled={Object.keys(days).length === 0} onClick={() => downloadText(`macromap-log-${dayKey()}.csv`, logToCsv(days))} className={ui.btn}>
+            Export CSV
+          </button>
+          <button type="button" onClick={() => downloadText(`macromap-backup-${dayKey()}.json`, JSON.stringify(createBackup(), null, 2), "application/json")} className={ui.btn}>
+            Back up
+          </button>
+          <button type="button" onClick={() => fileInput.current?.click()} className={ui.btn}>
+            Restore
+          </button>
+          <input
+            ref={fileInput}
+            type="file"
+            accept="application/json,.json"
+            className="hidden"
+            onChange={(e) => {
+              void onRestore(e.target.files?.[0]);
+              e.target.value = "";
+            }}
+          />
+        </div>
       </div>
 
       {checkIn && (
