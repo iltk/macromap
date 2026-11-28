@@ -3,9 +3,10 @@ package ca.macromap.api.controller;
 import ca.macromap.api.dto.LocationDetails;
 import ca.macromap.api.dto.MenuItemDto;
 import ca.macromap.api.dto.RestaurantMenu;
-import ca.macromap.api.dto.PinsResponse;
+import ca.macromap.api.dto.MapPins;
 import ca.macromap.api.dto.RestaurantSummary;
 import ca.macromap.api.dto.SearchResponse;
+import ca.macromap.api.exception.BadRequestException;
 import ca.macromap.api.exception.NotFoundException;
 import ca.macromap.api.search.SearchService;
 import ca.macromap.api.service.RestaurantService;
@@ -44,28 +45,49 @@ class RestaurantControllerTest {
     private static final UUID LOC_ID = UUID.fromString("00000000-0000-0000-0000-000000000001");
 
     @Test
-    void pinsSendEachChainOnceAndEveryLocation() throws Exception {
-        when(service.getAllPins()).thenReturn(new PinsResponse(
-                List.of(new PinsResponse.Chain(1L, "aw", "A&W", "restaurant", "#e36b0a", "/logos/aw.png")),
-                List.of(new PinsResponse.LocationPin(LOC_ID, 1L, new BigDecimal("43.648832"), new BigDecimal("-79.372345"), "24/7"))));
+    void pinsComeOneCellAtATime() throws Exception {
+        when(service.getPinsInCell(-159, 87)).thenReturn(List.of(
+                new MapPins.Pin(LOC_ID, 1L, new BigDecimal("43.648832"), new BigDecimal("-79.372345"), "24/7")));
 
-        mvc.perform(get("/api/restaurants/pins"))
+        mvc.perform(get("/api/pins/-159/87"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.chains[0].slug").value("aw"))
-                .andExpect(jsonPath("$.chains[0].brandColor").value("#e36b0a"))
-                .andExpect(jsonPath("$.locations[0].id").value(LOC_ID.toString()))
-                .andExpect(jsonPath("$.locations[0].restaurantId").value(1))
-                .andExpect(jsonPath("$.locations[0].latitude").value(43.648832))
-                .andExpect(jsonPath("$.locations[0].openingHours").value("24/7"));
+                .andExpect(jsonPath("$[0].id").value(LOC_ID.toString()))
+                .andExpect(jsonPath("$[0].restaurantId").value(1))
+                .andExpect(jsonPath("$[0].latitude").value(43.648832))
+                .andExpect(jsonPath("$[0].openingHours").value("24/7"));
     }
 
     @Test
     void catalogResponsesCarryAnEtagAndMaxAge() throws Exception {
-        when(service.getAllPins()).thenReturn(new PinsResponse(List.of(), List.of()));
-        mvc.perform(get("/api/restaurants/pins"))
+        when(service.getPinsInCell(0, 0)).thenReturn(List.of());
+        mvc.perform(get("/api/pins/0/0"))
                 .andExpect(status().isOk())
                 .andExpect(header().string("Cache-Control", "public, max-age=300"))
                 .andExpect(header().exists("ETag"));
+    }
+
+    @Test
+    void cellOffTheMapIs400() throws Exception {
+        when(service.getPinsInCell(9999, 0)).thenThrow(new BadRequestException("off the map"));
+        mvc.perform(get("/api/pins/9999/0")).andExpect(status().isBadRequest());
+    }
+
+    @Test
+    void overviewIsNotTreatedAsACell() throws Exception {
+        when(service.getOverview()).thenReturn(List.of(new MapPins.OverviewCell(1L, 43.7, -79.4, 12)));
+        mvc.perform(get("/api/pins/overview"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$[0].count").value(12));
+    }
+
+    @Test
+    void nearestNeedsAPosition() throws Exception {
+        mvc.perform(get("/api/restaurants/aw/nearest")).andExpect(status().isBadRequest());
+        when(service.getNearest("aw", 43.6, -79.4, 20)).thenReturn(List.of(
+                new MapPins.NearbyPin(LOC_ID, new BigDecimal("43.6"), new BigDecimal("-79.4"), 120.5)));
+        mvc.perform(get("/api/restaurants/aw/nearest").param("lat", "43.6").param("lng", "-79.4"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$[0].distanceMeters").value(120.5));
     }
 
     @Test
@@ -109,13 +131,6 @@ class RestaurantControllerTest {
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.name").value("A&W"))
                 .andExpect(jsonPath("$.locationCount").value(68));
-    }
-
-    @Test
-    void pinsPathIsNotTreatedAsSlug() throws Exception {
-        when(service.getAllPins()).thenReturn(new PinsResponse(List.of(), List.of()));
-        mvc.perform(get("/api/restaurants/pins")).andExpect(status().isOk())
-                .andExpect(jsonPath("$.locations").isArray());
     }
 
     @Test

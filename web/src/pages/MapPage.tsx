@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "react-router";
 import type { MapRef } from "react-map-gl/maplibre";
 import { SiteHeader } from "../components/layout/SiteHeader";
-import { MapContainer } from "../components/map/MapContainer";
+import { MapContainer, type MapView, type OverviewPoint } from "../components/map/MapContainer";
 import { HAS_MAP_KEY } from "../components/map/mapStyles";
 import { MapFilters } from "../components/place/MapFilters";
 import { NearbyList } from "../components/place/NearbyList";
@@ -15,24 +15,28 @@ import { useGeolocation } from "../hooks/useGeolocation";
 import { useLocationDetails } from "../hooks/useLocationDetails";
 import { useNow } from "../hooks/useNow";
 import { useToast } from "../hooks/useToast";
-import { useVenueData } from "../hooks/useVenueData";
+import { useApi } from "../hooks/useApi";
+import { useCellPins } from "../hooks/useCellPins";
+import { useRestaurantSummaries } from "../hooks/useRestaurantSummaries";
+import { fetchNearest, fetchOverview, toVenues } from "../api/venues";
 import { addRecent, toPlaceRef, type PlaceRef } from "../stores/places";
 import type { Coordinates, MenuItemHit, RestaurantHit, Venue } from "../types/venues";
 import { type MapFilterState } from "../utils/filter";
-import { TORONTO, distanceMeters, nearest } from "../utils/geo";
-
-
+import { TORONTO, distanceMeters } from "../utils/geo";
+import { cellsAround, cellsInBounds } from "../utils/cells";
 
 // a position counts as covered when a location is this close
 const COVERAGE_RADIUS_M = 25_000;
 const FIT_RADIUS_M = 60_000;
+// the list beside the map shows places this close to the map's centre, even when zoomed out
+const LIST_RADIUS_M = 10_000;
 const isDesktop = () => window.matchMedia("(min-width: 768px)").matches;
 
 export function MapPage() {
   const mapRef = useRef<MapRef>(null);
   const sheetRef = useRef<HTMLElement>(null);
   const [searchParams, setSearchParams] = useSearchParams();
-  const { venues, isLoading: venuesLoading, error: venuesError } = useVenueData();
+  const { data: summaries, error: chainsError } = useRestaurantSummaries();
   const { coords: userPosition } = useGeolocation();
   const now = useNow();
   const toast = useToast();
@@ -46,14 +50,26 @@ export function MapPage() {
     category: null,
     chain: searchParams.get("chain"),
   }));
-  const [center, setCenter] = useState<Coordinates>(TORONTO);
-  // whether the viewer is near any location: worked out once per position, not on every render
-  const userCovered = useMemo(
-    () =>
-      userPosition !== null &&
-      venues.some((v) => distanceMeters(userPosition, { lat: v.latitude, lng: v.longitude }) <= COVERAGE_RADIUS_M),
-    [userPosition, venues],
+  const [view, setView] = useState<MapView | null>(null);
+  const center = view?.center ?? TORONTO;
+
+  // only the cells on screen are downloaded; zoomed out past MAX_CELLS the map shows counts instead
+  const viewCells = useMemo(() => (view ? cellsInBounds(view.bounds) : []), [view]);
+  const overviewMode = view !== null && viewCells.length === 0;
+  const userCells = useMemo(() => (userPosition ? cellsAround(userPosition, COVERAGE_RADIUS_M) : []), [userPosition]);
+  const cellKeys = useMemo(
+    () => [...viewCells, ...(view ? cellsAround(view.center, LIST_RADIUS_M) : []), ...userCells],
+    [viewCells, view, userCells],
   );
+  const cells = useCellPins(cellKeys);
+  const chainsById = useMemo(() => new Map((summaries ?? []).map((r) => [r.restaurantId, r] as const)), [summaries]);
+  const venues = useMemo(() => toVenues(cells.pins, chainsById), [cells.pins, chainsById]);
+
+  // whether the viewer is near any location; null until the cells around them have arrived
+  const userCovered = useMemo(() => {
+    if (!userPosition || !userCells.every(cells.isLoaded) || chainsById.size === 0) return null;
+    return venues.some((v) => distanceMeters(userPosition, { lat: v.latitude, lng: v.longitude }) <= COVERAGE_RADIUS_M);
+  }, [userPosition, userCells, cells, venues, chainsById]);
   const origin = (): Coordinates => (userPosition && userCovered ? userPosition : center);
   const [mapReady, setMapReady] = useState(false);
   const { containerRef, height: sheetHeight, dragging, handleProps, snap, reveal } = useBottomSheet(
@@ -72,6 +88,15 @@ export function MapPage() {
 
   const { visible: visibleVenues, hiddenUnknownHours } = useMapVenues(venues, filters, now);
 
+  const overview = useApi(overviewMode ? "overview" : null, (signal) => fetchOverview(signal), { keepPrevious: true });
+  const overviewPoints: OverviewPoint[] = useMemo(() => {
+    if (!overviewMode) return [];
+    return (overview.data ?? []).filter((o) => {
+      const chain = chainsById.get(o.restaurantId);
+      return chain && (!filters.chain || chain.slug === filters.chain) && (!filters.category || chain.category === filters.category);
+    });
+  }, [overviewMode, overview.data, chainsById, filters.chain, filters.category]);
+
   const selectedVenue: Venue | null = useMemo(() => {
     if (!selectedId) return null;
     return venues.find((v) => v.locationId === selectedId) ?? (details?.locationId === selectedId ? { ...details } : null);
@@ -85,7 +110,7 @@ export function MapPage() {
   }, []);
 
   const selectLocation = useCallback(
-    (id: string | null, opts: { tab?: PlaceTab; focusItemId?: string | null; scroll?: boolean } = {}) => {
+    (id: string | null, opts: { tab?: PlaceTab; focusItemId?: string | null; scroll?: boolean; at?: Coordinates } = {}) => {
       setSelectedId(id);
       setTab(opts.tab ?? "menu");
       setFocusItemId(opts.focusItemId ?? null);
@@ -94,6 +119,7 @@ export function MapPage() {
       reveal();
       const pin = venues.find((v) => v.locationId === id);
       if (pin) flyTo(pin.latitude, pin.longitude);
+      else if (opts.at) flyTo(opts.at.lat, opts.at.lng);
       else pendingFly.current = id;
     },
     [venues, flyTo, reveal],
@@ -111,32 +137,36 @@ export function MapPage() {
   }, [mapReady, details, flyTo]);
 
   useEffect(() => {
-    if (!mapReady || !userPosition || centeredOnUser.current || venues.length === 0) return;
+    if (!mapReady || !userPosition || centeredOnUser.current || userCovered === null) return;
     centeredOnUser.current = true;
     if (userCovered) {
       mapRef.current?.flyTo({ center: [userPosition.lng, userPosition.lat], zoom: 15, duration: 1000 });
     }
-  }, [mapReady, userPosition, venues.length, userCovered]);
+  }, [mapReady, userPosition, userCovered]);
 
+  // opened with ?chain=: show that chain's locations near the viewer (or the nearest few)
   useEffect(() => {
     const slug = pendingFitChain.current;
-    if (!mapReady || !slug || venues.length === 0) return;
+    if (!mapReady || !slug || (userPosition && userCovered === null)) return;
     pendingFitChain.current = null;
-    const all = venues.filter((v) => v.slug === slug);
     const from = userPosition && userCovered ? userPosition : center;
-    const near = all.filter((v) => distanceMeters({ lat: v.latitude, lng: v.longitude }, from) <= FIT_RADIUS_M);
-    const pts = near.length > 0 ? near : all;
-    if (pts.length === 0) return;
-    const lngs = pts.map((p) => p.longitude);
-    const lats = pts.map((p) => p.latitude);
-    mapRef.current?.fitBounds(
-      [
-        [Math.min(...lngs), Math.min(...lats)],
-        [Math.max(...lngs), Math.max(...lats)],
-      ],
-      { padding: 60, maxZoom: 15, duration: 800 },
-    );
-  }, [mapReady, venues, userPosition, center, userCovered]);
+    fetchNearest(slug, from, 50)
+      .then((all) => {
+        const near = all.filter((p) => p.distanceMeters <= FIT_RADIUS_M);
+        const pts = near.length > 0 ? near : all.slice(0, 5);
+        if (pts.length === 0) return;
+        const lngs = pts.map((p) => p.longitude);
+        const lats = pts.map((p) => p.latitude);
+        mapRef.current?.fitBounds(
+          [
+            [Math.min(...lngs), Math.min(...lats)],
+            [Math.max(...lngs), Math.max(...lats)],
+          ],
+          { padding: 60, maxZoom: 15, duration: 800 },
+        );
+      })
+      .catch(() => toast.show("Couldn't load that chain's locations"));
+  }, [mapReady, userPosition, center, userCovered, toast]);
 
   useEffect(() => {
     setSearchParams(
@@ -162,16 +192,20 @@ export function MapPage() {
   }, [selectLocation]);
 
 
+  /** Opens the chain's location closest to the viewer (or to the map's centre). */
+  const openNearest = (slug: string, name: string, opts: { focusItemId?: string } = {}) => {
+    fetchNearest(slug, origin(), 1)
+      .then(([n]) => {
+        if (n) selectLocation(n.id, { ...opts, at: { lat: n.latitude, lng: n.longitude } });
+        else toast.show(`No ${name} locations on the map`);
+      })
+      .catch(() => toast.show(`Couldn't find a ${name} near you`));
+  };
   const handleSelectRestaurant = (hit: RestaurantHit) => {
     setFilters((f) => ({ ...f, chain: hit.slug }));
-    const target = nearest(venues.filter((v) => v.slug === hit.slug), origin());
-    if (target) selectLocation(target.locationId);
+    openNearest(hit.slug, hit.name);
   };
-  const handleSelectItem = (hit: MenuItemHit) => {
-    const target = nearest(venues.filter((v) => v.slug === hit.restaurantSlug), origin());
-    if (target) selectLocation(target.locationId, { focusItemId: hit.id });
-    else toast.show(`No ${hit.restaurantName} locations on the map`);
-  };
+  const handleSelectItem = (hit: MenuItemHit) => openNearest(hit.restaurantSlug, hit.restaurantName, { focusItemId: hit.id });
   const handleSelectPlace = (place: PlaceRef) => {
     if (venues.some((v) => v.locationId === place.locationId)) selectLocation(place.locationId);
     else {
@@ -196,7 +230,9 @@ export function MapPage() {
     else void copy(url, "Link copied");
   };
 
-  const outsideCoverage = userPosition !== null && venues.length > 0 && !userCovered;
+  const outsideCoverage = userCovered === false;
+  const loadingPlaces = overviewMode ? overview.isLoading && !overview.data : cells.isLoading && venues.length === 0;
+  const loadError = cells.error ?? overview.error ?? chainsError;
 
   return (
     <div className="flex h-dvh w-screen flex-col overflow-hidden">
@@ -221,7 +257,7 @@ export function MapPage() {
           </button>
           <div className="space-y-2 border-b border-gray-200 px-3 pt-1 pb-3 md:pt-3">
             <SearchBar onSelectRestaurant={handleSelectRestaurant} onSelectItem={handleSelectItem} onSelectPlace={handleSelectPlace} />
-            <MapFilters venues={venues} value={filters} onChange={setFilters} />
+            <MapFilters chains={summaries ?? []} value={filters} onChange={setFilters} />
           </div>
           <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
             {selectedId ? (
@@ -255,23 +291,25 @@ export function MapPage() {
           <MapContainer
             mapRef={mapRef}
             userPosition={userPosition}
-            venues={visibleVenues}
+            venues={overviewMode ? [] : visibleVenues}
+            overview={overviewPoints}
             selectedVenue={selectedVenue}
             onSelectVenue={(id) => selectLocation(id)}
             onReady={() => setMapReady(true)}
-            onCenterChange={setCenter}
+            onViewChange={setView}
             onLocateMe={() => userPosition && mapRef.current?.flyTo({ center: [userPosition.lng, userPosition.lat], zoom: 15, duration: 800 })}
           />
           <div className="pointer-events-none absolute top-3 left-3 flex max-w-[60%] flex-col items-start gap-1.5">
-            {venuesLoading && <Note>Loading places…</Note>}
+            {loadingPlaces && <Note>Loading places…</Note>}
             {!HAS_MAP_KEY && <Note>Missing VITE_MAPTILER_KEY in web/.env.local</Note>}
             {outsideCoverage && <Note>MacroMap covers Ontario for now</Note>}
-            {filters.openNow && hiddenUnknownHours > 0 && <Note>{hiddenUnknownHours} places hidden: hours unknown</Note>}
+            {filters.openNow && overviewMode && <Note>Zoom in to see which places are open</Note>}
+            {filters.openNow && !overviewMode && hiddenUnknownHours > 0 && <Note>{hiddenUnknownHours} places hidden: hours unknown</Note>}
           </div>
         </div>
       </div>
 
-      <Toast message={venuesError ? "Couldn't load places. Is the API running?" : null} tone="error" />
+      <Toast message={loadError ? "Couldn't load places. Is the API running?" : null} tone="error" />
       <Toast message={toast.message} />
     </div>
   );

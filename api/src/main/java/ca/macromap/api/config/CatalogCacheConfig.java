@@ -18,20 +18,21 @@ import java.io.IOException;
 /**
  * The catalog only changes when CatalogLoader loads new files at startup, so its responses are cached in
  * memory (CatalogLoader clears the caches after a load) and sent with an ETag and a short max-age, letting
- * browsers revalidate the 500 KB pin list with a 304 instead of downloading it again.
+ * browsers revalidate pin cells and menus with a 304 instead of downloading it again.
  */
 @Configuration
 @EnableCaching
 public class CatalogCacheConfig {
 
     public static final String PINS = "pins";
+    public static final String OVERVIEW = "overview";
     public static final String RESTAURANTS = "restaurants";
     public static final String MENUS = "menus";
-    private static final String[] CATALOG_PATHS = {"/api/restaurants", "/api/restaurants/*", "/api/locations/*"};
+    private static final String[] CATALOG_PATHS = {"/api/restaurants", "/api/restaurants/*", "/api/locations/*", "/api/pins/*"};
 
     @Bean
     CacheManager cacheManager() {
-        return new ConcurrentMapCacheManager(PINS, RESTAURANTS, MENUS);
+        return new ConcurrentMapCacheManager(PINS, OVERVIEW, RESTAURANTS, MENUS);
     }
 
     @Bean

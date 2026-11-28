@@ -1,17 +1,17 @@
-import type { Venue, VenueCategory } from "../../types/venues";
+import type { RestaurantSummary, VenueCategory } from "../../types/venues";
 import type { MapFilterState } from "../../utils/filter";
 import { ui } from "../ui/styles";
 
 export function MapFilters({
-  venues,
+  chains: all,
   value,
   onChange,
 }: {
-  venues: Venue[];
+  chains: Pick<RestaurantSummary, "slug" | "name">[];
   value: MapFilterState;
   onChange: (f: MapFilterState) => void;
 }) {
-  const chains = [...new Map(venues.map((v) => [v.slug, v.name])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
+  const chains = all.map((c) => [c.slug, c.name] as const).sort((a, b) => a[1].localeCompare(b[1]));
   const current = value.chain ? `chain:${value.chain}` : value.category ? `type:${value.category}` : "all";
 
   const choose = (v: string) => {

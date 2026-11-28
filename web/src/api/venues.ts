@@ -1,5 +1,6 @@
 import { isVenueCategory } from "../constants/categories";
 import type {
+  Coordinates,
   LocationDetails,
   RestaurantMenu,
   RestaurantSummary,
@@ -21,31 +22,64 @@ async function getJson<T>(url: string, signal?: AbortSignal): Promise<T> {
   return (await response.json()) as T;
 }
 
-interface PinsResponse {
-  chains: { restaurantId: number; slug: string; name: string; category: string; brandColor: string | null; logoUrl: string | null }[];
-  locations: { id: string; restaurantId: number; latitude: number; longitude: number; openingHours: string | null }[];
+/** One location from GET /api/pins/{x}/{y}; the chain's name, colour and logo come from GET /api/restaurants. */
+export interface Pin {
+  id: string;
+  restaurantId: number;
+  latitude: number;
+  longitude: number;
+  openingHours: string | null;
 }
 
-/** Every location, joined with its chain (the API sends each chain once). */
-export function fetchVenues(signal?: AbortSignal): Promise<Venue[]> {
-  return getJson<PinsResponse>("/api/restaurants/pins", signal).then(({ chains, locations }) => {
-    const byId = new Map(chains.map((c) => [c.restaurantId, c] as const));
-    return locations.flatMap((l) => {
-      const c = byId.get(l.restaurantId);
-      if (!c) return [];
-      return [{
-        locationId: l.id,
-        restaurantId: c.restaurantId,
-        slug: c.slug,
-        name: c.name,
-        category: normalizeCategory(c.category),
-        brandColor: c.brandColor,
-        logoUrl: c.logoUrl,
-        latitude: l.latitude,
-        longitude: l.longitude,
-        openingHours: l.openingHours,
-      }];
-    });
+/** A chain's locations in one map cell, placed at their average position (GET /api/pins/overview). */
+export interface OverviewCell {
+  restaurantId: number;
+  latitude: number;
+  longitude: number;
+  count: number;
+}
+
+export interface NearbyPin {
+  id: string;
+  latitude: number;
+  longitude: number;
+  distanceMeters: number;
+}
+
+/** Locations in one cell, by its "x/y" key. */
+export function fetchCell(key: string, signal?: AbortSignal): Promise<Pin[]> {
+  return getJson<Pin[]>(`/api/pins/${key}`, signal);
+}
+
+export function fetchOverview(signal?: AbortSignal): Promise<OverviewCell[]> {
+  return getJson<OverviewCell[]>("/api/pins/overview", signal);
+}
+
+/** The closest locations of one chain to a point, closest first. */
+export function fetchNearest(slug: string, from: Coordinates, limit = 1, signal?: AbortSignal): Promise<NearbyPin[]> {
+  const q = new URLSearchParams({ lat: String(from.lat), lng: String(from.lng), limit: String(limit) });
+  return getJson<NearbyPin[]>(`/api/restaurants/${encodeURIComponent(slug)}/nearest?${q}`, signal);
+}
+
+type Chain = Pick<RestaurantSummary, "restaurantId" | "slug" | "name" | "category" | "brandColor" | "logoUrl">;
+
+/** Pins joined with their chain; pins of chains we don't know about are dropped. */
+export function toVenues(pins: Pin[], chains: Map<number, Chain>): Venue[] {
+  return pins.flatMap((l) => {
+    const c = chains.get(l.restaurantId);
+    if (!c) return [];
+    return [{
+      locationId: l.id,
+      restaurantId: c.restaurantId,
+      slug: c.slug,
+      name: c.name,
+      category: normalizeCategory(c.category),
+      brandColor: c.brandColor,
+      logoUrl: c.logoUrl,
+      latitude: l.latitude,
+      longitude: l.longitude,
+      openingHours: l.openingHours,
+    }];
   });
 }
 

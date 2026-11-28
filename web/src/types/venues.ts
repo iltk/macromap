@@ -1,6 +1,6 @@
 export type VenueCategory = "restaurant" | "cafe" | "bar";
 
-/** One map pin (a single restaurant location), from GET /api/restaurants/pins. */
+/** One map pin (a single restaurant location): a pin from GET /api/pins/{x}/{y} joined with its chain. */
 export interface Venue {
   locationId: string;
   restaurantId: number;

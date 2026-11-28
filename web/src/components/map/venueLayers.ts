@@ -1,11 +1,42 @@
 import type {
   CircleLayerSpecification,
+  ExpressionSpecification,
   SymbolLayerSpecification,
 } from "maplibre-gl";
 import { LABEL_FONT } from "./mapStyles";
 
 export const VENUE_SOURCE = "venues";
 export const SELECTED_SOURCE = "selected-venue";
+export const OVERVIEW_SOURCE = "overview";
+
+// an overview point is one chain's count in one cell; maplibre clusters them and sums the counts into "total"
+const overviewTotal: ExpressionSpecification = ["coalesce", ["get", "total"], ["get", "count"]];
+
+export const overviewLayer = (dark = false): CircleLayerSpecification => ({
+  id: "overview",
+  type: "circle",
+  source: OVERVIEW_SOURCE,
+  paint: {
+    "circle-color": dark ? "#e2dfd8" : "#2f2d29",
+    "circle-opacity": 0.92,
+    "circle-radius": ["step", overviewTotal, 14, 20, 18, 100, 22, 500, 26],
+    "circle-stroke-width": 2,
+    "circle-stroke-color": dark ? "#1c1b19" : "#ffffff",
+  },
+});
+
+export const overviewCountLayer = (dark = false): SymbolLayerSpecification => ({
+  id: "overview-count",
+  type: "symbol",
+  source: OVERVIEW_SOURCE,
+  layout: {
+    "text-field": ["number-format", overviewTotal, {}],
+    "text-font": LABEL_FONT,
+    "text-size": 12,
+    "text-allow-overlap": true,
+  },
+  paint: { "text-color": dark ? "#1c1b19" : "#ffffff" },
+});
 
 export const clusterLayer = (dark = false): CircleLayerSpecification => ({
   id: "clusters",
@@ -67,7 +98,6 @@ export function venuePinLayer(selectedId: string | null, dark = false): SymbolLa
     ],
     layout: pinLayout(false),
     paint: {
-      // pins whose menu has nothing for the active goal fade into the background
       "text-color": dark ? "#e2dfd8" : "#2f2d29",
       "text-halo-color": dark ? "#1c1b19" : "#ffffff",
       "text-halo-width": 1.5,
@@ -87,4 +117,4 @@ export const selectedPinLayer = (dark = false): SymbolLayerSpecification => ({
   },
 });
 
-export const INTERACTIVE_LAYERS = ["clusters", "venue-pins", "selected-pin"];
+export const INTERACTIVE_LAYERS = ["overview", "clusters", "venue-pins", "selected-pin"];

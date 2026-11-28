@@ -1,18 +1,13 @@
-import { afterEach, describe, expect, it, vi } from "vitest";
-import { fetchVenues } from "./venues";
+import { describe, expect, it } from "vitest";
+import { toVenues } from "./venues";
 
-afterEach(() => vi.unstubAllGlobals());
-
-describe("fetchVenues", () => {
-  it("joins every location with its chain", async () => {
-    vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({
-      chains: [{ restaurantId: 1, slug: "aw", name: "A&W", category: "restaurant", brandColor: "#e36b0a", logoUrl: "/logos/aw.webp" }],
-      locations: [
-        { id: "loc-1", restaurantId: 1, latitude: 43.6, longitude: -79.4, openingHours: "24/7" },
-        { id: "orphan", restaurantId: 99, latitude: 0, longitude: 0, openingHours: null },
-      ],
-    }))));
-    const venues = await fetchVenues();
+describe("toVenues", () => {
+  it("joins each pin with its chain and drops unknown chains", () => {
+    const chains = new Map([[1, { restaurantId: 1, slug: "aw", name: "A&W", category: "restaurant" as const, brandColor: "#e36b0a", logoUrl: "/logos/aw.webp" }]]);
+    const venues = toVenues([
+      { id: "loc-1", restaurantId: 1, latitude: 43.6, longitude: -79.4, openingHours: "24/7" },
+      { id: "orphan", restaurantId: 99, latitude: 0, longitude: 0, openingHours: null },
+    ], chains);
     expect(venues).toEqual([{
       locationId: "loc-1", restaurantId: 1, slug: "aw", name: "A&W", category: "restaurant", brandColor: "#e36b0a",
       logoUrl: "/logos/aw.webp", latitude: 43.6, longitude: -79.4, openingHours: "24/7",

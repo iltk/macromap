@@ -7,11 +7,12 @@ import Map, {
   type MapLayerMouseEvent,
   type MapRef,
 } from "react-map-gl/maplibre";
-import type { GeoJSONSource } from "maplibre-gl";
+import type { GeoJSONSource, Map as MaplibreMap } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { FeatureCollection, Point } from "geojson";
 import { useResolvedTheme } from "../../stores/theme";
 import type { Coordinates, Venue } from "../../types/venues";
+import type { Bounds } from "../../utils/cells";
 import { brandColorFor, initialsFor } from "../../utils/brand";
 import { TORONTO } from "../../utils/geo";
 import { UserPositionMarker } from "../markers/UserPositionMarker";
@@ -20,23 +21,45 @@ import { MAP_STYLES } from "./mapStyles";
 import { registerPinImages, type PinBrand } from "./pinImages";
 import {
   INTERACTIVE_LAYERS,
+  OVERVIEW_SOURCE,
   SELECTED_SOURCE,
   VENUE_SOURCE,
   clusterCountLayer,
   clusterLayer,
+  overviewCountLayer,
+  overviewLayer,
   selectedPinLayer,
   venuePinLayer,
 } from "./venueLayers";
+
+export interface MapView {
+  center: Coordinates;
+  bounds: Bounds;
+}
+
+/** A count of locations at a point, drawn when zoomed out too far for pins. */
+export interface OverviewPoint {
+  latitude: number;
+  longitude: number;
+  count: number;
+}
 
 interface MapContainerProps {
   mapRef: RefObject<MapRef | null>;
   userPosition: Coordinates | null;
   venues: Venue[];
+  overview: OverviewPoint[];
   selectedVenue: Venue | null;
   onSelectVenue: (locationId: string | null) => void;
   onLocateMe: () => void;
   onReady: () => void;
-  onCenterChange: (c: Coordinates) => void;
+  onViewChange: (view: MapView) => void;
+}
+
+function viewOf(map: MaplibreMap): MapView {
+  const c = map.getCenter();
+  const b = map.getBounds();
+  return { center: { lat: c.lat, lng: c.lng }, bounds: { west: b.getWest(), south: b.getSouth(), east: b.getEast(), north: b.getNorth() } };
 }
 
 type VenueProps = Pick<Venue, "locationId" | "name" | "category" | "slug"> & { label: string };
@@ -56,11 +79,12 @@ export function MapContainer({
   mapRef,
   userPosition,
   venues,
+  overview,
   selectedVenue,
   onSelectVenue,
   onLocateMe,
   onReady,
-  onCenterChange,
+  onViewChange,
 }: MapContainerProps) {
   const [satellite, setSatellite] = useState(false);
   const [cursor, setCursor] = useState("");
@@ -96,6 +120,19 @@ export function MapContainer({
   );
 
   const venueData = useMemo(() => toFeatureCollection(venues), [venues]);
+  const overviewData = useMemo<FeatureCollection<Point, { count: number }>>(
+    () => ({
+      type: "FeatureCollection",
+      features: overview.map((o) => ({
+        type: "Feature",
+        geometry: { type: "Point", coordinates: [o.longitude, o.latitude] },
+        properties: { count: o.count },
+      })),
+    }),
+    [overview],
+  );
+  const overviewCircles = useMemo(() => overviewLayer(dark), [dark]);
+  const overviewCounts = useMemo(() => overviewCountLayer(dark), [dark]);
   const selectedData = useMemo(
     () => toFeatureCollection(selectedVenue ? [selectedVenue] : []),
     [selectedVenue],
@@ -108,6 +145,11 @@ export function MapContainer({
   const handleClick = async (e: MapLayerMouseEvent) => {
     const feature = e.features?.[0];
     if (!feature) return onSelectVenue(null);
+    if (feature.layer.id === "overview") {
+      const [lng, lat] = (feature.geometry as Point).coordinates;
+      e.target.easeTo({ center: [lng, lat], zoom: e.target.getZoom() + 2, duration: 500 });
+      return;
+    }
     if (feature.layer.id === "clusters") {
       const source = e.target.getSource(VENUE_SOURCE) as GeoJSONSource | undefined;
       const clusterId = feature.properties?.cluster_id as number | undefined;
@@ -136,14 +178,10 @@ export function MapContainer({
         onMouseLeave={() => setCursor("")}
         onClick={handleClick}
         onLoad={(e) => {
-          const c = e.target.getCenter();
-          onCenterChange({ lat: c.lat, lng: c.lng });
+          onViewChange(viewOf(e.target));
           onReady();
         }}
-        onMoveEnd={(e) => {
-          const c = e.target.getCenter();
-          onCenterChange({ lat: c.lat, lng: c.lng });
-        }}
+        onMoveEnd={(e) => onViewChange(viewOf(e.target))}
         attributionControl={false}
         style={{ width: "100%", height: "100%" }}
       >
@@ -151,6 +189,17 @@ export function MapContainer({
           <Layer {...clusters} />
           <Layer {...clusterCounts} />
           <Layer {...pinLayer} />
+        </Source>
+        <Source
+          id={OVERVIEW_SOURCE}
+          type="geojson"
+          data={overviewData}
+          cluster
+          clusterRadius={50}
+          clusterProperties={{ total: ["+", ["get", "count"]] }}
+        >
+          <Layer {...overviewCircles} />
+          <Layer {...overviewCounts} />
         </Source>
         <Source id={SELECTED_SOURCE} type="geojson" data={selectedData}>
           <Layer {...selectedLayer} />

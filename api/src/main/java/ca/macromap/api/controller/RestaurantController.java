@@ -2,7 +2,7 @@ package ca.macromap.api.controller;
 
 import ca.macromap.api.dto.LocationDetails;
 import ca.macromap.api.dto.RestaurantMenu;
-import ca.macromap.api.dto.PinsResponse;
+import ca.macromap.api.dto.MapPins;
 import ca.macromap.api.dto.RestaurantSummary;
 import ca.macromap.api.dto.SearchResponse;
 import ca.macromap.api.search.SearchService;
@@ -28,9 +28,20 @@ public class RestaurantController {
         this.searchService = searchService;
     }
 
-    @GetMapping("/restaurants/pins")
-    public PinsResponse getAllPins() {
-        return restaurantService.getAllPins();
+    @GetMapping("/pins/{x}/{y}")
+    public List<MapPins.Pin> getPinsInCell(@PathVariable int x, @PathVariable int y) {
+        return restaurantService.getPinsInCell(x, y);
+    }
+
+    @GetMapping("/pins/overview")
+    public List<MapPins.OverviewCell> getOverview() {
+        return restaurantService.getOverview();
+    }
+
+    @GetMapping("/restaurants/{slug}/nearest")
+    public List<MapPins.NearbyPin> getNearest(@PathVariable String slug, @RequestParam double lat, @RequestParam double lng,
+                                              @RequestParam(defaultValue = "20") int limit) {
+        return restaurantService.getNearest(slug, lat, lng, limit);
     }
 
     @GetMapping("/restaurants")

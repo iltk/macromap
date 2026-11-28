@@ -19,19 +19,3 @@ export function formatDistance(meters: number): string {
   if (meters < 10_000) return `${(meters / 1000).toFixed(1)} km`;
   return `${Math.round(meters / 1000)} km`;
 }
-
-export function nearest<T extends { latitude: number; longitude: number }>(
-  items: T[],
-  from: Coordinates,
-): T | null {
-  let best: T | null = null;
-  let bestD = Infinity;
-  for (const it of items) {
-    const d = distanceMeters(from, { lat: it.latitude, lng: it.longitude });
-    if (d < bestD) {
-      bestD = d;
-      best = it;
-    }
-  }
-  return best;
-}
