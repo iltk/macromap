@@ -81,12 +81,14 @@ public class SuggestionService {
                     List<MenuItem> pair = List.of(a, b);
                     double cal = SuggestionScorer.sum(pair, MenuItem::getCalories);
                     if (!SuggestionScorer.fitsCalories(cal, r)) continue;
+                    double score = SuggestionScorer.score(pair, r);
+                    if (score <= 0) continue; // same rule as single items
                     chainCombos.add(new ComboSuggestion(
                             pair.stream().map(MenuItemDto::from).toList(), ref, (int) cal,
                             dec(SuggestionScorer.sumDecimal(pair, MenuItem::getProtein)),
                             dec(SuggestionScorer.sumDecimal(pair, MenuItem::getCarbs)),
                             dec(SuggestionScorer.sumDecimal(pair, MenuItem::getFat)),
-                            round(SuggestionScorer.score(pair, r)), locs));
+                            round(score), locs));
                 }
             }
             chainCombos.sort(Comparator.comparingDouble(ComboSuggestion::score).reversed());
