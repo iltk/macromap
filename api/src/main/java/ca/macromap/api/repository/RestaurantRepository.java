@@ -23,7 +23,8 @@ public interface RestaurantRepository extends JpaRepository<Restaurant, Long> {
             (SELECT MIN(m.calories) FROM MenuItem m WHERE m.restaurant = r),
             (SELECT MAX(m.protein) FROM MenuItem m WHERE m.restaurant = r),
             (SELECT COUNT(m) FROM MenuItem m WHERE m.restaurant = r
-                AND m.calories <= :maxCalories AND m.protein >= :minProtein AND m.carbs <= :maxCarbs))
+                AND m.calories <= :maxCalories AND m.protein >= :minProtein AND m.carbs <= :maxCarbs
+                AND (m.source IS NULL OR LOWER(m.source) NOT LIKE '%needs check%')))
         FROM Restaurant r
         ORDER BY LOWER(r.name)
         """)
