@@ -1,9 +1,8 @@
 import { useState } from "react";
 import { notify } from "../../stores/notify";
-import { clearPlan, logPlan, saveOrder, setPlanQty, addToPlan, slotForTime, SLOT_LABELS, SLOTS, totalsOf, useToday, useTracker, type MealSlot } from "../../stores/tracker";
+import { clearPlan, saveOrder, setPlanQty, addToPlan, totalsOf, useOrder } from "../../stores/order";
 import { toItemRef } from "../../stores/compare";
 import type { MenuItem } from "../../types/venues";
-import { dayKey } from "../../utils/dates";
 import { MACRO_COLORS } from "../../utils/macros";
 import { lighterSwap } from "../../utils/swaps";
 import { FoodImage } from "../media/FoodImage";
@@ -15,9 +14,7 @@ import { QtyStepper } from "../ui/QtyStepper";
 const r = Math.round;
 
 export function OrderReceipt({ menus }: { menus: Map<string, MenuItem[]> }) {
-  const { plan } = useTracker();
-  const today = useToday();
-  const [slot, setSlot] = useState<MealSlot>(() => slotForTime());
+  const { plan } = useOrder();
   const [naming, setNaming] = useState<string | null>(null);
   const t = totalsOf(plan);
   const kcalP = t.protein * 4, kcalC = t.carbs * 4, kcalF = t.fat * 9;
@@ -115,37 +112,6 @@ export function OrderReceipt({ menus }: { menus: Map<string, MenuItem[]> }) {
           ))}
         </dl>
 
-        {today.targets && today.left && (
-          <p
-            className={`mt-4 rounded-md px-3 py-2 text-sm tabular-nums ${
-              today.left.calories - t.calories < 0 ? "bg-danger-soft text-danger-ink" : "bg-accent-soft text-accent-ink"
-            }`}
-          >
-            {today.left.calories - t.calories >= 0
-              ? `Leaves ${r(today.left.calories - t.calories)} cal for today`
-              : `${r(t.calories - today.left.calories)} cal over today's target`}
-            {today.left.protein - t.protein > 0 ? ` · ${r(today.left.protein - t.protein)} g protein to go` : " · protein target reached"}
-          </p>
-        )}
-
-        <div className="mt-4 flex flex-wrap items-center gap-2">
-          <select value={slot} onChange={(e) => setSlot(e.target.value as MealSlot)} aria-label="Log as" className={`${ui.select} h-9`}>
-            {SLOTS.map((s) => (
-              <option key={s} value={s}>
-                {SLOT_LABELS[s]}
-              </option>
-            ))}
-          </select>
-          <button
-            type="button"
-            onClick={() => {
-              undoable(`Logged ${t.count} ${t.count === 1 ? "item" : "items"} to ${SLOT_LABELS[slot].toLowerCase()}`, () => logPlan(dayKey(), slot));
-            }}
-            className={ui.btnPrimary}
-          >
-            Log to tracker
-          </button>
-        </div>
         {naming !== null ? (
           <form
             className="mt-3 flex gap-2"
@@ -153,7 +119,7 @@ export function OrderReceipt({ menus }: { menus: Map<string, MenuItem[]> }) {
               e.preventDefault();
               const saved = saveOrder(naming);
               setNaming(null);
-              if (saved) notify(`Saved “${saved.name}”. Find it in Build and Quick add`);
+              if (saved) notify(`Saved “${saved.name}”. Find it on the Build page`);
             }}
           >
             <input autoFocus value={naming} onChange={(e) => setNaming(e.target.value)} aria-label="Order name" className={`${ui.input} h-8`} />

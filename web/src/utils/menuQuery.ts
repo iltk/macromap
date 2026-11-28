@@ -1,6 +1,4 @@
 import type { MenuItem } from "../types/venues";
-import { allergenStatus } from "./allergens";
-import { fitsLimits, type MacroLimits } from "./goals";
 import { proteinDensity } from "./macros";
 
 export type MenuSort = "menu" | "calories" | "protein" | "density";
@@ -16,10 +14,9 @@ export interface MenuQuery {
   text: string;
   section: string; // "all" or a menu category
   sort: MenuSort;
-  onlyFits: boolean;
 }
 
-export const DEFAULT_QUERY: MenuQuery = { text: "", section: "all", sort: "menu", onlyFits: true };
+export const DEFAULT_QUERY: MenuQuery = { text: "", section: "all", sort: "menu" };
 
 export const sectionOf = (m: MenuItem) => m.menuCategory ?? "Other";
 
@@ -30,26 +27,12 @@ export function menuSections(menu: MenuItem[]): [string, number][] {
   return [...seen.entries()];
 }
 
-/**
- * Filters and sorts a menu for the viewer's preferences.
- * Allergens are always enforced; the goal only when `onlyFits` is on.
- */
-export function queryMenu(menu: MenuItem[], q: MenuQuery, limits: MacroLimits, avoid: string[]) {
+/** Filters a menu by section and text, then sorts it. */
+export function queryMenu(menu: MenuItem[], q: MenuQuery) {
   const needle = q.text.trim().toLowerCase();
-  const hidden = { contains: 0, unknown: 0 };
-  let fitCount = 0;
-
   const list = menu.filter((m) => {
     if (q.section !== "all" && sectionOf(m) !== q.section) return false;
-    if (needle && !m.name.toLowerCase().includes(needle)) return false;
-    const allergen = allergenStatus(m, avoid);
-    if (allergen !== "ok") {
-      hidden[allergen]++;
-      return false;
-    }
-    const fits = fitsLimits(m, limits);
-    if (fits) fitCount++;
-    return !q.onlyFits || fits;
+    return !needle || m.name.toLowerCase().includes(needle);
   });
 
   const by = (f: (m: MenuItem) => number | null, dir: 1 | -1) =>
@@ -70,5 +53,5 @@ export function queryMenu(menu: MenuItem[], q: MenuQuery, limits: MacroLimits, a
           ? by(proteinDensity, -1)
           : list;
 
-  return { items, hidden, fitCount };
+  return { items };
 }

@@ -1,6 +1,5 @@
 package ca.macromap.api.search;
 
-import ca.macromap.api.dto.MacroGoal;
 import ca.macromap.api.dto.RestaurantSummary;
 import ca.macromap.api.dto.SearchResponse;
 import ca.macromap.api.dto.SearchResponse.MenuItemHit;
@@ -41,7 +40,7 @@ public class SearchService {
     }
 
     private List<RestaurantHit> findRestaurants(SearchQuery q) {
-        return restaurants.findAllSummaries(MacroGoal.NONE.caloriesCeiling(), MacroGoal.NONE.proteinFloor(), MacroGoal.NONE.carbsCeiling())
+        return restaurants.findAllSummaries()
                 .stream()
                 .filter(r -> r.locationCount() > 0)
                 .map(r -> new Scored<>(r, q.matchScore(r.name() + " " + r.category())))

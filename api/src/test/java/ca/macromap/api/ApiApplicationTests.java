@@ -41,16 +41,6 @@ class ApiApplicationTests {
 	}
 
 	@Test
-	void nearbySuggestionsComeWithClosestLocationsFirst() throws Exception {
-		mvc.perform(get("/api/suggestions")
-						.param("calories", "900").param("protein", "40")
-						.param("lat", "43.6532").param("lng", "-79.3832").param("radiusKm", "5"))
-				.andExpect(status().isOk())
-				.andExpect(jsonPath("$.items[0].locations[0].distanceMeters").isNumber())
-				.andExpect(jsonPath("$.items[0].locations.length()").value(org.hamcrest.Matchers.lessThanOrEqualTo(3)));
-	}
-
-	@Test
 	void healthIsUp() throws Exception {
 		mvc.perform(get("/actuator/health"))
 				.andExpect(status().isOk())

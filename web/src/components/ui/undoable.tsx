@@ -1,15 +1,15 @@
 import { notify } from "../../stores/notify";
-import { restoreTracker, trackerSnapshot } from "../../stores/tracker";
+import { orderSnapshot, restoreOrder } from "../../stores/order";
 
-/** Runs a tracker change and offers Undo, which restores the tracker exactly as it was. */
+/** Runs an order change and offers Undo, which restores the order exactly as it was. */
 export function undoable(message: string, change: () => void) {
-  const before = trackerSnapshot();
+  const before = orderSnapshot();
   change();
   notify(message, (close) => (
     <button
       type="button"
       onClick={() => {
-        restoreTracker(before);
+        restoreOrder(before);
         close();
       }}
       className="shrink-0 font-semibold text-white underline underline-offset-2"
@@ -19,7 +19,7 @@ export function undoable(message: string, change: () => void) {
   ));
 }
 
-/** Same, for changes outside the tracker that bring their own restore. */
+/** Same, for changes outside the order that bring their own restore. */
 export function undoableWith(message: string, change: () => void, restore: () => void) {
   change();
   notify(message, (close) => (

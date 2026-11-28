@@ -34,28 +34,21 @@ interface MapContainerProps {
   venues: Venue[];
   selectedVenue: Venue | null;
   /** slug -> number of menu items that fit the viewer's goal; null when no goal is set. */
-  fitsBySlug: Map<string, number> | null;
   onSelectVenue: (locationId: string | null) => void;
   onLocateMe: () => void;
   onReady: () => void;
   onCenterChange: (c: Coordinates) => void;
 }
 
-type VenueProps = Pick<Venue, "locationId" | "name" | "category" | "slug"> & { label: string; dim: boolean };
+type VenueProps = Pick<Venue, "locationId" | "name" | "category" | "slug"> & { label: string };
 
-function pinLabel(v: Venue, fitsBySlug: Map<string, number> | null) {
-  if (!fitsBySlug) return { label: v.name, dim: false };
-  const fits = fitsBySlug.get(v.slug) ?? 0;
-  return { label: fits > 0 ? `${v.name} · ${fits} fit` : v.name, dim: fits === 0 };
-}
-
-function toFeatureCollection(venues: Venue[], fitsBySlug: Map<string, number> | null): FeatureCollection<Point, VenueProps> {
+function toFeatureCollection(venues: Venue[]): FeatureCollection<Point, VenueProps> {
   return {
     type: "FeatureCollection",
     features: venues.map((v) => ({
       type: "Feature",
       geometry: { type: "Point", coordinates: [v.longitude, v.latitude] },
-      properties: { locationId: v.locationId, name: v.name, category: v.category, slug: v.slug, ...pinLabel(v, fitsBySlug) },
+      properties: { locationId: v.locationId, name: v.name, category: v.category, slug: v.slug, label: v.name },
     })),
   };
 }
@@ -65,7 +58,6 @@ export function MapContainer({
   userPosition,
   venues,
   selectedVenue,
-  fitsBySlug,
   onSelectVenue,
   onLocateMe,
   onReady,
@@ -104,10 +96,10 @@ export function MapContainer({
     [mapRef],
   );
 
-  const venueData = useMemo(() => toFeatureCollection(venues, fitsBySlug), [venues, fitsBySlug]);
+  const venueData = useMemo(() => toFeatureCollection(venues), [venues]);
   const selectedData = useMemo(
-    () => toFeatureCollection(selectedVenue ? [selectedVenue] : [], fitsBySlug),
-    [selectedVenue, fitsBySlug],
+    () => toFeatureCollection(selectedVenue ? [selectedVenue] : []),
+    [selectedVenue],
   );
   const pinLayer = useMemo(() => venuePinLayer(selectedVenue?.locationId ?? null, dark), [selectedVenue, dark]);
   const selectedLayer = useMemo(() => selectedPinLayer(dark), [dark]);

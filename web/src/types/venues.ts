@@ -30,7 +30,6 @@ export interface MenuItem {
   /** Photo URL or app path; null = show a placeholder. */
   imageUrl: string | null;
   /** Allergen codes; null = unknown (no data), [] = verified none. */
-  allergens: string[] | null;
 }
 
 /** GET /api/locations/{id} */
@@ -95,7 +94,6 @@ export interface RestaurantSummary {
   lightestCalories: number | null;
   topProtein: number | null;
   /** Items that fit the requested goal (or all items with full macros when no goal). */
-  matchingItems: number;
 }
 
 /** GET /api/restaurants/{slug} */
@@ -113,43 +111,3 @@ export interface RestaurantMenu {
 }
 
 /** GET /api/suggestions */
-export interface SuggestionRestaurant {
-  restaurantId: number;
-  slug: string;
-  name: string;
-  category: VenueCategory;
-  brandColor: string | null;
-  logoUrl: string | null;
-}
-
-export interface SuggestionLocation {
-  locationId: string;
-  address: string;
-  latitude: number;
-  longitude: number;
-  distanceMeters: number;
-  openingHours: string | null;
-}
-
-interface ItemSuggestion {
-  item: MenuItem;
-  restaurant: SuggestionRestaurant;
-  score: number;
-  locations: SuggestionLocation[];
-}
-
-interface ComboSuggestion {
-  items: MenuItem[];
-  restaurant: SuggestionRestaurant;
-  calories: number;
-  protein: number;
-  carbs: number;
-  fat: number;
-  score: number;
-  locations: SuggestionLocation[];
-}
-
-export interface SuggestionResponse {
-  items: ItemSuggestion[];
-  combos: ComboSuggestion[];
-}

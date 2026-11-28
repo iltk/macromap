@@ -68,8 +68,6 @@ export function venuePinLayer(selectedId: string | null, dark = false): SymbolLa
     layout: pinLayout(false),
     paint: {
       // pins whose menu has nothing for the active goal fade into the background
-      "icon-opacity": ["case", ["get", "dim"], 0.3, 1],
-      "text-opacity": ["case", ["get", "dim"], 0.45, 1],
       "text-color": dark ? "#e2dfd8" : "#2f2d29",
       "text-halo-color": dark ? "#1c1b19" : "#ffffff",
       "text-halo-width": 1.5,

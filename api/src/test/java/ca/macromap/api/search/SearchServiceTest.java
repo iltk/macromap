@@ -51,9 +51,9 @@ class SearchServiceTest {
                 item(aw, "Grandpa Burger", "Burger", 760, 53, 35),
                 item(aw, "Chicken Nuggets (10 pc)", "Chicken", 450, 24, 27),
                 item(aw, "Big Mac", "Burger", 550, 25, 45)));
-        when(restaurants.findAllSummaries(anyInt(), any(), any())).thenReturn(List.of(
-                new RestaurantSummary(1L, "aw", "A&W", "restaurant", null, null, null, 68L, 5L, 340, BigDecimal.TEN, 5L),
-                new RestaurantSummary(2L, "tim-hortons", "Tim Hortons", "cafe", null, null, null, 451L, 0L, null, null, 0L)));
+        when(restaurants.findAllSummaries()).thenReturn(List.of(
+                new RestaurantSummary(1L, "aw", "A&W", "restaurant", null, null, null, 68L, 5L, 340, BigDecimal.TEN),
+                new RestaurantSummary(2L, "tim-hortons", "Tim Hortons", "cafe", null, null, null, 451L, 0L, null, null)));
     }
 
     private List<String> names(String q) {

@@ -9,9 +9,7 @@ import { NearbyList } from "../components/place/NearbyList";
 import { PlaceDetails, type PlaceTab } from "../components/place/PlaceDetails";
 import { SearchBar } from "../components/search/SearchBar";
 import { Toast } from "../components/ui/Toast";
-import { Icon } from "../components/ui/icons";
 import { useMapVenues } from "../hooks/useMapVenues";
-import { useRestaurantSummaries } from "../hooks/useRestaurantSummaries";
 import { useBottomSheet } from "../hooks/useBottomSheet";
 import { useGeolocation } from "../hooks/useGeolocation";
 import { useLocationDetails } from "../hooks/useLocationDetails";
@@ -19,7 +17,6 @@ import { useNow } from "../hooks/useNow";
 import { useToast } from "../hooks/useToast";
 import { useVenueData } from "../hooks/useVenueData";
 import { addRecent, toPlaceRef, type PlaceRef } from "../stores/places";
-import { usePrefs } from "../stores/prefs";
 import type { Coordinates, MenuItemHit, RestaurantHit, Venue } from "../types/venues";
 import { type MapFilterState } from "../utils/filter";
 import { TORONTO, distanceMeters, nearest } from "../utils/geo";
@@ -38,7 +35,6 @@ export function MapPage() {
   const { venues, isLoading: venuesLoading, error: venuesError } = useVenueData();
   const { coords: userPosition } = useGeolocation();
   const now = useNow();
-  const prefs = usePrefs();
   const toast = useToast();
 
   const [selectedId, setSelectedId] = useState<string | null>(() => searchParams.get("place"));
@@ -72,7 +68,6 @@ export function MapPage() {
   }, []);
 
   const { visible: visibleVenues, hiddenUnknownHours } = useMapVenues(venues, filters, now);
-  const { fitsBySlug } = useRestaurantSummaries();
 
   const selectedVenue: Venue | null = useMemo(() => {
     if (!selectedId) return null;
@@ -259,7 +254,6 @@ export function MapPage() {
             userPosition={userPosition}
             venues={visibleVenues}
             selectedVenue={selectedVenue}
-            fitsBySlug={fitsBySlug}
             onSelectVenue={(id) => selectLocation(id)}
             onReady={() => setMapReady(true)}
             onCenterChange={setCenter}
@@ -269,12 +263,6 @@ export function MapPage() {
             {venuesLoading && <Note>Loading places…</Note>}
             {!HAS_MAP_KEY && <Note>Missing VITE_MAPTILER_KEY in web/.env.local</Note>}
             {outsideCoverage && <Note>MacroMap covers Ontario for now</Note>}
-            {fitsBySlug && (
-              <Note>
-                <Icon name="tune" className="mr-1 inline h-3.5 w-3.5 align-[-2px]" />
-                Faded pins have nothing for {prefs.goalName?.toLowerCase()}
-              </Note>
-            )}
             {filters.openNow && hiddenUnknownHours > 0 && <Note>{hiddenUnknownHours} places hidden: hours unknown</Note>}
           </div>
         </div>

@@ -4,15 +4,11 @@ import { fetchRestaurantMenu } from "../api/venues";
 import { SiteHeader } from "../components/layout/SiteHeader";
 import { MenuList } from "../components/menu/MenuList";
 import { MenuToolbar } from "../components/menu/MenuToolbar";
-import { TopPick } from "../components/menu/TopPick";
-import { AllergenNotice } from "../components/restaurants/AllergenNotice";
 import { RestaurantLogo } from "../components/restaurants/RestaurantLogo";
 import { Icon } from "../components/ui/icons";
 import { ui } from "../components/ui/styles";
 import { useApi } from "../hooks/useApi";
-import { usePrefs } from "../stores/prefs";
 import type { RestaurantMenu } from "../types/venues";
-import { bestPick } from "../utils/macros";
 import { DEFAULT_QUERY, menuSections, queryMenu, type MenuQuery } from "../utils/menuQuery";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Segmented } from "../components/ui/Segmented";
@@ -54,17 +50,15 @@ export function RestaurantMenuPage() {
 
 function MenuView({ restaurant }: { restaurant: RestaurantMenu }) {
   const [searchParams] = useSearchParams();
-  const prefs = usePrefs();
   const [query, setQuery] = useState<MenuQuery>(DEFAULT_QUERY);
-  const [focusItemId, setFocusItemId] = useState<string | null>(() => searchParams.get("item"));
+  const focusItemId = searchParams.get("item");
   const [view, setView] = useState<"cards" | "table">("cards");
   const { menu } = restaurant;
 
   const result = useMemo(
-    () => queryMenu(menu, { ...query, onlyFits: prefs.goalActive && query.onlyFits }, prefs.limits, prefs.avoid),
-    [menu, query, prefs.goalActive, prefs.limits, prefs.avoid],
+    () => queryMenu(menu, query),
+    [menu, query],
   );
-  const pick = useMemo(() => bestPick(menu, { id: "", label: "", rule: "", limits: prefs.limits }, prefs.avoid), [menu, prefs.limits, prefs.avoid]);
 
   return (
     <>
@@ -120,17 +114,12 @@ function MenuView({ restaurant }: { restaurant: RestaurantMenu }) {
               sections={menuSections(menu)}
               total={menu.length}
               shown={result.items.length}
-              fitCount={result.fitCount}
               placeholder={`Search ${restaurant.name}'s menu`}
             />
-            <AllergenNotice {...result.hidden} />
           </div>
 
           <div className="min-w-0 space-y-3">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="min-w-0">
-                {pick && prefs.goalActive && <TopPick item={pick} forGoal={prefs.goalName} onShow={() => setFocusItemId(pick.id)} />}
-              </div>
+            <div className="flex flex-wrap items-center justify-end gap-3">
               <Segmented
                 label="View"
                 value={view}

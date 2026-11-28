@@ -12,11 +12,11 @@ import org.springframework.web.filter.OncePerRequestFilter;
 import java.io.IOException;
 import java.util.List;
 
-/** Limits the two endpoints that load the whole catalog (search and suggestions), per client IP. */
+/** Limits search, the one endpoint that scans the menu catalog, per client IP. */
 @Component
 public class RateLimitFilter extends OncePerRequestFilter {
 
-    private static final List<String> LIMITED = List.of("/api/search", "/api/suggestions");
+    private static final List<String> LIMITED = List.of("/api/search");
 
     private final RateLimiter limiter;
 

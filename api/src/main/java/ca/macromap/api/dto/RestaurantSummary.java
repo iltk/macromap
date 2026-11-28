@@ -7,7 +7,6 @@ import java.math.BigDecimal;
  *
  * @param lightestCalories lowest-calorie item on the menu (null when there's no nutrition data)
  * @param topProtein       highest protein (g) of any single item
- * @param matchingItems    items that fit the requested macro goal (all items with full macros when no goal)
  */
 public record RestaurantSummary(
         Long restaurantId,
@@ -20,6 +19,5 @@ public record RestaurantSummary(
         Long locationCount,
         Long menuItemCount,
         Integer lightestCalories,
-        BigDecimal topProtein,
-        Long matchingItems
+        BigDecimal topProtein
 ) {}

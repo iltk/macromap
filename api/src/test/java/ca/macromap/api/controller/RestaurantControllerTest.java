@@ -1,7 +1,6 @@
 package ca.macromap.api.controller;
 
 import ca.macromap.api.dto.LocationDetails;
-import ca.macromap.api.dto.MacroGoal;
 import ca.macromap.api.dto.MenuItemDto;
 import ca.macromap.api.dto.RestaurantMenu;
 import ca.macromap.api.dto.RestaurantPin;
@@ -58,7 +57,7 @@ class RestaurantControllerTest {
     @Test
     void locationDetailsIncludesMenu() throws Exception {
         MenuItemDto item = new MenuItemDto(UUID.randomUUID(), "Teen Burger", "Beef burger with bacon", "Burger", "250 g", 500,
-                new BigDecimal("27"), new BigDecimal("36"), new BigDecimal("30"), "test", "/images/menu/aw/teen.jpg", List.of("milk", "wheat"));
+                new BigDecimal("27"), new BigDecimal("36"), new BigDecimal("30"), "test", "/images/menu/aw/teen.jpg");
         when(service.getLocationDetails(LOC_ID)).thenReturn(new LocationDetails(
                 LOC_ID, 1L, "aw", "A&W", "restaurant", "#e36b0a", null, "https://web.aw.ca/", "85 Front Street East, Toronto, ON",
                 "Toronto", null, "24/7", new BigDecimal("43.648832"), new BigDecimal("-79.372345"), List.of(item)));
@@ -69,35 +68,21 @@ class RestaurantControllerTest {
                 .andExpect(jsonPath("$.openingHours").value("24/7"))
                 .andExpect(jsonPath("$.menu[0].name").value("Teen Burger"))
                 .andExpect(jsonPath("$.menu[0].calories").value(500))
-                .andExpect(jsonPath("$.menu[0].allergens[1]").value("wheat"))
                 .andExpect(jsonPath("$.menu[0].imageUrl").value("/images/menu/aw/teen.jpg"));
     }
 
     @Test
     void restaurantDirectoryListsSummaries() throws Exception {
-        when(service.getAllRestaurants(new MacroGoal(null, null, null))).thenReturn(List.of(
+        when(service.getAllRestaurants()).thenReturn(List.of(
                 new RestaurantSummary(1L, "aw", "A&W", "restaurant", "Burgers", "#e36b0a", "/logos/aw.svg", 68L, 53L,
-                        35, new BigDecimal("56"), 53L)));
+                        35, new BigDecimal("56"))));
 
         mvc.perform(get("/api/restaurants"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$[0].slug").value("aw"))
                 .andExpect(jsonPath("$[0].locationCount").value(68))
                 .andExpect(jsonPath("$[0].lightestCalories").value(35))
-                .andExpect(jsonPath("$[0].logoUrl").value("/logos/aw.svg"))
-                .andExpect(jsonPath("$[0].matchingItems").value(53));
-    }
-
-    @Test
-    void restaurantDirectoryPassesMacroGoal() throws Exception {
-        MacroGoal goal = new MacroGoal(500, new BigDecimal("30"), null);
-        when(service.getAllRestaurants(goal)).thenReturn(List.of(
-                new RestaurantSummary(1L, "aw", "A&W", "restaurant", null, null, null, 68L, 53L,
-                        35, new BigDecimal("56"), 4L)));
-
-        mvc.perform(get("/api/restaurants").param("maxCalories", "500").param("minProtein", "30"))
-                .andExpect(status().isOk())
-                .andExpect(jsonPath("$[0].matchingItems").value(4));
+                .andExpect(jsonPath("$[0].logoUrl").value("/logos/aw.svg"));
     }
 
     @Test

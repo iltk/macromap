@@ -1,13 +1,12 @@
-import { useTracker } from "../../stores/tracker";
-import { logWithNotice } from "./logWithNotice";
+import { addToPlan, useOrder } from "../../stores/order";
+import { notify } from "../../stores/notify";
 import { toggleCompare, useCompare, type ItemRef } from "../../stores/compare";
-import { dayKey } from "../../utils/dates";
 import { Icon } from "../ui/icons";
 
 export function ItemActions({ item, iconOnly = false }: { item: ItemRef; iconOnly?: boolean }) {
-  const { days } = useTracker();
+  const { plan } = useOrder();
   const { compare } = useCompare();
-  const loggedToday = (days[dayKey()] ?? []).filter((e) => e.item.id === item.id).reduce((n, e) => n + e.qty, 0);
+  const inOrder = plan.find((p) => p.item.id === item.id)?.qty ?? 0;
   const comparing = compare.some((c) => c.id === item.id);
   const base = "inline-flex h-7 items-center gap-1 rounded-md px-2 text-xs font-medium";
 
@@ -15,14 +14,17 @@ export function ItemActions({ item, iconOnly = false }: { item: ItemRef; iconOnl
     <span className="inline-flex shrink-0 gap-1">
       <button
         type="button"
-        onClick={() => logWithNotice(item)}
-        title={loggedToday ? `Logged today (×${loggedToday}). Log another` : "Log to today"}
-        aria-label={`Log ${item.name} to today`}
-        className={`${base} ${loggedToday ? "bg-accent-soft text-accent-ink" : "font-semibold text-accent-ink hover:bg-accent-soft"}`}
+        onClick={() => {
+          addToPlan(item);
+          notify(`Added ${item.name} to your order`);
+        }}
+        title={inOrder ? `In your order (×${inOrder}). Add another` : "Add to your order"}
+        aria-label={`Add ${item.name} to your order`}
+        className={`${base} ${inOrder ? "bg-accent-soft text-accent-ink" : "font-semibold text-accent-ink hover:bg-accent-soft"}`}
       >
-        <Icon name={loggedToday ? "check" : "add"} className="h-3.5 w-3.5" />
-        <span className={iconOnly ? "sr-only" : ""}>{loggedToday ? `Logged${loggedToday > 1 ? ` ×${loggedToday}` : ""}` : "Add"}</span>
-        {iconOnly && loggedToday > 1 && <span className="tabular-nums">{loggedToday}</span>}
+        <Icon name={inOrder ? "check" : "add"} className="h-3.5 w-3.5" />
+        <span className={iconOnly ? "sr-only" : ""}>{inOrder ? `In order${inOrder > 1 ? ` ×${inOrder}` : ""}` : "Add"}</span>
+        {iconOnly && inOrder > 1 && <span className="tabular-nums">{inOrder}</span>}
       </button>
       <button
         type="button"

@@ -1,7 +1,6 @@
 import type { Ref } from "react";
 import { toItemRef } from "../../stores/compare";
 import type { MenuItem } from "../../types/venues";
-import { allergenLabel } from "../../utils/allergens";
 import { needsCheck } from "../../utils/macros";
 import { sectionOf } from "../../utils/menuQuery";
 import { FoodImage } from "../media/FoodImage";
@@ -23,9 +22,7 @@ export function MenuCard({
 }) {
   const subline =
     item.description ??
-    [item.servingSize && `${item.servingSize} serving`, item.allergens?.length ? `contains ${item.allergens.map(allergenLabel).join(", ").toLowerCase()}` : null]
-      .filter(Boolean)
-      .join(" · ");
+    (item.servingSize ? `${item.servingSize} serving` : "");
 
   return (
     <li

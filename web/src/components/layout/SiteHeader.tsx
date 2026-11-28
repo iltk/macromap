@@ -1,7 +1,6 @@
 import { Link, NavLink } from "react-router";
-import { usePrefs } from "../../stores/prefs";
 import { useCompare } from "../../stores/compare";
-import { useToday } from "../../stores/tracker";
+import { setThemePref, useResolvedTheme } from "../../stores/theme";
 import { openSheet } from "../../stores/ui";
 import { Icon } from "../ui/icons";
 
@@ -23,9 +22,8 @@ const navCls = ({ isActive }: { isActive: boolean }) =>
   }`;
 
 export function SiteHeader({ fullWidth = false }: { fullWidth?: boolean }) {
-  const prefs = usePrefs();
   const { compare } = useCompare();
-  const today = useToday();
+  const theme = useResolvedTheme();
 
   return (
     <header className="sticky top-0 z-40 shrink-0 border-b border-gray-200 bg-white">
@@ -41,14 +39,6 @@ export function SiteHeader({ fullWidth = false }: { fullWidth?: boolean }) {
           <NavLink to="/build" className={navCls}>
             Build
           </NavLink>
-          <NavLink to="/tracker" className={navCls}>
-            Tracker
-            {today.left && (
-              <span className={`ml-1.5 hidden rounded px-1.5 text-xs font-medium tabular-nums sm:inline ${today.left.calories < 0 ? "bg-danger-soft text-danger-ink" : "bg-gray-100 text-gray-700"}`}>
-                {today.left.calories < 0 ? `${Math.round(-today.left.calories)} over` : `${Math.round(today.left.calories)} left`}
-              </span>
-            )}
-          </NavLink>
         </nav>
 
         <div className="ml-auto flex items-center gap-2">
@@ -60,17 +50,12 @@ export function SiteHeader({ fullWidth = false }: { fullWidth?: boolean }) {
           )}
           <button
             type="button"
-            onClick={() => openSheet("prefs")}
-            className={`inline-flex h-9 max-w-[16rem] items-center gap-1.5 rounded-md border px-2.5 text-sm ${
-              prefs.active
-                ? "border-accent bg-accent-soft text-accent-ink"
-                : "border-gray-300 bg-white text-gray-800 hover:bg-gray-50"
-            }`}
-            title={prefs.active ? prefs.summary : "Set a goal and allergens to avoid"}
+            onClick={() => setThemePref(theme === "dark" ? "light" : "dark")}
+            aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+            title={theme === "dark" ? "Light theme" : "Dark theme"}
+            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-gray-300 bg-white text-gray-700 hover:bg-gray-50"
           >
-            <Icon name="tune" className="h-4 w-4 shrink-0" />
-            <span className="hidden truncate sm:inline">{prefs.active ? prefs.summary : "Preferences"}</span>
-            <span className="sr-only sm:hidden">Preferences</span>
+            <Icon name={theme === "dark" ? "sun" : "moon"} className="h-4 w-4" />
           </button>
         </div>
       </div>

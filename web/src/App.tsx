@@ -3,7 +3,6 @@ import { Sheets } from "./components/sheets/Sheets";
 import { Notifier } from "./components/ui/Notifier";
 import { Welcome } from "./components/onboarding/Welcome";
 import { useShortcuts } from "./hooks/useShortcuts";
-import { TrackerPage } from "./pages/TrackerPage";
 import { BuildPage } from "./pages/BuildPage";
 import { ThemeController } from "./stores/theme";
 import { MapPage } from "./pages/MapPage";
@@ -20,7 +19,6 @@ function App() {
         <Route path="/restaurants" element={<RestaurantsPage />} />
         <Route path="/restaurants/:slug" element={<RestaurantMenuPage />} />
         <Route path="/build" element={<BuildPage />} />
-        <Route path="/tracker" element={<TrackerPage />} />
         <Route path="*" element={<MapPage />} />
       </Routes>
       <Sheets />

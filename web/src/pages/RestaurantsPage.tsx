@@ -8,20 +8,15 @@ import { ui } from "../components/ui/styles";
 import { useApi } from "../hooks/useApi";
 import { useRestaurantSummaries } from "../hooks/useRestaurantSummaries";
 import { useDebouncedValue } from "../hooks/useDebouncedValue";
-import { usePrefs } from "../stores/prefs";
-import { PrefsNote } from "../components/ui/PrefsNote";
-import { openSheet } from "../stores/ui";
 import type { RestaurantSummary } from "../types/venues";
 import { EmptyState } from "../components/ui/EmptyState";
 
-type SortKey = "match" | "az" | "locations";
+type SortKey = "az" | "locations";
 
 export function RestaurantsPage() {
-  const prefs = usePrefs();
   const { data: restaurants, error, isLoading, retry } = useRestaurantSummaries();
   const [query, setQuery] = useState("");
-  const [sortChoice, setSortChoice] = useState<SortKey | null>(null);
-  const sort: SortKey = sortChoice ?? (prefs.goalActive ? "match" : "az");
+  const [sort, setSort] = useState<SortKey>("az");
   const debounced = useDebouncedValue(query.trim(), 200);
   const dishes = useApi(debounced.length >= 2 ? `search:${debounced}` : null, (signal) => searchPlaces(debounced, signal));
 
@@ -35,7 +30,6 @@ export function RestaurantsPage() {
       (r) => !needle || r.name.toLowerCase().includes(needle) || (r.description ?? "").toLowerCase().includes(needle),
     );
     const byName = (a: RestaurantSummary, b: RestaurantSummary) => a.name.localeCompare(b.name);
-    if (sort === "match") return [...list].sort((a, b) => b.matchingItems - a.matchingItems || b.menuItemCount - a.menuItemCount || byName(a, b));
     if (sort === "locations") return [...list].sort((a, b) => b.locationCount - a.locationCount || byName(a, b));
     return [...list].sort(byName);
   }, [restaurants, query, sort]);
@@ -47,21 +41,7 @@ export function RestaurantsPage() {
       <SiteHeader />
       <main className="mx-auto max-w-5xl px-4 pt-8 pb-16 sm:px-5">
         <h1 className="text-2xl font-bold text-gray-900">Restaurants</h1>
-        <p className="mt-1 text-gray-600">Fast-food menus in Ontario, with calories, protein, carbs and fat for every item.</p>
-
-        <PrefsNote className="mt-4 text-sm" />
-        <p className="mt-1 text-sm text-gray-700">
-          {prefs.goalActive ? (
-            <>Tiles count the items that fit {prefs.goalName?.toLowerCase()} ({prefs.goalRule}).</>
-          ) : (
-            <>
-              <button type="button" onClick={() => openSheet("prefs")} className={ui.link}>
-                Set a goal
-              </button>{" "}
-              to see how much of each menu fits it.
-            </>
-          )}
-        </p>
+        <p className="mt-1 text-gray-600">Restaurant menus in Ontario, with calories, protein, carbs and fat for every item.</p>
 
         <div className="mt-5 flex flex-col gap-2 sm:flex-row">
           <div className="relative flex-1">
@@ -76,8 +56,7 @@ export function RestaurantsPage() {
               className={`${ui.input} pl-8`}
             />
           </div>
-          <select value={sort} onChange={(e) => setSortChoice(e.target.value as SortKey)} aria-label="Sort restaurants" className={ui.select}>
-            <option value="match">Most items that fit</option>
+          <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)} aria-label="Sort restaurants" className={ui.select}>
             <option value="az">A to Z</option>
             <option value="locations">Most locations</option>
           </select>
@@ -134,7 +113,7 @@ export function RestaurantsPage() {
           ) : (
             <ul className={`grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4 ${isLoading ? "opacity-70" : ""}`}>
               {visible.map((r) => (
-                <RestaurantTile key={r.slug} r={r} goalActive={prefs.goalActive} />
+                <RestaurantTile key={r.slug} r={r} />
               ))}
             </ul>
           )}
@@ -144,7 +123,7 @@ export function RestaurantsPage() {
   );
 }
 
-function RestaurantTile({ r, goalActive }: { r: RestaurantSummary; goalActive: boolean }) {
+function RestaurantTile({ r }: { r: RestaurantSummary }) {
   const hasMenu = r.menuItemCount > 0;
   return (
     <li>
@@ -162,11 +141,6 @@ function RestaurantTile({ r, goalActive }: { r: RestaurantSummary; goalActive: b
             <span className="block text-gray-700">
               {!hasMenu ? (
                 <span className="text-gray-400">No nutrition info yet</span>
-              ) : goalActive ? (
-                <>
-                  <span className={`font-semibold ${r.matchingItems > 0 ? "text-accent-ink" : "text-gray-900"}`}>{r.matchingItems}</span> of{" "}
-                  {r.menuItemCount} items fit
-                </>
               ) : (
                 <>{r.menuItemCount} menu items</>
               )}

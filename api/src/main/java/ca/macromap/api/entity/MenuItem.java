@@ -50,8 +50,6 @@ public class MenuItem {
     @Column(name = "fat", precision = 5, scale = 2)
     private BigDecimal fat;
 
-    @Column(name = "allergens")
-    private String allergens;
 
     @Column(name = "source")
     private String source;

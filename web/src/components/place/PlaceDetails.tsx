@@ -1,17 +1,13 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router";
 import { CATEGORY_LABELS } from "../../constants/categories";
-import { usePrefs } from "../../stores/prefs";
 import { toPlaceRef, toggleSaved, useSavedPlaces } from "../../stores/places";
 import type { Coordinates, LocationDetails } from "../../types/venues";
 import { distanceMeters, formatDistance } from "../../utils/geo";
-import { bestPick } from "../../utils/macros";
 import { DEFAULT_QUERY, menuSections, queryMenu, type MenuQuery } from "../../utils/menuQuery";
 import { getOpenStatus } from "../../utils/openingHours";
 import { MenuList } from "../menu/MenuList";
 import { MenuToolbar } from "../menu/MenuToolbar";
-import { TopPick } from "../menu/TopPick";
-import { AllergenNotice } from "../restaurants/AllergenNotice";
 import { RestaurantLogo } from "../restaurants/RestaurantLogo";
 import { Icon } from "../ui/icons";
 import { ui } from "../ui/styles";
@@ -70,17 +66,15 @@ export function PlaceDetails(props: Props) {
 }
 
 function Loaded({ details, userPosition, tab, onTabChange, focusItemId, scrollToFocus, onShare, onCopy }: Props & { details: LocationDetails }) {
-  const prefs = usePrefs();
   const [query, setQuery] = useState<MenuQuery>(DEFAULT_QUERY);
   const isSaved = useSavedPlaces().some((p) => p.locationId === details.locationId);
   const status = getOpenStatus(details.openingHours);
   const distance = userPosition ? formatDistance(distanceMeters(userPosition, { lat: details.latitude, lng: details.longitude })) : null;
 
   const result = useMemo(
-    () => queryMenu(details.menu, { ...query, onlyFits: prefs.goalActive && query.onlyFits }, prefs.limits, prefs.avoid),
-    [details.menu, query, prefs.goalActive, prefs.limits, prefs.avoid],
+    () => queryMenu(details.menu, query),
+    [details.menu, query],
   );
-  const pick = useMemo(() => bestPick(details.menu, { id: "", label: "", rule: "", limits: prefs.limits }, prefs.avoid), [details.menu, prefs.limits, prefs.avoid]);
   const hasMenu = details.menu.length > 0;
   const activeTab: PlaceTab = hasMenu ? tab : "info";
 
@@ -139,17 +133,14 @@ function Loaded({ details, userPosition, tab, onTabChange, focusItemId, scrollTo
       ) : (
         <>
           <div className="space-y-3 border-b border-gray-200 px-4 py-3">
-            {pick && prefs.goalActive && <TopPick item={pick} forGoal={prefs.goalName} />}
             <MenuToolbar
               query={query}
               onChange={setQuery}
               sections={menuSections(details.menu)}
               total={details.menu.length}
               shown={result.items.length}
-              fitCount={result.fitCount}
               placeholder={`Search ${details.name}'s menu`}
             />
-            <AllergenNotice {...result.hidden} />
             <Link to={`/restaurants/${details.slug}`} className={`inline-block text-sm ${ui.link}`}>
               Open full menu
             </Link>

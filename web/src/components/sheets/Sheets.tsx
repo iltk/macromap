@@ -1,11 +1,9 @@
 import { useEffect } from "react";
-import { TargetsForm } from "../tracker/TargetsForm";
 import { openSheet, useSheet } from "../../stores/ui";
 import { Icon } from "../ui/icons";
 import { CompareSheet } from "./CompareSheet";
-import { PrefsSheet } from "./PrefsSheet";
 
-/** The right-hand sheet (preferences, targets or compare), mounted once for the whole app. */
+/** The right-hand compare sheet, mounted once for the whole app. */
 export function Sheets() {
   const sheet = useSheet();
 
@@ -17,7 +15,7 @@ export function Sheets() {
   }, [sheet]);
 
   if (!sheet) return null;
-  const title = { prefs: "Preferences", targets: "Daily targets", compare: "Compare" }[sheet];
+  const title = "Compare";
 
   return (
     <div className="fixed inset-0 z-50 flex justify-end bg-black/25" onClick={() => openSheet(null)}>
@@ -39,7 +37,7 @@ export function Sheets() {
             <Icon name="close" className="h-5 w-5" />
           </button>
         </div>
-        {sheet === "prefs" ? <PrefsSheet /> : sheet === "targets" ? <TargetsForm onDone={() => openSheet(null)} /> : <CompareSheet />}
+        <CompareSheet />
       </div>
     </div>
   );

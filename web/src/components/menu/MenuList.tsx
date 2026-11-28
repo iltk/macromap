@@ -1,7 +1,6 @@
 import { useEffect, useRef } from "react";
 import { toItemRef } from "../../stores/compare";
 import type { MenuItem } from "../../types/venues";
-import { allergenLabel } from "../../utils/allergens";
 import { needsCheck, proteinDensity } from "../../utils/macros";
 import { sectionOf, type MenuSort } from "../../utils/menuQuery";
 import { ItemActions } from "../items/ItemActions";
@@ -40,9 +39,6 @@ function Warning() {
   );
 }
 
-const contains = (m: MenuItem) =>
-  m.allergens == null ? null : m.allergens.length ? `Contains ${m.allergens.map(allergenLabel).join(", ").toLowerCase()}` : "No major allergens";
-
 export function MenuList({ items, sort, restaurantName, restaurantSlug, focusItemId, layout, onSort, scrollToFocus = true }: Props) {
   const focusRef = useRef<HTMLElement | null>(null);
   useEffect(() => {
@@ -74,7 +70,6 @@ export function MenuList({ items, sort, restaurantName, restaurantSlug, focusIte
                     {m.fat ?? "–"} g fat
                     {m.servingSize && <span className="text-gray-400"> · {m.servingSize}</span>}
                   </p>
-                  {contains(m) && <p className="mt-0.5 text-xs text-gray-500">{contains(m)}</p>}
                   <div className="mt-1.5 -ml-2">
                     <ItemActions item={toItemRef(m, restaurantName, restaurantSlug)} />
                   </div>
@@ -160,7 +155,7 @@ export function MenuList({ items, sort, restaurantName, restaurantSlug, focusIte
                       {needsCheck(m) && <Warning />}
                     </span>
                     <span className="block text-xs text-gray-500">
-                      {[m.servingSize, contains(m)].filter(Boolean).join(" · ")}
+                      {m.servingSize}
                     </span>
                     </span>
                     </span>

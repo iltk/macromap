@@ -1,19 +1,15 @@
 import { useNavigate } from "react-router";
-import { deleteSavedOrder, loadOrderIntoPlan, logSavedOrder, slotForTime, SLOT_LABELS, totalsOf, useTracker, type SavedOrder } from "../../stores/tracker";
+import { deleteSavedOrder, loadOrderIntoPlan, totalsOf, useOrder, type SavedOrder } from "../../stores/order";
 import { Icon } from "../ui/icons";
 import { ui } from "../ui/styles";
 import { undoable } from "../ui/undoable";
 
 export function SavedOrders({ compact = false, emptyText, title }: { compact?: boolean; emptyText?: string; title?: string }) {
-  const { savedOrders } = useTracker();
+  const { savedOrders } = useOrder();
   const navigate = useNavigate();
 
   if (savedOrders.length === 0) return emptyText ? <p className="px-4 py-4 text-sm text-gray-500">{emptyText}</p> : null;
 
-  const log = (o: SavedOrder) => {
-    const slot = slotForTime();
-    undoable(`Logged “${o.name}” to ${SLOT_LABELS[slot].toLowerCase()}`, () => logSavedOrder(o, { slot }));
-  };
   const edit = (o: SavedOrder) => {
     loadOrderIntoPlan(o);
     navigate(`/build?r=${o.items[0]?.item.restaurantSlug ?? ""}`);
@@ -43,11 +39,8 @@ export function SavedOrders({ compact = false, emptyText, title }: { compact?: b
               </button>
             </div>
             <div className="mt-2 flex items-center gap-3">
-              <button type="button" onClick={() => log(o)} className={ui.btnAccentSmall}>
-                Log it
-              </button>
-              <button type="button" onClick={() => edit(o)} className={`text-xs ${ui.link}`}>
-                Edit in builder
+              <button type="button" onClick={() => edit(o)} className={ui.btnAccentSmall}>
+                Open in builder
               </button>
             </div>
           </li>

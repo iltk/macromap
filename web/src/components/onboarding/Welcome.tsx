@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { Link } from "react-router";
-import { openSheet } from "../../stores/ui";
 import { readJson, writeJson } from "../../utils/storage";
 import { Icon } from "../ui/icons";
 import { ui } from "../ui/styles";
@@ -18,24 +17,8 @@ export function Welcome() {
 
   const steps = [
     {
-      title: "Set your goal",
-      text: "High protein, a light meal, low carb, or your own numbers. Add allergens to avoid.",
-      action: (
-        <button
-          type="button"
-          onClick={() => {
-            close();
-            openSheet("prefs");
-          }}
-          className={ui.btn}
-        >
-          Set preferences
-        </button>
-      ),
-    },
-    {
       title: "Find food nearby",
-      text: "The map lists places around you with the best item for your goal.",
+      text: "The map lists places around you with their full nutrition menus.",
       action: (
         <Link to="/" onClick={close} className={ui.btn}>
           Open the map
@@ -43,8 +26,8 @@ export function Welcome() {
       ),
     },
     {
-      title: "Build or log a meal",
-      text: "Put an order together before you buy, then log what you ate to track your day.",
+      title: "Build a meal",
+      text: "Put an order together before you buy and see the calories and macros add up.",
       action: (
         <Link to="/build" onClick={close} className={ui.btn}>
           Build a meal

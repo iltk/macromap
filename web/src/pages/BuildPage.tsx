@@ -9,15 +9,15 @@ import { SiteHeader } from "../components/layout/SiteHeader";
 import { Icon } from "../components/ui/icons";
 import { ui } from "../components/ui/styles";
 import { useApi } from "../hooks/useApi";
-import { totalsOf, useTracker } from "../stores/tracker";
+import { totalsOf, useOrder } from "../stores/order";
 import type { MenuItem } from "../types/venues";
 
 export function BuildPage() {
   const [params, setParams] = useSearchParams();
   const slug = params.get("r");
-  const restaurants = useApi("restaurants?", (signal) => fetchRestaurants("", signal));
+  const restaurants = useApi("restaurants", (signal) => fetchRestaurants(signal));
   const menu = useApi(slug ? `menu:${slug}` : null, (signal) => fetchRestaurantMenu(slug!, signal));
-  const { plan } = useTracker();
+  const { plan } = useOrder();
   const [mobileOrderOpen, setMobileOrderOpen] = useState(false);
   const totals = totalsOf(plan);
 
