@@ -33,7 +33,6 @@ interface MapContainerProps {
   userPosition: Coordinates | null;
   venues: Venue[];
   selectedVenue: Venue | null;
-  /** slug -> number of menu items that fit the viewer's goal; null when no goal is set. */
   onSelectVenue: (locationId: string | null) => void;
   onLocateMe: () => void;
   onReady: () => void;

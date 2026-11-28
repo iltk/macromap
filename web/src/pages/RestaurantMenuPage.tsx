@@ -133,7 +133,7 @@ function MenuView({ restaurant }: { restaurant: RestaurantMenu }) {
             </div>
             {result.items.length === 0 ? (
               <div className="rounded-lg border border-gray-200 bg-white">
-                <EmptyState art="plate" title="Nothing on this menu matches" text="Try another section, clear the search, or turn off “Only items that fit”." />
+                <EmptyState art="plate" title="Nothing on this menu matches" text="Try another section or clear the search." />
               </div>
             ) : (
               <MenuList

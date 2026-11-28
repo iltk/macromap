@@ -146,7 +146,7 @@ export function MapPage() {
         else next.delete("place");
         if (filters.chain) next.set("chain", filters.chain);
         else next.delete("chain");
-        next.delete("goal"); // legacy: goals now live in Preferences
+        next.delete("goal"); // old links from the removed goal filter
         return next;
       },
       { replace: true },
