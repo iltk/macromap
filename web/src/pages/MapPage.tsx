@@ -47,11 +47,14 @@ export function MapPage() {
     chain: searchParams.get("chain"),
   }));
   const [center, setCenter] = useState<Coordinates>(TORONTO);
-  const isCovered = useCallback(
-    (p: Coordinates) => venues.some((v) => distanceMeters(p, { lat: v.latitude, lng: v.longitude }) <= COVERAGE_RADIUS_M),
-    [venues],
+  // whether the viewer is near any location: worked out once per position, not on every render
+  const userCovered = useMemo(
+    () =>
+      userPosition !== null &&
+      venues.some((v) => distanceMeters(userPosition, { lat: v.latitude, lng: v.longitude }) <= COVERAGE_RADIUS_M),
+    [userPosition, venues],
   );
-  const origin = (): Coordinates => (userPosition && isCovered(userPosition) ? userPosition : center);
+  const origin = (): Coordinates => (userPosition && userCovered ? userPosition : center);
   const [mapReady, setMapReady] = useState(false);
   const { containerRef, height: sheetHeight, dragging, handleProps, snap, reveal } = useBottomSheet(
     searchParams.get("place") ? "half" : "peek",
@@ -110,17 +113,17 @@ export function MapPage() {
   useEffect(() => {
     if (!mapReady || !userPosition || centeredOnUser.current || venues.length === 0) return;
     centeredOnUser.current = true;
-    if (isCovered(userPosition)) {
+    if (userCovered) {
       mapRef.current?.flyTo({ center: [userPosition.lng, userPosition.lat], zoom: 15, duration: 1000 });
     }
-  }, [mapReady, userPosition, venues.length, isCovered]);
+  }, [mapReady, userPosition, venues.length, userCovered]);
 
   useEffect(() => {
     const slug = pendingFitChain.current;
     if (!mapReady || !slug || venues.length === 0) return;
     pendingFitChain.current = null;
     const all = venues.filter((v) => v.slug === slug);
-    const from = userPosition && isCovered(userPosition) ? userPosition : center;
+    const from = userPosition && userCovered ? userPosition : center;
     const near = all.filter((v) => distanceMeters({ lat: v.latitude, lng: v.longitude }, from) <= FIT_RADIUS_M);
     const pts = near.length > 0 ? near : all;
     if (pts.length === 0) return;
@@ -133,7 +136,7 @@ export function MapPage() {
       ],
       { padding: 60, maxZoom: 15, duration: 800 },
     );
-  }, [mapReady, venues, userPosition, center, isCovered]);
+  }, [mapReady, venues, userPosition, center, userCovered]);
 
   useEffect(() => {
     setSearchParams(
@@ -193,7 +196,7 @@ export function MapPage() {
     else void copy(url, "Link copied");
   };
 
-  const outsideCoverage = userPosition !== null && venues.length > 0 && !isCovered(userPosition);
+  const outsideCoverage = userPosition !== null && venues.length > 0 && !userCovered;
 
   return (
     <div className="flex h-dvh w-screen flex-col overflow-hidden">

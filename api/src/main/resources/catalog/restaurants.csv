@@ -1,32 +1,32 @@
 slug,name,category,website,description,brand_color,logo_url,source,source_date,third_party
-aw,A&W,restaurant,https://web.aw.ca/,"Burgers, breakfast sandwiches, poutine and root beer",#e36b0a,/logos/aw.png,A&W Canada nutrition guide (aw_nutrition.xlsx),,false
-mcdonalds,McDonald's,restaurant,https://www.mcdonalds.com/ca/en-ca.html,"Burgers, chicken, fries and all-day breakfast",#ffbc0d,/logos/mcdonalds.png,"McDonald's Canada Nutrition Facts (PDF, March 2023)",2023-03-09,false
-tim-hortons,Tim Hortons,cafe,https://www.timhortons.ca/,"Coffee, breakfast sandwiches, wraps, soups and Timbits",#c8102e,/logos/tim-hortons.png,"Tim Hortons Canada Nutrition Guide (PDF, July 2026)",2026-07-01,false
-241-pizza,241 Pizza,restaurant,https://241pizza.com,Pizza by the slice and whole pies,#e2231a,/logos/241-pizza.png,"241 Pizza nutrition chart (PDF, 2024)",2024-01-01,false
-arbys,Arby's,restaurant,https://www.arbys.ca,"Roast beef sandwiches, chicken and curly fries",#d71920,/logos/arbys.png,"Arby's Canada nutrition and allergen guide (PDF, Jan 2024)",2024-01-01,false
-bento-sushi,Bento Sushi,restaurant,https://bentosushi.com,Grab-and-go sushi rolls and rice bowls,#00704a,/logos/bento-sushi.png,"Bento Sushi Canada nutrition facts (PDF, 2026)",2026-01-01,false
-booster-juice,Booster Juice,cafe,https://www.boosterjuice.com,"Smoothies, juices and bowls",#e4002b,/logos/booster-juice.png,"Booster Juice nutrition guide (PDF, Sep 2026)",2026-09-01,false
-boston-pizza,Boston Pizza,restaurant,https://bostonpizza.com,"Pizza, pasta, wings and pub food",#c8102e,/logos/boston-pizza.png,"Boston Pizza nutrition information (PDF, Nov 2021)",2021-11-01,false
-browns-socialhouse,Browns Socialhouse,restaurant,https://brownssocialhouse.com,"Casual dining: burgers, bowls and shareables",#1c1c1c,/logos/browns-socialhouse.png,"Browns Socialhouse nutrition guide (PDF, May 2026)",2026-05-01,false
-cactus-club,Cactus Club Cafe,restaurant,https://www.cactusclubcafe.com,Upscale casual dining,#1a1a1a,/logos/cactus-club.png,"Cactus Club Cafe nutrition guide (PDF, Oct 2026)",2026-10-28,false
-copper-branch,Copper Branch,restaurant,https://copperbranch.ca,"Plant-based bowls, burgers and breakfast",#2e6b3a,/logos/copper-branch.png,Copper Branch nutrition information (PDF),,false
-cora,Cora Breakfast and Lunch,restaurant,https://www.chezcora.com,"Breakfast and lunch: crepes, omelettes, fruit",#f7a600,/logos/cora.png,"Cora nutrition guide (PDF, Nov 2025)",2025-11-01,false
-earls,Earls Kitchen + Bar,restaurant,https://earls.ca,"Casual dining: steaks, bowls and sushi",#000000,/logos/earls.png,"Earls Canada nutrition guide (PDF, Oct 2025)",2025-10-01,false
-edo-japan,Edo Japan,restaurant,https://www.edojapan.com,"Teppan rice meals, noodles and sushi",#d22630,/logos/edo-japan.png,Edo Japan nutrition information (PDF),,false
-freshii,Freshii,restaurant,https://www.freshii.com,"Salads, bowls, wraps and smoothies",#7ab51d,/logos/freshii.png,Freshii nutrition information (PDF),,false
-jimmy-johns,Jimmy John's,restaurant,https://www.jimmyjohns.ca,Subs and lettuce-wrapped Unwiches,#d7282f,/logos/jimmy-johns.png,Jimmy John's Canada nutrition guide (PDF),,false
-joey,JOEY,restaurant,https://joeyrestaurants.com,"Casual dining: steaks, bowls and sushi",#000000,/logos/joey.png,"JOEY nutrition guide (PDF, 2026)",2026-01-01,false
-kfc,KFC,restaurant,https://www.kfc.ca,"Fried chicken, sandwiches and sides",#a3080c,/logos/kfc.png,"KFC Canada nutrition chart (PDF, Oct 2026)",2026-10-01,false
-little-caesars,Little Caesars,restaurant,https://littlecaesars.ca,"Pizza, Crazy Bread and wings",#ff6600,/logos/little-caesars.png,Little Caesars Canada nutrition guide (PDF),,false
-mary-browns,Mary Brown's Chicken,restaurant,https://marybrowns.com,"Fried chicken, Taters and sandwiches",#d50032,/logos/mary-browns.png,"Mary Brown's nutrition chart (PDF, Feb 2023)",2023-02-01,false
-milestones,Milestones,restaurant,https://milestonesrestaurants.com,"Casual dining: steaks, burgers and pasta",#2b2b2b,/logos/milestones.png,"Milestones nutrition and ingredient guide (PDF, Dec 2021)",2021-12-01,false
-mr-greek,Mr. Greek,restaurant,https://www.mrgreek.com,"Souvlaki, gyros and Greek plates",#004b87,/logos/mr-greek.png,"Mr. Greek nutrition chart (PDF, third-party)",,true
-opa,OPA! of Greece,restaurant,https://opasouvlaki.ca,"Souvlaki, pitas and Greek plates",#0055a5,/logos/opa.png,OPA! of Greece Ontario nutrition guide (PDF),,false
-paris-baguette,Paris Baguette,cafe,https://parisbaguette.ca,"Bakery café: pastries, cakes and drinks",#003b71,/logos/paris-baguette.png,"Paris Baguette Canada nutrition (PDF, Spring 2026)",2026-03-01,false
-popeyes,Popeyes,restaurant,https://www.popeyeschicken.ca,Louisiana-style fried chicken,#f15a22,/logos/popeyes.png,"Popeyes Canada nutrition guide (PDF, 2023, third-party copy)",2023-01-01,true
-quiznos,Quiznos,restaurant,https://www.quiznos.ca,"Toasted subs, salads and soups",#c8102e,/logos/quiznos.png,"Quiznos Canada nutrition guide (PDF, Jul 2024)",2024-07-01,false
-subway,Subway,restaurant,https://www.subway.com/en-CA,"Subs, wraps and salads",#008c15,/logos/subway.png,"Subway Canada sandwich chart (PDF, Sep 2024)",2024-09-01,false
-sushi-shop,Sushi Shop,restaurant,https://sushishop.com,"Sushi, poke bowls and combos",#000000,/logos/sushi-shop.png,"Sushi Shop nutrition guide (PDF, Dec 2025)",2025-12-01,false
-chopped-leaf,The Chopped Leaf,restaurant,https://www.choppedleaf.ca,"Salads, bowls and wraps",#7cb342,/logos/chopped-leaf.png,The Chopped Leaf nutrition information (PDF),,false
-the-keg,The Keg,restaurant,https://kegsteakhouse.com,Steakhouse,#000000,/logos/the-keg.png,The Keg dinner menu nutrition guide (PDF),,false
-turtle-jacks,Turtle Jack's,restaurant,https://turtlejacks.com,"Casual dining: burgers, steaks and shareables",#2f4f2f,/logos/turtle-jacks.png,"Turtle Jack's nutrition guide (PDF, Apr 2024)",2024-04-01,false
+aw,A&W,restaurant,https://web.aw.ca/,"Burgers, breakfast sandwiches, poutine and root beer",#e36b0a,/logos/aw.webp,A&W Canada nutrition guide (aw_nutrition.xlsx),,false
+mcdonalds,McDonald's,restaurant,https://www.mcdonalds.com/ca/en-ca.html,"Burgers, chicken, fries and all-day breakfast",#ffbc0d,/logos/mcdonalds.webp,"McDonald's Canada Nutrition Facts (PDF, March 2023)",2023-03-09,false
+tim-hortons,Tim Hortons,cafe,https://www.timhortons.ca/,"Coffee, breakfast sandwiches, wraps, soups and Timbits",#c8102e,/logos/tim-hortons.webp,"Tim Hortons Canada Nutrition Guide (PDF, July 2026)",2026-07-01,false
+241-pizza,241 Pizza,restaurant,https://241pizza.com,Pizza by the slice and whole pies,#e2231a,/logos/241-pizza.webp,"241 Pizza nutrition chart (PDF, 2024)",2024-01-01,false
+arbys,Arby's,restaurant,https://www.arbys.ca,"Roast beef sandwiches, chicken and curly fries",#d71920,/logos/arbys.webp,"Arby's Canada nutrition and allergen guide (PDF, Jan 2024)",2024-01-01,false
+bento-sushi,Bento Sushi,restaurant,https://bentosushi.com,Grab-and-go sushi rolls and rice bowls,#00704a,/logos/bento-sushi.webp,"Bento Sushi Canada nutrition facts (PDF, 2026)",2026-01-01,false
+booster-juice,Booster Juice,cafe,https://www.boosterjuice.com,"Smoothies, juices and bowls",#e4002b,/logos/booster-juice.webp,"Booster Juice nutrition guide (PDF, Sep 2026)",2026-09-01,false
+boston-pizza,Boston Pizza,restaurant,https://bostonpizza.com,"Pizza, pasta, wings and pub food",#c8102e,/logos/boston-pizza.webp,"Boston Pizza nutrition information (PDF, Nov 2021)",2021-11-01,false
+browns-socialhouse,Browns Socialhouse,restaurant,https://brownssocialhouse.com,"Casual dining: burgers, bowls and shareables",#1c1c1c,/logos/browns-socialhouse.webp,"Browns Socialhouse nutrition guide (PDF, May 2026)",2026-05-01,false
+cactus-club,Cactus Club Cafe,restaurant,https://www.cactusclubcafe.com,Upscale casual dining,#1a1a1a,/logos/cactus-club.webp,"Cactus Club Cafe nutrition guide (PDF, Oct 2026)",2026-10-28,false
+copper-branch,Copper Branch,restaurant,https://copperbranch.ca,"Plant-based bowls, burgers and breakfast",#2e6b3a,/logos/copper-branch.webp,Copper Branch nutrition information (PDF),,false
+cora,Cora Breakfast and Lunch,restaurant,https://www.chezcora.com,"Breakfast and lunch: crepes, omelettes, fruit",#f7a600,/logos/cora.webp,"Cora nutrition guide (PDF, Nov 2025)",2025-11-01,false
+earls,Earls Kitchen + Bar,restaurant,https://earls.ca,"Casual dining: steaks, bowls and sushi",#000000,/logos/earls.webp,"Earls Canada nutrition guide (PDF, Oct 2025)",2025-10-01,false
+edo-japan,Edo Japan,restaurant,https://www.edojapan.com,"Teppan rice meals, noodles and sushi",#d22630,/logos/edo-japan.webp,Edo Japan nutrition information (PDF),,false
+freshii,Freshii,restaurant,https://www.freshii.com,"Salads, bowls, wraps and smoothies",#7ab51d,/logos/freshii.webp,Freshii nutrition information (PDF),,false
+jimmy-johns,Jimmy John's,restaurant,https://www.jimmyjohns.ca,Subs and lettuce-wrapped Unwiches,#d7282f,/logos/jimmy-johns.webp,Jimmy John's Canada nutrition guide (PDF),,false
+joey,JOEY,restaurant,https://joeyrestaurants.com,"Casual dining: steaks, bowls and sushi",#000000,/logos/joey.webp,"JOEY nutrition guide (PDF, 2026)",2026-01-01,false
+kfc,KFC,restaurant,https://www.kfc.ca,"Fried chicken, sandwiches and sides",#a3080c,/logos/kfc.webp,"KFC Canada nutrition chart (PDF, Oct 2026)",2026-10-01,false
+little-caesars,Little Caesars,restaurant,https://littlecaesars.ca,"Pizza, Crazy Bread and wings",#ff6600,/logos/little-caesars.webp,Little Caesars Canada nutrition guide (PDF),,false
+mary-browns,Mary Brown's Chicken,restaurant,https://marybrowns.com,"Fried chicken, Taters and sandwiches",#d50032,/logos/mary-browns.webp,"Mary Brown's nutrition chart (PDF, Feb 2023)",2023-02-01,false
+milestones,Milestones,restaurant,https://milestonesrestaurants.com,"Casual dining: steaks, burgers and pasta",#2b2b2b,/logos/milestones.webp,"Milestones nutrition and ingredient guide (PDF, Dec 2021)",2021-12-01,false
+mr-greek,Mr. Greek,restaurant,https://www.mrgreek.com,"Souvlaki, gyros and Greek plates",#004b87,/logos/mr-greek.webp,"Mr. Greek nutrition chart (PDF, third-party)",,true
+opa,OPA! of Greece,restaurant,https://opasouvlaki.ca,"Souvlaki, pitas and Greek plates",#0055a5,/logos/opa.webp,OPA! of Greece Ontario nutrition guide (PDF),,false
+paris-baguette,Paris Baguette,cafe,https://parisbaguette.ca,"Bakery café: pastries, cakes and drinks",#003b71,/logos/paris-baguette.webp,"Paris Baguette Canada nutrition (PDF, Spring 2026)",2026-03-01,false
+popeyes,Popeyes,restaurant,https://www.popeyeschicken.ca,Louisiana-style fried chicken,#f15a22,/logos/popeyes.webp,"Popeyes Canada nutrition guide (PDF, 2023, third-party copy)",2023-01-01,true
+quiznos,Quiznos,restaurant,https://www.quiznos.ca,"Toasted subs, salads and soups",#c8102e,/logos/quiznos.webp,"Quiznos Canada nutrition guide (PDF, Jul 2024)",2024-07-01,false
+subway,Subway,restaurant,https://www.subway.com/en-CA,"Subs, wraps and salads",#008c15,/logos/subway.webp,"Subway Canada sandwich chart (PDF, Sep 2024)",2024-09-01,false
+sushi-shop,Sushi Shop,restaurant,https://sushishop.com,"Sushi, poke bowls and combos",#000000,/logos/sushi-shop.webp,"Sushi Shop nutrition guide (PDF, Dec 2025)",2025-12-01,false
+chopped-leaf,The Chopped Leaf,restaurant,https://www.choppedleaf.ca,"Salads, bowls and wraps",#7cb342,/logos/chopped-leaf.webp,The Chopped Leaf nutrition information (PDF),,false
+the-keg,The Keg,restaurant,https://kegsteakhouse.com,Steakhouse,#000000,/logos/the-keg.webp,The Keg dinner menu nutrition guide (PDF),,false
+turtle-jacks,Turtle Jack's,restaurant,https://turtlejacks.com,"Casual dining: burgers, steaks and shareables",#2f4f2f,/logos/turtle-jacks.webp,"Turtle Jack's nutrition guide (PDF, Apr 2024)",2024-04-01,false

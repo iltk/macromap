@@ -1,6 +1,6 @@
 package ca.macromap.api.repository;
 
-import ca.macromap.api.dto.RestaurantPin;
+import ca.macromap.api.dto.PinsResponse.LocationPin;
 import ca.macromap.api.entity.RestaurantLocation;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
@@ -14,12 +14,10 @@ import java.util.UUID;
 public interface RestaurantLocRepository extends JpaRepository<RestaurantLocation, UUID> {
 
     @Query("""
-        SELECT new ca.macromap.api.dto.RestaurantPin(
-            rl.id, r.id, r.slug, r.name, r.category, r.brandColor, r.logoUrl, rl.latitude, rl.longitude, rl.openingHours)
+        SELECT new ca.macromap.api.dto.PinsResponse$LocationPin(rl.id, rl.restaurant.id, rl.latitude, rl.longitude, rl.openingHours)
         FROM RestaurantLocation rl
-        JOIN rl.restaurant r
         """)
-    List<RestaurantPin> findAllPins();
+    List<LocationPin> findAllPins();
 
     @Query("SELECT rl FROM RestaurantLocation rl JOIN FETCH rl.restaurant WHERE rl.id = :id")
     Optional<RestaurantLocation> findWithRestaurantById(UUID id);

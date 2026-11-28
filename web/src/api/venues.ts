@@ -21,10 +21,32 @@ async function getJson<T>(url: string, signal?: AbortSignal): Promise<T> {
   return (await response.json()) as T;
 }
 
+interface PinsResponse {
+  chains: { restaurantId: number; slug: string; name: string; category: string; brandColor: string | null; logoUrl: string | null }[];
+  locations: { id: string; restaurantId: number; latitude: number; longitude: number; openingHours: string | null }[];
+}
+
+/** Every location, joined with its chain (the API sends each chain once). */
 export function fetchVenues(signal?: AbortSignal): Promise<Venue[]> {
-  return getJson<Venue[]>("/api/restaurants/pins", signal).then((venues) =>
-    venues.map((v) => ({ ...v, category: normalizeCategory(v.category) })),
-  );
+  return getJson<PinsResponse>("/api/restaurants/pins", signal).then(({ chains, locations }) => {
+    const byId = new Map(chains.map((c) => [c.restaurantId, c] as const));
+    return locations.flatMap((l) => {
+      const c = byId.get(l.restaurantId);
+      if (!c) return [];
+      return [{
+        locationId: l.id,
+        restaurantId: c.restaurantId,
+        slug: c.slug,
+        name: c.name,
+        category: normalizeCategory(c.category),
+        brandColor: c.brandColor,
+        logoUrl: c.logoUrl,
+        latitude: l.latitude,
+        longitude: l.longitude,
+        openingHours: l.openingHours,
+      }];
+    });
+  });
 }
 
 export function fetchLocationDetails(

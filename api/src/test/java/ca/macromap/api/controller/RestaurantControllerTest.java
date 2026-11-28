@@ -3,7 +3,7 @@ package ca.macromap.api.controller;
 import ca.macromap.api.dto.LocationDetails;
 import ca.macromap.api.dto.MenuItemDto;
 import ca.macromap.api.dto.RestaurantMenu;
-import ca.macromap.api.dto.RestaurantPin;
+import ca.macromap.api.dto.PinsResponse;
 import ca.macromap.api.dto.RestaurantSummary;
 import ca.macromap.api.dto.SearchResponse;
 import ca.macromap.api.exception.NotFoundException;
@@ -12,6 +12,8 @@ import ca.macromap.api.service.RestaurantService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
+import org.springframework.context.annotation.Import;
+import ca.macromap.api.config.CatalogCacheConfig;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.servlet.MockMvc;
 
@@ -22,10 +24,12 @@ import java.util.UUID;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.when;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.header;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 @WebMvcTest(RestaurantController.class)
+@Import(CatalogCacheConfig.class)
 class RestaurantControllerTest {
 
     @Autowired
@@ -40,18 +44,28 @@ class RestaurantControllerTest {
     private static final UUID LOC_ID = UUID.fromString("00000000-0000-0000-0000-000000000001");
 
     @Test
-    void pinsReturnsAllFields() throws Exception {
-        when(service.getAllPins()).thenReturn(List.of(new RestaurantPin(
-                LOC_ID, 1L, "aw", "A&W", "restaurant", "#e36b0a", "/logos/aw.png", new BigDecimal("43.648832"), new BigDecimal("-79.372345"), "24/7")));
+    void pinsSendEachChainOnceAndEveryLocation() throws Exception {
+        when(service.getAllPins()).thenReturn(new PinsResponse(
+                List.of(new PinsResponse.Chain(1L, "aw", "A&W", "restaurant", "#e36b0a", "/logos/aw.png")),
+                List.of(new PinsResponse.LocationPin(LOC_ID, 1L, new BigDecimal("43.648832"), new BigDecimal("-79.372345"), "24/7"))));
 
         mvc.perform(get("/api/restaurants/pins"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$[0].locationId").value(LOC_ID.toString()))
-                .andExpect(jsonPath("$[0].slug").value("aw"))
-                .andExpect(jsonPath("$[0].category").value("restaurant"))
-                .andExpect(jsonPath("$[0].latitude").value(43.648832))
-                .andExpect(jsonPath("$[0].brandColor").value("#e36b0a"))
-                .andExpect(jsonPath("$[0].openingHours").value("24/7"));
+                .andExpect(jsonPath("$.chains[0].slug").value("aw"))
+                .andExpect(jsonPath("$.chains[0].brandColor").value("#e36b0a"))
+                .andExpect(jsonPath("$.locations[0].id").value(LOC_ID.toString()))
+                .andExpect(jsonPath("$.locations[0].restaurantId").value(1))
+                .andExpect(jsonPath("$.locations[0].latitude").value(43.648832))
+                .andExpect(jsonPath("$.locations[0].openingHours").value("24/7"));
+    }
+
+    @Test
+    void catalogResponsesCarryAnEtagAndMaxAge() throws Exception {
+        when(service.getAllPins()).thenReturn(new PinsResponse(List.of(), List.of()));
+        mvc.perform(get("/api/restaurants/pins"))
+                .andExpect(status().isOk())
+                .andExpect(header().string("Cache-Control", "public, max-age=300"))
+                .andExpect(header().exists("ETag"));
     }
 
     @Test
@@ -99,9 +113,9 @@ class RestaurantControllerTest {
 
     @Test
     void pinsPathIsNotTreatedAsSlug() throws Exception {
-        when(service.getAllPins()).thenReturn(List.of());
+        when(service.getAllPins()).thenReturn(new PinsResponse(List.of(), List.of()));
         mvc.perform(get("/api/restaurants/pins")).andExpect(status().isOk())
-                .andExpect(jsonPath("$").isArray());
+                .andExpect(jsonPath("$.locations").isArray());
     }
 
     @Test

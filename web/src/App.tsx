@@ -6,6 +6,7 @@ import { useShortcuts } from "./hooks/useShortcuts";
 import { BuildPage } from "./pages/BuildPage";
 import { ThemeController } from "./stores/theme";
 import { MapPage } from "./pages/MapPage";
+import { NotFoundPage } from "./pages/NotFoundPage";
 import { RestaurantMenuPage } from "./pages/RestaurantMenuPage";
 import { RestaurantsPage } from "./pages/RestaurantsPage";
 
@@ -19,7 +20,7 @@ function App() {
         <Route path="/restaurants" element={<RestaurantsPage />} />
         <Route path="/restaurants/:slug" element={<RestaurantMenuPage />} />
         <Route path="/build" element={<BuildPage />} />
-        <Route path="*" element={<MapPage />} />
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
       <Sheets />
       <Notifier />

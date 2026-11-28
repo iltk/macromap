@@ -83,15 +83,23 @@ const fmt = (min: number) => {
   return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
 };
 
+const ONTARIO = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Toronto", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+const WEEKDAY: Record<string, number> = { Mon: 0, Tue: 1, Wed: 2, Thu: 3, Fri: 4, Sat: 5, Sun: 6 };
+
+/** Day (0 = Monday) and minutes since midnight on Ontario's clock, whatever the viewer's time zone. */
+export function ontarioClock(now: Date): { day: number; minutes: number } {
+  const parts = Object.fromEntries(ONTARIO.formatToParts(now).map((p) => [p.type, p.value]));
+  return { day: WEEKDAY[parts.weekday] ?? 0, minutes: Number(parts.hour) * 60 + Number(parts.minute) };
+}
+
 export function getOpenStatus(raw: string | null | undefined, now = new Date()): OpenStatus | null {
   const week = parseOpeningHours(raw);
   if (!week) return null;
   if (week.every((d) => d.length === 1 && d[0][0] === 0 && d[0][1] >= 1440)) {
     return { open: true, label: "Open 24 hours" };
   }
-  const today = (now.getDay() + 6) % 7;
+  const { day: today, minutes } = ontarioClock(now);
   const yesterday = (today + 6) % 7;
-  const minutes = now.getHours() * 60 + now.getMinutes();
 
   for (const [s, e] of week[today]) {
     if (minutes >= s && minutes < e) return { open: true, label: `Open · Closes ${fmt(e)}` };

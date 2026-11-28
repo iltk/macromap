@@ -1,9 +1,12 @@
 package ca.macromap.api.service;
 
+import ca.macromap.api.config.CatalogCacheConfig;
+import ca.macromap.api.dto.PinsResponse;
+import org.springframework.cache.annotation.Cacheable;
+
 import ca.macromap.api.dto.LocationDetails;
 import ca.macromap.api.dto.MenuItemDto;
 import ca.macromap.api.dto.RestaurantMenu;
-import ca.macromap.api.dto.RestaurantPin;
 import ca.macromap.api.dto.RestaurantSummary;
 import ca.macromap.api.entity.Restaurant;
 import ca.macromap.api.entity.RestaurantLocation;
@@ -33,14 +36,17 @@ public class RestaurantService {
         this.menuItemRepository = menuItemRepository;
     }
 
-    public List<RestaurantPin> getAllPins() {
-        return locationRepository.findAllPins();
+    @Cacheable(CatalogCacheConfig.PINS)
+    public PinsResponse getAllPins() {
+        return PinsResponse.from(restaurantRepository.findAll(), locationRepository.findAllPins());
     }
 
+    @Cacheable(CatalogCacheConfig.RESTAURANTS)
     public List<RestaurantSummary> getAllRestaurants() {
         return restaurantRepository.findAllSummaries();
     }
 
+    @Cacheable(CatalogCacheConfig.MENUS)
     public RestaurantMenu getRestaurantMenu(String slug) {
         Restaurant r = restaurantRepository.findBySlug(slug)
                 .orElseThrow(() -> new NotFoundException("Restaurant '" + slug + "' not found"));

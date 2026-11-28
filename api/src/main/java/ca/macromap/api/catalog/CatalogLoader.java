@@ -5,6 +5,7 @@ import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
+import org.springframework.cache.CacheManager;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.jdbc.datasource.DataSourceTransactionManager;
@@ -46,8 +47,10 @@ public class CatalogLoader implements ApplicationRunner {
     private final String user;
     private final String password;
     private final boolean enabled;
+    private final CacheManager caches;
 
-    public CatalogLoader(@Value("${spring.datasource.url}") String url,
+    public CatalogLoader(CacheManager caches,
+                         @Value("${spring.datasource.url}") String url,
                          @Value("${spring.flyway.user}") String user,
                          @Value("${spring.flyway.password}") String password,
                          @Value("${macromap.catalog.load:true}") boolean enabled) {
@@ -55,6 +58,7 @@ public class CatalogLoader implements ApplicationRunner {
         this.user = user;
         this.password = password;
         this.enabled = enabled;
+        this.caches = caches;
     }
 
     @Override
@@ -78,6 +82,7 @@ public class CatalogLoader implements ApplicationRunner {
             return true;
         });
         if (Boolean.TRUE.equals(loaded)) {
+            caches.getCacheNames().forEach(name -> java.util.Objects.requireNonNull(caches.getCache(name)).clear());
             log.info("Loaded catalog: {} restaurants, {} menu items, {} locations",
                     catalog.restaurants().size(), catalog.menus().values().stream().mapToInt(List::size).sum(), catalog.locations().size());
         }
