@@ -183,7 +183,13 @@ export function Suggestions({ totals, targets }: { totals: Totals; targets: Dail
               size="sm"
               art="burger"
               title="Nothing fits right now"
-              text={useLocation ? "Nearby menus don't have anything within what's left. Widen the search to see more." : "Try another restaurant or meal."}
+              text={
+                prefs.avoid.length > 0
+                  ? "Items without allergen info are hidden while you avoid allergens, and most menus don't have it yet. Try clearing your allergens."
+                  : useLocation
+                    ? "Nearby menus don't have anything within what's left. Widen the search to see more."
+                    : "Try another restaurant or meal."
+              }
               action={
                 useLocation || openNow || restaurant ? (
                   <button
