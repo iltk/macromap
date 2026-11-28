@@ -11,24 +11,24 @@ d712987b-815d-57dc-be0e-538e301cc8a0,Menu,Caesar Salad - Regular w/ dressing,,,5
 6ba61afe-d02f-5ea7-b0d6-c4be2630605c,Menu,Chicken Caesar Wrap,,,642,34,59,29,false,false,,
 de0be67c-9201-5003-9129-98c35d4615b9,Menu,Chicken Filet (2 Piece),10 oz,,180,34,2,2,false,false,,
 cd68c3e8-2aa4-5456-9648-951a14e0fa6c,Menu,Chicken Filet Burger,,,327,26,39,5,false,false,,
-1e249ca0-1e91-522e-83f7-8c32f08f8359,Menu,Chicken Greek Salad,,,338,25,18,13.5,false,false,,
-01ba164c-e831-561a-8671-1b80ac578d0c,Menu,Chicken Greek Wrap,,,697,36,65,32,false,false,,
+1e249ca0-1e91-522e-83f7-8c32f08f8359,Menu,Chicken Greek Salad,,,338,25,18,13.5,false,false,,/images/menu/mr-greek/013-chicken-greek-salad.webp
+01ba164c-e831-561a-8671-1b80ac578d0c,Menu,Chicken Greek Wrap,,,697,36,65,32,false,false,,/images/menu/mr-greek/014-chicken-greek-wrap.webp
 9b922d3f-7059-5363-a18e-33f5a13bee55,Menu,Chicken Penne,,,813,34,62,46,false,false,,
 034aed7d-c96e-5ebb-bfd9-5a3b5e644229,Menu,Chicken Souvlaki (2 Sticks),,,537,18,41,26,false,false,,
 e3392f4e-7d75-5d2c-b60a-308517f07322,Menu,Chicken Souvlaki Pita (1 Stick) 1 stick,,,387,18,41,15,false,false,,
-d8a2cd72-520f-5766-8d49-b6dc06122e30,Menu,Chicken Souvlaki Stick,3 oz,,150,9,3,11,false,false,,
+d8a2cd72-520f-5766-8d49-b6dc06122e30,Menu,Chicken Souvlaki Stick,3 oz,,150,9,3,11,false,false,,/images/menu/mr-greek/018-chicken-souvlaki-stick.webp
 9db38bdc-6946-5ce8-b1e0-f596ae15ae33,Menu,Chicken Village Salad w/ dressing,,,605,28,7.5,47,false,false,,
 5049e750-8c34-569a-8c79-ca45adca759a,Menu,Choc-a-lot,,164,590,8,62,36,false,false,,
 ed6b0d5f-fa8b-5822-b946-fd54fa70f4d7,Menu,Classic Baklava,,,150,2,13,9,false,false,,
-30fb5cd5-1c1d-5e8b-a2f3-c0958ebbf3f6,Menu,Classic Chicken Gyro,8 oz,,549,27.5,48,34,false,false,,
-0425e159-8507-5ae7-b465-b20305d349d3,Menu,Classic Chicken Souvlaki,9 oz,,280,28,6,16,false,false,,
+30fb5cd5-1c1d-5e8b-a2f3-c0958ebbf3f6,Menu,Classic Chicken Gyro,8 oz,,549,27.5,48,34,false,false,,/images/menu/mr-greek/022-classic-chicken-gyro.webp
+0425e159-8507-5ae7-b465-b20305d349d3,Menu,Classic Chicken Souvlaki,9 oz,,280,28,6,16,false,false,,/images/menu/mr-greek/023-classic-chicken-souvlaki.webp
 f3385df4-0680-526f-8fd4-db12fea9ba13,Menu,Classic Gyro,8 oz,,825,43,19,64,false,false,,
-bc846dd1-5877-50db-9edd-5bae52aad7ad,Menu,Classic Lamb Souvlaki,9 oz,,440,46,2,26,false,false,,
-f5d5574f-69a5-5eed-8feb-477eedbb75b3,Menu,Classic Pork Souvlaki,9 oz,,519,42,3,37,false,false,,
+bc846dd1-5877-50db-9edd-5bae52aad7ad,Menu,Classic Lamb Souvlaki,9 oz,,440,46,2,26,false,false,,/images/menu/mr-greek/025-classic-lamb-souvlaki.webp
+f5d5574f-69a5-5eed-8feb-477eedbb75b3,Menu,Classic Pork Souvlaki,9 oz,,519,42,3,37,false,false,,/images/menu/mr-greek/025-classic-lamb-souvlaki.webp
 7262c7ef-4f71-5647-b590-e439c8e17bc8,Menu,Cookies and Cream,,178,590,8,62,37,false,false,,
 97ef1ba4-4c7d-5017-b4d6-27eac19cfebd,Menu,Cyclops Souvlaki With Pita (Chicken),,,323,15,38,12,false,false,,
 bb558b86-b93d-56b7-954a-f440f0f2784d,Menu,Cyclops Souvlaki With Pita (Pork),,,321,21,36,10,false,false,,
-12f43bfd-839e-5152-bd8a-bb38e0ecf76c,Menu,Falafel Pita,,,504,21,58,14.5,false,false,,
+12f43bfd-839e-5152-bd8a-bb38e0ecf76c,Menu,Falafel Pita,,,504,21,58,14.5,false,false,,/images/menu/mr-greek/030-falafel-pita.webp
 b5fc224e-4d52-5708-85cf-df03a00dbce2,Menu,Fasolada Soup 8 fl oz,,,198,10,27,5.6,false,false,,
 05fc9e27-5a84-5811-a7d8-567e790bf60a,Menu,"Fish, Chips & Greek Salad",,,1006,37,94,52,false,false,,
 3700ad86-25e9-5ee6-8a2b-74240d6e5359,Menu,"French Fries, lrg",11 oz,,475,6.5,75,17,false,false,,
@@ -48,7 +48,7 @@ e66a0195-af5c-5147-aa1d-6991a69915c5,Menu,Grilled Lamb Chops,16 oz,,764,56,4,52,
 bfa2c434-a45f-5c33-9737-7263a53252cd,Menu,Grilled Salmon Filet,8 oz,,857,60,0,64,false,false,,
 75ccd3ff-15b0-5e73-bf39-54d9ba7407b1,Menu,Herc's Chicken Strips,,100,170,19,20,1.5,false,false,,
 e6846fd0-1054-5beb-a1d5-484a70441376,Menu,Hercules Burger,,,950,52,69,53,false,false,,
-a46c209e-4d4d-50cd-bed3-9278abbecf78,Menu,Hummus,1 oz,,49,1.2,6,2,false,false,,
+a46c209e-4d4d-50cd-bed3-9278abbecf78,Menu,Hummus,1 oz,,49,1.2,6,2,false,false,,/images/menu/mr-greek/050-hummus.webp
 167802a1-1f2e-57e7-9405-8edfc101b0b9,Menu,Keftedes,,,204,14,5.5,14,false,false,,
 8b87a9c0-464e-58c5-b06a-e4fafd97e2b6,Menu,Key Lime Cheesecake,,193,420,7,38,28,false,false,,
 b49d4898-c5c6-576b-8c03-51acde2e5182,Menu,Lamb Arnaki Fournou,10 oz,,890,73,9,60,false,false,,
@@ -56,16 +56,16 @@ b49d4898-c5c6-576b-8c03-51acde2e5182,Menu,Lamb Arnaki Fournou,10 oz,,890,73,9,60
 06c890c4-423c-52ed-a278-b4c439578d8f,Menu,Mango Madness,,164,410,7,42,26,false,false,,
 13dc392d-0e23-5351-869c-63cd771fc20b,Menu,Maria's Dolmades 1 x,,,228,15.5,8.5,13,false,false,,
 0cb9ccb9-45f4-541c-91ba-d7bbba2fd4d0,Menu,Mediterranean Spinach & Cheese Dip,2 oz,,207,4,1.1,17,false,false,,
-683c13d8-5a9e-5868-b7e1-0195e113a22f,Menu,"MR. Greek Grilled Kalamari, appetizer",2.5 oz,,157,11,2.5,11,false,false,,
+683c13d8-5a9e-5868-b7e1-0195e113a22f,Menu,"MR. Greek Grilled Kalamari, appetizer",2.5 oz,,157,11,2.5,11,false,false,,/images/menu/mr-greek/058-mr-greek-grilled-kalamari-appetizer.webp
 1bc604b1-edaf-5ad2-9c57-e34d30ce17b2,Menu,"MR. Greek Rice, lrg",9 oz,,786,11,123,23.5,false,false,,
 9d8b645f-4b1d-5ee6-a8aa-d622781b9b4d,Menu,"MR. Greek Rice, (Small)",6 oz,,281,5.6,53,5,false,false,,
 d16626d9-6cf3-5851-b87c-b00e9991a404,Menu,MR. Greek Fried Kalamari,10 oz,,950,56.5,21,68,false,false,,
-096ba7b0-5277-5ce7-b980-d166d7148918,Menu,"MR. Greek Fried Kalamari, appetizer",2.5 oz,,179,11,7,11.2,false,false,,
-1bb714c5-544b-557f-9144-f5baa928d8f7,Menu,Mr. Greek Fries,11 oz,,512,8.5,75.5,20,false,false,,
+096ba7b0-5277-5ce7-b980-d166d7148918,Menu,"MR. Greek Fried Kalamari, appetizer",2.5 oz,,179,11,7,11.2,false,false,,/images/menu/mr-greek/062-mr-greek-fried-kalamari-appetizer.webp
+1bb714c5-544b-557f-9144-f5baa928d8f7,Menu,Mr. Greek Fries,11 oz,,512,8.5,75.5,20,false,false,,/images/menu/mr-greek/063-mr-greek-fries.webp
 ad88c2a6-99f9-5dc2-b337-bc2b4a463bee,Menu,MR. Greek Grilled Kalamari,10 oz,,730,55.5,11.5,48,false,false,,
 ad4da565-6364-583d-9e60-692513c844ea,Menu,Oh Fudge Caramel Cake,,150,530,5,67,27,false,false,,
-572002d9-7708-51f0-ab10-b3b928777c2d,Menu,Original Chicken Gyro,6 oz,,410,20.5,36,26,false,false,,
-b20be43e-ac04-5cd3-8a6c-477563c93759,Menu,Original Chicken Souvlaki (2 Sticks),6 oz,,300,18,6,22,false,false,,
+572002d9-7708-51f0-ab10-b3b928777c2d,Menu,Original Chicken Gyro,6 oz,,410,20.5,36,26,false,false,,/images/menu/mr-greek/066-original-chicken-gyro.webp
+b20be43e-ac04-5cd3-8a6c-477563c93759,Menu,Original Chicken Souvlaki (2 Sticks),6 oz,,300,18,6,22,false,false,,/images/menu/mr-greek/067-original-chicken-souvlaki-2-sticks.webp
 4d941d62-c112-5eff-998c-e964fa4c386a,Menu,Original Gyro,6 oz,,620,32,14,48,false,false,,
 8f4e6586-36a0-5bf9-9a4a-6a1fa82bdf26,Menu,Original Pork Souvlaki (2 Sticks) 2 ea,,,296,30,1.8,18.4,false,false,,
 8b316bf5-61bd-5ae7-a1e0-d1ed396a50cf,Menu,Original Pork Souvlaki (3 Sticks) 3 ea,,,444,45,2.4,27.6,false,false,,
@@ -76,20 +76,20 @@ e48deb1d-dbc1-508a-8952-b733a7afbf8e,Menu,Prime Rib Burger,,,815,44,65,42,false,
 f9f0b80b-f55e-5823-8f6f-630eb2d6fa5c,Menu,Quarter Taverna Chicken 1/4,,,302,25,0,22,false,false,,
 7357e62c-29d6-53f0-a399-fc8ffa42096d,Menu,"Roasted Seasonal Vegetables, lrg",9 oz,,120,3,15,6,false,false,,
 7b923ebb-b8c4-5ec1-8a44-11deea322eb4,Menu,"Roasted Seasonal Vegetables, (Small)",6 oz,,94,2.3,10,5,false,false,,
-bcbe0d82-5209-5c5f-8752-d2df0eb13d2e,Menu,Saganaki,1 oz,,187,7,4,15.5,false,false,,
+bcbe0d82-5209-5c5f-8752-d2df0eb13d2e,Menu,Saganaki,1 oz,,187,7,4,15.5,false,false,,/images/menu/mr-greek/078-saganaki.webp
 8319f971-9b69-5495-8f89-1a06d0ec4dff,Menu,Shrimp Linguine 1 plate,,,1148,40,123,51,false,false,,
-8313a5d9-8d55-5073-bdd0-01c2627aa4ad,Menu,Spanakopita,,,410,11,41,22,false,false,,
+8313a5d9-8d55-5073-bdd0-01c2627aa4ad,Menu,Spanakopita,,,410,11,41,22,false,false,,/images/menu/mr-greek/080-spanakopita.webp
 8b4d720b-ce14-5ac6-965a-b8907ed627ce,Menu,Spanakopita & Greek Salad,,,727,18,50,49,false,false,,
 83ebd710-8fdb-5f8d-8b66-8ee7ec465805,Menu,Super Hero Gyro,3 oz,,205,10,18,13,false,false,,
 5a02e8d8-4950-57d8-9373-62633e135146,Menu,Taramosalata,1 oz,,103,0.8,4,10,false,false,,
 4fb01a4d-bca8-55ab-a023-e886376062da,Menu,Tartar Sauce,1 oz,,130,0.2,9,11,false,false,,
 b5c26443-5d53-5046-bdc5-7cf61c3d6376,Menu,Tiramisu Cheesecake Wonder,,150,430,7,48,24,false,false,,
-56ac8303-2080-54b4-8f9f-bc466f8989ae,Menu,Tirokafteri,1 oz,,60,2,1.5,5,false,false,,
-b6cfa527-999c-54ae-a8c5-5d0b5fb182b1,Menu,Traditional Gyro Pita,4 oz,,649,30,48,36,false,false,,
-52029deb-dcef-5aed-b632-abcfe6cad6e8,Menu,Tzatziki,1 oz,,46,2.5,2,3.2,false,false,,
+56ac8303-2080-54b4-8f9f-bc466f8989ae,Menu,Tirokafteri,1 oz,,60,2,1.5,5,false,false,,/images/menu/mr-greek/086-tirokafteri.webp
+b6cfa527-999c-54ae-a8c5-5d0b5fb182b1,Menu,Traditional Gyro Pita,4 oz,,649,30,48,36,false,false,,/images/menu/mr-greek/087-traditional-gyro-pita.webp
+52029deb-dcef-5aed-b632-abcfe6cad6e8,Menu,Tzatziki,1 oz,,46,2.5,2,3.2,false,false,,/images/menu/mr-greek/088-tzatziki.webp
 2e93aed5-d38a-5aa4-ac58-d3591e7661ab,Menu,Vegetable Pesto Penne 1 plate,,,1229,35.5,142,52,false,false,,
 13412c1c-d6b9-5924-bd57-481d19b85f0e,Menu,Vegetable Souvlaki,,,197,3.5,20,11,false,false,,
-7a5aa15c-7b6a-59f8-9135-e65482a6a735,Menu,Veggie Pita,,,345,15,44,11,false,false,,
+7a5aa15c-7b6a-59f8-9135-e65482a6a735,Menu,Veggie Pita,,,345,15,44,11,false,false,,/images/menu/mr-greek/091-veggie-pita.webp
 2b5f739b-3e04-52d6-9a44-2a84115541db,Menu,Village Salad w/ dressing,,,515,11.2,6.5,46,false,false,,
 8b060963-2de1-5d0a-aab4-00478adf0d85,Menu,Whole Wheat Pita,,64,170,6,35,1,false,false,,
 76d15e7a-ca7d-5a0f-b459-e71aaa83054d,Menu,Yiayia's Moussaka 1 plate,,,892,49,71,47,false,false,,

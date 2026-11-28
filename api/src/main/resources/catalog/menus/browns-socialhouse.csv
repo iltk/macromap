@@ -1,64 +1,64 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
 f39d5c87-52b7-52cf-b11c-fa4c3a118455,Menu,El Cubano Sandwich,,,1070,74,49,63,false,false,,
-668b2410-d05b-5662-b5e9-76799bdce960,Menu,Teriyaki Salmon Bowl,,,1440,43,72,122,false,false,,
+668b2410-d05b-5662-b5e9-76799bdce960,Menu,Teriyaki Salmon Bowl,,,1440,43,72,122,false,false,,/images/menu/browns-socialhouse/002-teriyaki-salmon-bowl.webp
 6c383e0e-a27f-5327-8606-a907c8458e53,Menu,Strawberry Shortcake,,,780,8,82,45,false,false,,
-02d15860-6ffa-57e7-a219-cef9d6ab5f52,Menu,Crispy Cauliflower,,,340,5,22,27,false,false,,
-64e4a3d9-c778-51ae-b37b-7075c93e3988,Menu,Sesame Ginger Gyoza,,,380,8,10,33,false,false,,
+02d15860-6ffa-57e7-a219-cef9d6ab5f52,Menu,Crispy Cauliflower,,,340,5,22,27,false,false,,/images/menu/browns-socialhouse/004-crispy-cauliflower.webp
+64e4a3d9-c778-51ae-b37b-7075c93e3988,Menu,Sesame Ginger Gyoza,,,380,8,10,33,false,false,,/images/menu/browns-socialhouse/005-sesame-ginger-gyoza.webp
 c2696d08-c66c-5f4a-aef8-82f43d6d909e,Menu,Loaded Nachos,,,1910,72,122,130,false,false,,
 145dccf4-e457-545a-a451-ba075ad40a86,Menu,Little Nachos,,,950,36,60,65,false,false,,
-29d7ec27-84be-58a5-ba3e-d35cc182d730,Menu,Crispy Calamari,,,950,37,54,65,false,false,,
+29d7ec27-84be-58a5-ba3e-d35cc182d730,Menu,Crispy Calamari,,,950,37,54,65,false,false,,/images/menu/browns-socialhouse/008-crispy-calamari.webp
 4a059394-8225-58ea-a24e-8a959ef6ad19,Menu,Best Fresh Cut Fries Ever,,,690,8,51,52,false,false,,
-a5528349-bcd4-528e-b7b8-baad9a35956a,Menu,Yam Fries,,,740,3,67,51,false,false,,
-5ddf33bd-6e63-53f6-8f72-fe598b9b3650,Menu,Salt & Pepper Dry Ribs,,,700,49,3,53,false,false,,
-bac1c8ed-9de2-5d60-b241-b1be27046883,Menu,Dynamite Crunch Roll,,,530,15,46,30,false,false,,
-64184d6d-da7a-56b8-8c5f-9dbcea028713,Menu,Classic Hot Wings,,,1230,49,2,113,false,false,,
+a5528349-bcd4-528e-b7b8-baad9a35956a,Menu,Yam Fries,,,740,3,67,51,false,false,,/images/menu/browns-socialhouse/010-yam-fries.webp
+5ddf33bd-6e63-53f6-8f72-fe598b9b3650,Menu,Salt & Pepper Dry Ribs,,,700,49,3,53,false,false,,/images/menu/browns-socialhouse/011-salt-and-pepper-dry-ribs.webp
+bac1c8ed-9de2-5d60-b241-b1be27046883,Menu,Dynamite Crunch Roll,,,530,15,46,30,false,false,,/images/menu/browns-socialhouse/012-dynamite-crunch-roll.webp
+64184d6d-da7a-56b8-8c5f-9dbcea028713,Menu,Classic Hot Wings,,,1230,49,2,113,false,false,,/images/menu/browns-socialhouse/013-classic-hot-wings.webp
 ad3919dc-6e3a-568c-b967-8f4405614710,Menu,Kung Pao Lettuce Wraps - Chicken,,,940,42,86,50,false,false,,
 c0450842-800a-53cd-a6d5-ed23293a5dcc,Menu,Kung Pao Lettuce Wraps - Tofu,,,1030,37,93,60,false,false,,
-b6a5e831-8fa3-5416-bc6d-535321f37391,Menu,Little Cowboy Salad,,,420,7,50,23,false,false,,
-3b472f58-fc10-5dcc-8464-7d7fed956a80,Menu,Little Caesar Salad,,,360,13,12,29,false,false,,
+b6a5e831-8fa3-5416-bc6d-535321f37391,Menu,Little Cowboy Salad,,,420,7,50,23,false,false,,/images/menu/browns-socialhouse/016-little-cowboy-salad.webp
+3b472f58-fc10-5dcc-8464-7d7fed956a80,Menu,Little Caesar Salad,,,360,13,12,29,false,false,,/images/menu/browns-socialhouse/017-little-caesar-salad.webp
 cf912f2c-e0c7-5dd4-b161-be06cad9ef1a,Menu,Thai Chicken Soup - Cup,,,120,4,7,8,false,false,,
-325796c8-e2ff-55b7-b402-bae5f2112742,Menu,Thai Chicken Soup - Bowl,,,230,8,13,16,false,false,,
+325796c8-e2ff-55b7-b402-bae5f2112742,Menu,Thai Chicken Soup - Bowl,,,230,8,13,16,false,false,,/images/menu/browns-socialhouse/019-thai-chicken-soup-bowl.webp
 1bce1c80-0466-5d68-b01f-3b8183e17ae8,Menu,"Soup, Salad & Garlic Toast - Cowboy",,,940,22,101,50,false,false,,
 204824c1-963b-5273-b6d2-c547adac69be,Menu,"Soup, Salad & Garlic Toast - Caesar",,,880,28,64,56,false,false,,
 452b6b13-556e-5262-8b11-a35f9ad97334,Menu,Blackened Chicken Caesar,,,890,45,34,64,false,false,,
-33da1192-8931-540e-bda0-8eeb998fd9ce,Menu,Seared Ahi Tuna Crunch,,,810,31,48,58,false,false,,
+33da1192-8931-540e-bda0-8eeb998fd9ce,Menu,Seared Ahi Tuna Crunch,,,810,31,48,58,false,false,,/images/menu/browns-socialhouse/023-seared-ahi-tuna-crunch.webp
 0ccd751e-60ca-54f6-a7e4-ea0d68d093fb,Menu,Blackened Chicken Cowboy,,,880,43,75,46,false,false,,
-ddb7cd9b-18d8-5a56-b5cd-dce19d3782f6,Menu,Sushi & Salad - Crispy Yam & Avocado Roll,,,1170,17,105,78,false,false,,
-82a3b31a-2ae2-5a07-b2f6-620ae88bb887,Menu,Sushi & Salad - Dynamite Roll,,,1280,25,158,62,false,false,,
-a1e03e9d-75b5-5cb1-9d58-7bef4e90876a,Menu,Hollywood Burger,,,720,42,38,41,false,false,,
-5bc55ef9-61ab-593f-8f44-ec7eec920987,Menu,Butcher's Block Burger,,,1020,50,59,62,false,false,,
-951aef9a-5756-57fa-b022-6fb0f2f3a9c2,Menu,Traditional Pub Burger,,,800,48,39,48,false,false,,
-d1849be8-965a-51f6-aba3-85f603fc48b1,Menu,Smokehouse Burger,,,880,49,48,52,false,false,,
-333e8aef-4722-510f-ad9a-b02bd08faceb,Menu,Fancy Tomato Sandwich,,,1080,28,72,76,false,false,,
-38848774-f4dc-54a8-a0d3-a262e52a1882,Menu,Spicy Crispy Chicken Sandwich,,,1070,50,65,66,false,false,,
-89386914-33f0-55c7-bd27-51a6bb0319ad,Menu,Chicken Quesadilla,,,800,42,50,48,false,false,,
-f5a8a073-ce03-5a9d-9284-597920f05f73,Menu,Baja Fish Taco,,,670,23,59,40,false,false,,
-51714d46-3089-5251-9c78-0cb7ae171eac,Menu,Big Island Poke,,,940,40,65,58,false,false,,
-0a47d702-fd5b-5794-a626-c47159d975df,Menu,Szechuan Beef Noodle Bowl,,,1460,64,185,55,false,false,,
-5bd9b5f0-7c2b-5f75-bc83-2b669ce8f563,Menu,Southwest Rice Bowl,,,1350,44,154,66,false,false,,
+ddb7cd9b-18d8-5a56-b5cd-dce19d3782f6,Menu,Sushi & Salad - Crispy Yam & Avocado Roll,,,1170,17,105,78,false,false,,/images/menu/browns-socialhouse/025-sushi-and-salad-crispy-yam-and-avocado-roll.webp
+82a3b31a-2ae2-5a07-b2f6-620ae88bb887,Menu,Sushi & Salad - Dynamite Roll,,,1280,25,158,62,false,false,,/images/menu/browns-socialhouse/026-sushi-and-salad-dynamite-roll.webp
+a1e03e9d-75b5-5cb1-9d58-7bef4e90876a,Menu,Hollywood Burger,,,720,42,38,41,false,false,,/images/menu/browns-socialhouse/027-hollywood-burger.webp
+5bc55ef9-61ab-593f-8f44-ec7eec920987,Menu,Butcher's Block Burger,,,1020,50,59,62,false,false,,/images/menu/browns-socialhouse/028-butchers-block-burger.webp
+951aef9a-5756-57fa-b022-6fb0f2f3a9c2,Menu,Traditional Pub Burger,,,800,48,39,48,false,false,,/images/menu/browns-socialhouse/029-traditional-pub-burger.webp
+d1849be8-965a-51f6-aba3-85f603fc48b1,Menu,Smokehouse Burger,,,880,49,48,52,false,false,,/images/menu/browns-socialhouse/030-smokehouse-burger.webp
+333e8aef-4722-510f-ad9a-b02bd08faceb,Menu,Fancy Tomato Sandwich,,,1080,28,72,76,false,false,,/images/menu/browns-socialhouse/031-fancy-tomato-sandwich.webp
+38848774-f4dc-54a8-a0d3-a262e52a1882,Menu,Spicy Crispy Chicken Sandwich,,,1070,50,65,66,false,false,,/images/menu/browns-socialhouse/032-spicy-crispy-chicken-sandwich.webp
+89386914-33f0-55c7-bd27-51a6bb0319ad,Menu,Chicken Quesadilla,,,800,42,50,48,false,false,,/images/menu/browns-socialhouse/033-chicken-quesadilla.webp
+f5a8a073-ce03-5a9d-9284-597920f05f73,Menu,Baja Fish Taco,,,670,23,59,40,false,false,,/images/menu/browns-socialhouse/034-baja-fish-taco.webp
+51714d46-3089-5251-9c78-0cb7ae171eac,Menu,Big Island Poke,,,940,40,65,58,false,false,,/images/menu/browns-socialhouse/035-big-island-poke.webp
+0a47d702-fd5b-5794-a626-c47159d975df,Menu,Szechuan Beef Noodle Bowl,,,1460,64,185,55,false,false,,/images/menu/browns-socialhouse/036-szechuan-beef-noodle-bowl.webp
+5bd9b5f0-7c2b-5f75-bc83-2b669ce8f563,Menu,Southwest Rice Bowl,,,1350,44,154,66,false,false,,/images/menu/browns-socialhouse/037-southwest-rice-bowl.webp
 49c71e3e-e4e5-56f9-af90-c33713b48a62,Menu,Southwest Rice Bowl - No Chicken,,,1050,18,144,48,false,false,,
-f6bddcfd-fd50-59de-9fe0-6515a0048864,Menu,Potato Crusted Cod Bowl,,,1350,40,155,66,false,false,,
+f6bddcfd-fd50-59de-9fe0-6515a0048864,Menu,Potato Crusted Cod Bowl,,,1350,40,155,66,false,false,,/images/menu/browns-socialhouse/039-potato-crusted-cod-bowl.webp
 b88fae5f-d3ef-5086-b09b-56bc6009f996,Menu,#28 Dragon Bowl - Chicken,,,1010,37,132,37,false,false,,
 d97a36e4-cf10-5eb1-817c-9b959d4c7096,Menu,#28 Dragon Bowl - Tofu,,,1150,36,138,53,false,false,,
 f9237801-52ec-5b83-9288-f2bec8c90549,Menu,Cajun Salmon Bowl,,,1140,34,43,94,false,false,,
-bb15b865-c4cb-5c54-b80a-2975d6599634,Menu,Classic Chicken Tenders,,,2260,60,110,177,false,false,,
+bb15b865-c4cb-5c54-b80a-2975d6599634,Menu,Classic Chicken Tenders,,,2260,60,110,177,false,false,,/images/menu/browns-socialhouse/043-classic-chicken-tenders.webp
 885a4a10-9a05-52ca-8c4d-0f15bd911707,Menu,Two Piece Fish & Chips,,,1490,39,119,97,false,false,,
-c91f00e9-cb42-5222-ac26-3c02e465282a,Menu,Blackened Chicken Fettuccine Alfredo,Full,,1590,66,158,74,false,false,,
-4e8c717d-d6c2-5fe5-8cb7-04f25693aae8,Menu,Blackened Chicken Fettuccine Alfredo,Half,,1070,48,102,50,false,false,,
-8678ab17-ae06-5b44-ada3-69454061444b,Menu,The French Dip,,,1590,61,126,94,false,false,,
+c91f00e9-cb42-5222-ac26-3c02e465282a,Menu,Blackened Chicken Fettuccine Alfredo,Full,,1590,66,158,74,false,false,,/images/menu/browns-socialhouse/045-blackened-chicken-fettuccine-alfredo.webp
+4e8c717d-d6c2-5fe5-8cb7-04f25693aae8,Menu,Blackened Chicken Fettuccine Alfredo,Half,,1070,48,102,50,false,false,,/images/menu/browns-socialhouse/045-blackened-chicken-fettuccine-alfredo.webp
+8678ab17-ae06-5b44-ada3-69454061444b,Menu,The French Dip,,,1590,61,126,94,false,false,,/images/menu/browns-socialhouse/046-the-french-dip.webp
 f47b46c3-7360-5303-841f-44867b0f4fe7,Menu,Bistro Steak Frites,,,690,44,7,53,false,false,,
 811f8c14-d595-582c-b14f-436419dc3a94,Menu,Steak & Pasta - Herb Butter,,,1370,68,93,78,false,false,,
 cf253a8f-74d7-54b8-abe5-1d0e666beacf,Menu,Steak & Pasta - Mushroom Demi Glace,,,1410,76,103,75,false,false,,
-d5161819-ab90-5ccd-825e-7151a8c5c5e1,Menu,Butter Chicken Curry,,,1730,52,171,95,false,false,,
+d5161819-ab90-5ccd-825e-7151a8c5c5e1,Menu,Butter Chicken Curry,,,1730,52,171,95,false,false,,/images/menu/browns-socialhouse/050-butter-chicken-curry.webp
 c81839a0-6504-5008-bada-e218b031b882,Menu,Butter Curry with Tofu & Cauliflower,,,1790,40,183,105,false,false,,
 c2050914-a21a-58c3-b76b-96a1e53307df,Menu,Sticky Thai Chicken,,,750,31,83,35,false,false,,
 e88f7c12-bc6b-5c47-b4c6-f64531999a2c,Menu,Crispy Yam & Avocado Roll,,,610,8,64,36,false,false,,
-82d5096b-f788-523d-8fc3-133f9f2ac145,Menu,Crispy Cauliflower,,,220,3,14,17,false,false,,
+82d5096b-f788-523d-8fc3-133f9f2ac145,Menu,Crispy Cauliflower,,,220,3,14,17,false,false,,/images/menu/browns-socialhouse/004-crispy-cauliflower.webp
 643e2f0e-6600-585d-b9ad-d42a7ee8c34b,Menu,Snackin' Nachos,,,470,19,32,32,false,false,,
 866d97da-07f5-5166-aff6-1250871fb16e,Menu,Steakhouse Sliders,,,1110,54,63,80,false,false,,
-338d5dda-dbe2-5687-b55e-4b3c331944a5,Menu,Key Lime Pie,,,690,9,77,39,false,false,,
+338d5dda-dbe2-5687-b55e-4b3c331944a5,Menu,Key Lime Pie,,,690,9,77,39,false,false,,/images/menu/browns-socialhouse/056-key-lime-pie.webp
 bf1b0e80-0abb-5faa-baae-34a066b69ab6,Menu,Super Fudge Brownie,,,1260,17,144,77,false,false,,
-b2d0c907-8a60-5360-93a5-0f78f0c5e3d2,Menu,Oreo Cookie Jar,,,1020,8,79,74,false,false,,
+b2d0c907-8a60-5360-93a5-0f78f0c5e3d2,Menu,Oreo Cookie Jar,,,1020,8,79,74,false,false,,/images/menu/browns-socialhouse/058-oreo-cookie-jar.webp
 82a6ee0e-07e9-56fd-a4d6-ae9e61e68597,Menu,Side Ice Cream,,,260,4,20,17,false,false,,
 84357e84-3b0f-51f5-b78a-ec2824a73363,Menu,Side Ice Cream (Kid's Chicken Quesadilla),,,1490,38,126,94,false,false,,
 512c7cc5-ddd9-5f98-b338-80dd2be747f8,Menu,Side Ice Cream (Kid's Chicken Strips),,,1460,43,125,90,false,false,,

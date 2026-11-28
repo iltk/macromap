@@ -1,7 +1,7 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
-1291792f-4bda-561a-bcf0-25cadb9fa5fd,Menu,French Onion Soup Bowl,,,260,13,20,13,false,false,,
+1291792f-4bda-561a-bcf0-25cadb9fa5fd,Menu,French Onion Soup Bowl,,,260,13,20,13,false,false,,/images/menu/boston-pizza/001-french-onion-soup-bowl.webp
 dca41cc9-daa0-5afc-a5d9-f7ea15d31b71,Menu,Kick'N Onion Rings,Starter Size,,790,12,110,37,false,false,,
-4ebeb378-c944-56f0-98ae-090c3925c0f4,Menu,Classic Poutine*,Starter Size,,590,18,68,28,false,false,,
+4ebeb378-c944-56f0-98ae-090c3925c0f4,Menu,Classic Poutine*,Starter Size,,590,18,68,28,false,false,,/images/menu/boston-pizza/003-classic-poutine.webp
 abfc9de3-a613-5d37-9ef8-f1a92304d27f,Menu,Smoked Meat Poutine*,Starter Size,,1160,54,88,65,false,false,,
 5b9dc5fb-c5aa-53f4-b572-598654e37641,Menu,All Meat Bites,Starter Size,,570,42,49,23,false,false,,
 3cca632d-ad62-5b82-ac52-de6cfb39120d,Menu,All Meat Bites,Double Order,,1140,83,99,46,false,false,,
@@ -30,20 +30,20 @@ fa535fc1-9148-5e8b-9965-563d197f220b,Menu,Breaded Jalapeño Shrimp,,,590,24,104,
 7e29f1a8-fb09-573f-b0c9-6d1629591e80,Menu,Bp's Classic Nachos,Full Size,,2100,105,162,117,false,false,,
 f0e4b2d4-ca8c-5744-b9e3-2eecf45692de,Menu,Bp's Classic Nachos,Half Size,,1050,52,81,59,false,false,,
 ba3c4a12-aada-5ccb-9a5e-d51918beba87,Menu,Nacho Toppings. Full Size Add Bbq Chicken,,,140,18,13,1.5,false,false,,
-4ead5cdd-7b7e-5929-81ce-e630670ebf80,Menu,Cactus Cut Potatoes With Dip,,,1160,12,72,92,false,false,,
+4ead5cdd-7b7e-5929-81ce-e630670ebf80,Menu,Cactus Cut Potatoes With Dip,,,1160,12,72,92,false,false,,/images/menu/boston-pizza/020-cactus-cut-potatoes-with-dip.webp
 a4bbe54d-ac9f-511c-b06c-2275f9218236,Menu,Garlic Pizza Fingers* Individual Size,,,800,26,112,30,false,false,,
 1b3bd6ab-b679-5d49-a3f0-0073f4065b44,Menu,Garlic Toast,,,180,5,27,6,false,false,,
-89862ec8-6f15-540b-8869-34cb0764c94b,Menu,Bandera Bread,,,950,30,87,54,false,false,,
+89862ec8-6f15-540b-8869-34cb0764c94b,Menu,Bandera Bread,,,950,30,87,54,false,false,,/images/menu/boston-pizza/023-bandera-bread.webp
 aa69e1ab-54b2-59be-b988-db748b5a58fc,Menu,Boston's Pizza Bread,,,500,15,84,12,false,false,,
 ccfcbe33-8e88-5343-bf19-c837737615a2,Menu,Buffalo Cauliflower Bites,,,610,13,53,41,false,false,,
 50c6ed05-1496-5ced-9eb2-1bb35727e1d2,Menu,Classic Calamari,,,850,44,88,32,false,false,,
-b5e2bbb7-18c4-5500-af74-f3ae368d678e,Menu,Spinach And Artichoke Dip,,,1260,52,137,58,false,false,,
+b5e2bbb7-18c4-5500-af74-f3ae368d678e,Menu,Spinach And Artichoke Dip,,,1260,52,137,58,false,false,,/images/menu/boston-pizza/027-spinach-and-artichoke-dip.webp
 c2ce8df6-ed64-5921-aee7-04c4c5e3562d,Menu,Caesar Salad (No Protein),Starter Size,,260,10,7,23,false,false,,
-ba91ed3b-0981-506e-9a61-6225915c67a4,Menu,Garden Salad,Starter Size,,170,2,12,14,false,false,,
+ba91ed3b-0981-506e-9a61-6225915c67a4,Menu,Garden Salad,Starter Size,,170,2,12,14,false,false,,/images/menu/boston-pizza/029-garden-salad.webp
 9c9802ce-62d3-55ff-b793-86c478d5f733,Menu,Pineapple Beet & Goat Cheese Salad,Entrée Size,,390,13,36,24,false,false,,
 0fc4bedc-9603-5ffe-aa5b-67da50d6434b,Menu,Chicken Pecan Salad (Breaded),Entrée Size,,950,41,50,72,false,false,,
 7bed5862-90ce-500e-8be1-a4cd66a82b41,Menu,Chicken Pecan Salad (Grilled),Entrée Size,,790,50,24,63,false,false,,
-f5a83bac-9aba-5333-abc0-1a917e798c5b,Menu,Chicken Caesar Salad,Entrée Size,,680,53,13,49,false,false,,
+f5a83bac-9aba-5333-abc0-1a917e798c5b,Menu,Chicken Caesar Salad,Entrée Size,,680,53,13,49,false,false,,/images/menu/boston-pizza/033-chicken-caesar-salad.webp
 989110e6-c669-5c69-bc2e-ce7dc2974f55,Menu,Salmon Power Bowl Atlantic Salmon,,,1260,62,142,54,false,false,,
 9c6c87c1-12ec-5a30-816a-396deed706af,Menu,Sockeye Salmon (Bc Only),,,1240,38,149,54,false,false,,
 859c4008-4ffb-543d-96eb-475563d500b6,Menu,Honey Dill Chicken Power Bowl (Breaded),Entrée Size,,1230,59,147,49,false,false,,
@@ -55,11 +55,11 @@ f5a83bac-9aba-5333-abc0-1a917e798c5b,Menu,Chicken Caesar Salad,Entrée Size,,680
 b6177924-95a5-59e2-8c30-20495430793f,Menu,1/2 Chicken Pecan Salad (Grilled),,,390,25,12,31,false,false,,
 93afc783-3581-5fe4-808d-8f5538dc92d1,Menu,"1/2 Pineapple, Beet & Goat Cheese Salad",,,190,7,18,12,false,false,,
 79ac6faf-f7b8-554e-8d70-d8aac6094327,Menu,The Big Dipper,,,1200,53,116,60,false,false,,
-a0eaeda0-8219-5816-a0e8-97bca16aed36,Menu,Grilled Chicken Clubhouse,,,1040,63,98,44,false,false,,
-56392935-943c-5b17-9ecf-057735e3df87,Menu,Montréal Smoked Meat Sandwich,,,910,47,38,64,false,false,,
+a0eaeda0-8219-5816-a0e8-97bca16aed36,Menu,Grilled Chicken Clubhouse,,,1040,63,98,44,false,false,,/images/menu/boston-pizza/045-grilled-chicken-clubhouse.webp
+56392935-943c-5b17-9ecf-057735e3df87,Menu,Montréal Smoked Meat Sandwich,,,910,47,38,64,false,false,,/images/menu/boston-pizza/046-montreal-smoked-meat-sandwich.webp
 f80df9d7-7efd-5172-8758-a501da7d9c2b,Menu,Thai Chicken Wrap (Breaded),,,860,25,101,39,false,false,,
 7379800a-1742-5673-babe-3b9b9d166911,Menu,Thai Chicken Wrap (Grilled),,,820,42,87,33,false,false,,
-b9690465-3f6f-50af-bcdc-060275b24a0c,Menu,Boston-Sized Burger,,,1100,58,49,83,false,false,,
+b9690465-3f6f-50af-bcdc-060275b24a0c,Menu,Boston-Sized Burger,,,1100,58,49,83,false,false,,/images/menu/boston-pizza/049-boston-sized-burger.webp
 bc17a7aa-45b5-5448-a792-e5a229d3dd25,Menu,1/2 Boston Brute,,,430,24,52,15,false,false,,
 99bb5992-76b7-5753-a124-1cddc7e98dde,Menu,1/2 Spaghetti And Meatballs,,,730,30,101,24,false,false,,
 d28c16d2-ae60-5135-afe5-9bf9058b7cac,Menu,1/2 Jambalaya Fettuccini,,,670,27,72,30,false,false,,
@@ -67,11 +67,11 @@ d28c16d2-ae60-5135-afe5-9bf9058b7cac,Menu,1/2 Jambalaya Fettuccini,,,670,27,72,3
 d74d7355-6f0c-59f4-b803-ed5ccbf7bb30,Menu,Substitute Cactus Cuts,,,580,6,36,46,false,false,,
 57f47d19-0da3-5f42-a423-98e8e72ab36b,Menu,Substitute Onion Rings,,,560,6,56,36,false,false,,
 6d6e456e-81ed-54cb-a10c-befbc76615c8,Menu,Substitute Yam Fries,,,620,4,61,42,false,false,,
-dbf5d89f-4182-59e9-a7b1-84a56faf38bf,Menu,Caesar Salad,,,140,5,4,12,false,false,,
-ac4c47f4-c5b7-5ce4-81b6-3c840bc65165,Menu,Garden Salad,,,60,1,9,3,false,false,,
+dbf5d89f-4182-59e9-a7b1-84a56faf38bf,Menu,Caesar Salad,,,140,5,4,12,false,false,,/images/menu/boston-pizza/057-caesar-salad.webp
+ac4c47f4-c5b7-5ce4-81b6-3c840bc65165,Menu,Garden Salad,,,60,1,9,3,false,false,,/images/menu/boston-pizza/029-garden-salad.webp
 24eb392b-1f5a-5041-a971-f25d577c1c3c,Menu,Seasonal Vegetables,,,80,2,9,4.5,false,false,,
 d884a2cc-3286-5189-9c54-dba09b48070f,Menu,Spaghetti With Marinara,,,370,11,70,5,false,false,,
-a4f9c6d3-281b-5a6e-ba2c-7373000922e1,Menu,Quinoa And Rice Blend,,,610,20,121,7,false,false,,
+a4f9c6d3-281b-5a6e-ba2c-7373000922e1,Menu,Quinoa And Rice Blend,,,610,20,121,7,false,false,,/images/menu/boston-pizza/060-quinoa-and-rice-blend.webp
 42785a14-f6f5-56c8-a5dc-408bc4db9f66,Menu,Dessert Bite Sized Brownie Addiction,,,500,8,66,23,false,false,,
 69e9b33e-9f8f-5633-927a-f8c6e42de056,Menu,A La Mode,,,110,1,16,6,false,false,,
 0aac8633-8372-58c4-bcc7-cf3b22e182b7,Menu,Smoky Mountain Spaghetti And Meatballs Full Order,,,2010,89,257,71,false,false,,
@@ -96,8 +96,8 @@ b0fb62ae-e219-5992-b7e5-326b7b8c63e4,Menu,Chicken And Mushroom Fettuccini Full O
 c6d41ca6-a2d9-562c-a707-31d1285e71cb,Menu,Fettuccini Full Order - Pasta Only,,,590,20,123,2,false,false,,
 42283cf4-e01f-53a4-9eea-6baa13cc690d,Menu,Penne Full Order - Pasta Only,,,450,15,95,1.5,false,false,,
 8edaa7a7-f670-5be5-9863-3a53829af8c8,Menu,Substitute Three-Cheese Toast,,,370,16,35,18,false,false,,
-1e203bc6-83e2-578d-84c5-ec7464aa1174,Menu,Boston Brute,,,880,45,116,28,false,false,,
-13cb7f08-5553-58d6-88b8-76dbbaa382f9,Menu,Montréal Smoked Meat Sandwich,,,910,59,40,59,false,false,,
+1e203bc6-83e2-578d-84c5-ec7464aa1174,Menu,Boston Brute,,,880,45,116,28,false,false,,/images/menu/boston-pizza/085-boston-brute.webp
+13cb7f08-5553-58d6-88b8-76dbbaa382f9,Menu,Montréal Smoked Meat Sandwich,,,910,59,40,59,false,false,,/images/menu/boston-pizza/046-montreal-smoked-meat-sandwich.webp
 83c13e66-4b25-5205-8f75-ee4f5da0bd2c,Menu,Ny Steak Sandwich,,,560,19,35,38,false,false,,
 6e826eff-afa8-5c26-b093-809c0c541967,Menu,Whisky Burger,,,1100,54,62,78,false,false,,
 95283076-4b4e-5774-b92e-fb782ca25445,Menu,Kick'N Memphis Chicken Sandwich,,,1210,53,86,75,false,false,,
@@ -107,8 +107,8 @@ c6d41ca6-a2d9-562c-a707-31d1285e71cb,Menu,Fettuccini Full Order - Pasta Only,,,5
 21bc2cc0-0bee-59f1-b74c-48ae7a4a59f6,Menu,Tacos Chicken,,,850,52,61,47,false,false,,
 f9a2f6b4-2c44-5fe5-aeac-73ae4156da74,Menu,Shrimp,,,870,32,88,47,false,false,,
 96674d00-5d37-5abc-843c-6c8001a9c81b,Menu,Ny Strip Loin Steak,10 oz,,800,27,48,56,false,false,,
-a208bb69-eb26-593c-a0d9-de5c8e55be5c,Menu,Chicken Parmesan,,,780,49,76,33,false,false,,
-1bf525bd-8419-5f29-9d60-f36e8e3d3dc4,Menu,Slow-Roasted Pork Back Ribs Full Rack,,,1080,65,36,77,false,false,,
+a208bb69-eb26-593c-a0d9-de5c8e55be5c,Menu,Chicken Parmesan,,,780,49,76,33,false,false,,/images/menu/boston-pizza/095-chicken-parmesan.webp
+1bf525bd-8419-5f29-9d60-f36e8e3d3dc4,Menu,Slow-Roasted Pork Back Ribs Full Rack,,,1080,65,36,77,false,false,,/images/menu/boston-pizza/096-slow-roasted-pork-back-ribs-full-rack.webp
 54af095c-fba7-5044-91e6-cbaa364016e1,Menu,Slow-Roasted Pork Back Ribs Full Rack (Half Rack),,,670,36,36,44,false,false,,
 fc3e1c95-6af9-552e-a622-f63c21dae857,Menu,Pizza-Ghetti - Pizza Option* Pepperoni Pizza-Ghetti,,,850,37,127,22,false,false,,
 2e4c038a-bc86-502c-ac9a-c1b3f34b8c73,Menu,La Québécoise Boston Pizza-Ghetti,,,860,38,129,23,false,false,,
@@ -189,25 +189,25 @@ c99176e4-2e2c-5c68-b5ff-1b3dbdc9fb1c,Menu,Blue Cheese 3 Oz Pizza Dip,,,340,2,6,3
 195b0119-333f-54eb-ae8b-320c56f789ce,Menu,Pizza Sauce 3 Oz Pizza Dip,,,50,2,10,1,false,false,,
 7b47eed7-193a-5bdd-b86a-d7e1585c8ea7,Menu,Honey Dill 3 Oz Pizza Dip,,,520,1,10,53,false,false,,
 6d12f0c6-3142-594a-893b-6cd840a08920,Menu,Sriracha Ranch 3 Oz Pizza Dip,,,380,2,9,41,false,false,,
-36522805-6300-5160-850c-4fced5824739,Menu,Chicken Caesar Salad,Entrée Size,,650,52,11,49,false,false,,
+36522805-6300-5160-850c-4fced5824739,Menu,Chicken Caesar Salad,Entrée Size,,650,52,11,49,false,false,,/images/menu/boston-pizza/033-chicken-caesar-salad.webp
 7c67e884-c43f-5d7d-8a92-dcc3407ae1a8,Menu,Caesar Salad (No Protein),Starter Size,,250,9,6,23,false,false,,
-2a135bec-8a94-5f13-a7e1-01532d00a113,Menu,Grilled Chicken Clubhouse,,,830,51,50,47,false,false,,
+2a135bec-8a94-5f13-a7e1-01532d00a113,Menu,Grilled Chicken Clubhouse,,,830,51,50,47,false,false,,/images/menu/boston-pizza/045-grilled-chicken-clubhouse.webp
 031168c1-963b-5ecf-a3b8-1185d275efb0,Menu,Honey Dill Fried Chicken Sandwich,,,720,33,73,34,false,false,,
-58ef46ce-c01d-520d-901e-c5e446c08351,Menu,Boston-Sized Burger,,,970,47,47,72,false,false,,
-a5acc332-f782-598f-a780-0c4548fcaa05,Menu,Montreal Smoked Meat Sandwich,,,740,57,49,38,false,false,,
+58ef46ce-c01d-520d-901e-c5e446c08351,Menu,Boston-Sized Burger,,,970,47,47,72,false,false,,/images/menu/boston-pizza/049-boston-sized-burger.webp
+a5acc332-f782-598f-a780-0c4548fcaa05,Menu,Montreal Smoked Meat Sandwich,,,740,57,49,38,false,false,,/images/menu/boston-pizza/046-montreal-smoked-meat-sandwich.webp
 e02f1340-5556-590a-af4d-107296e4be6a,Menu,"Individual 8"" Cauliflower Pizza Basic",,,700,26,103,23,false,false,,
-c9aab802-2a0a-5ba5-9dd2-8e64958f0b94,Menu,Deluxe,,,800,32,106,29,false,false,,
+c9aab802-2a0a-5ba5-9dd2-8e64958f0b94,Menu,Deluxe,,,800,32,106,29,false,false,,/images/menu/boston-pizza/131-deluxe.webp
 a4972100-31c7-58f8-a36b-84972ec251cf,Menu,Great White North,,,810,33,100,31,false,false,,
-fc0a4d18-d256-5d46-9b1e-b634faf55915,Menu,Hawaiian,,,740,27,114,21,false,false,,
-7534406d-6bd5-56e8-b1a6-143e94c6f735,Menu,Pepperoni,,,790,28,103,31,false,false,,
-14778d30-cf64-5e49-a2ce-ae007716a83d,Menu,Vegetarian,,,690,24,109,20,false,false,,
-f8be1cc1-caf7-56b2-9030-53e4245732f5,Menu,Tropical Chicken,,,950,38,110,41,false,false,,
-194f8e12-3fb3-5571-8bf7-70aa45fa4ffa,Menu,Meateor,,,900,41,93,40,false,false,,
-9112af97-df48-5edd-9ddf-49bf1ccd7006,Menu,Spicy Perogy,,,1090,42,104,57,false,false,,
-868cc615-c810-5b06-b60d-c8103290cb2c,Menu,Royal Hawaiian,,,960,46,116,36,false,false,,
+fc0a4d18-d256-5d46-9b1e-b634faf55915,Menu,Hawaiian,,,740,27,114,21,false,false,,/images/menu/boston-pizza/133-hawaiian.webp
+7534406d-6bd5-56e8-b1a6-143e94c6f735,Menu,Pepperoni,,,790,28,103,31,false,false,,/images/menu/boston-pizza/134-pepperoni.webp
+14778d30-cf64-5e49-a2ce-ae007716a83d,Menu,Vegetarian,,,690,24,109,20,false,false,,/images/menu/boston-pizza/135-vegetarian.webp
+f8be1cc1-caf7-56b2-9030-53e4245732f5,Menu,Tropical Chicken,,,950,38,110,41,false,false,,/images/menu/boston-pizza/136-tropical-chicken.webp
+194f8e12-3fb3-5571-8bf7-70aa45fa4ffa,Menu,Meateor,,,900,41,93,40,false,false,,/images/menu/boston-pizza/137-meateor.webp
+9112af97-df48-5edd-9ddf-49bf1ccd7006,Menu,Spicy Perogy,,,1090,42,104,57,false,false,,/images/menu/boston-pizza/138-spicy-perogy.webp
+868cc615-c810-5b06-b60d-c8103290cb2c,Menu,Royal Hawaiian,,,960,46,116,36,false,false,,/images/menu/boston-pizza/139-royal-hawaiian.webp
 930690d2-2d2d-58b9-810c-c13aa9c4f86f,Menu,Hungry Herbivore,,,660,30,85,22,false,false,,
 b9918843-de19-5301-aa04-7a3c1ea3c6dc,Menu,Ny Strip Loin Steak,10 oz,,680,23,29,53,false,false,,
-4a7850e5-527b-54ad-8d8e-83132db26fa1,Menu,Slow-Roasted Pork Back Ribs Full Rack,,,1200,61,74,74,false,false,,
+4a7850e5-527b-54ad-8d8e-83132db26fa1,Menu,Slow-Roasted Pork Back Ribs Full Rack,,,1200,61,74,74,false,false,,/images/menu/boston-pizza/096-slow-roasted-pork-back-ribs-full-rack.webp
 14438570-c930-558d-baca-90de80f910e9,Menu,Slow-Roasted Pork Back Ribs Full Rack (Half Rack),,,670,33,46,41,false,false,,
 13a11cd0-30d2-51e4-b222-2c759802cef2,Menu,Fusilli Tomato Marinara,,,700,11,132,10,false,false,,
 9c92b7ff-8d31-5a11-8899-a9944db9d05d,Menu,Creamy Alfredo,,,810,15,130,24,false,false,,
@@ -219,21 +219,21 @@ b92a1dde-e78d-5a44-a688-c316114255c2,Menu,Bite Size,,,550,7,70,26,false,false,,
 2c46a03b-dbbb-51bd-9b3d-354ee7ddb840,Menu,Bite Size For Delivery,,,440,3,68,17,false,false,,
 6c0e0760-3a5b-5310-8d27-ba4f901d0e31,Menu,Dessert Pizza,,,940,22,178,17,false,true,,
 9aac5394-365f-5fb8-9163-6fc97a562f6f,Menu,Chocolate Explosion Cheesecake,,,860,10,97,52,false,false,,
-a51aa3bd-9a93-5c37-8c86-c9d5a437f9fb,Menu,New York Cheesecake,,,580,11,54,37,false,false,,
-05b577a9-a942-5e9e-8ceb-b78456b3eda0,Menu,Chocolate Brownie Addiction,Full Size,,1000,17,133,47,false,false,,
+a51aa3bd-9a93-5c37-8c86-c9d5a437f9fb,Menu,New York Cheesecake,,,580,11,54,37,false,false,,/images/menu/boston-pizza/150-new-york-cheesecake.webp
+05b577a9-a942-5e9e-8ceb-b78456b3eda0,Menu,Chocolate Brownie Addiction,Full Size,,1000,17,133,47,false,false,,/images/menu/boston-pizza/151-chocolate-brownie-addiction.webp
 0f6088d9-b0cd-55fa-b247-6242b2b862ec,Menu,For Delivery,,,790,9,128,29,false,false,,
 d1989e05-081c-5701-bf43-c24ad00c570e,Menu,Bite Size For Delivery,,,390,4,64,14,false,false,,
 8903282d-4839-5d48-9bfb-1aa8fa7520af,Menu,Pint-Sized Pizza Cheese Only,,,470,22,71,11,false,false,,
-4c4b2e8a-c31e-568a-ae81-ee76dfaee4d9,Menu,Spaghetti & Meatballs,,,730,35,78,31,false,false,,
+4c4b2e8a-c31e-568a-ae81-ee76dfaee4d9,Menu,Spaghetti & Meatballs,,,730,35,78,31,false,false,,/images/menu/boston-pizza/153-spaghetti-and-meatballs.webp
 daa51816-f91b-52d9-8d9f-3ad632fa69a2,Menu,Super Spaghetti Pasta Only,,,290,10,62,1,false,false,,
-af2940ba-cd66-5ee7-a792-792a34120ede,Menu,Bugs N' Cheese,,,430,23,51,15,false,false,,
-623452db-92f0-56c3-abe3-7e577c60b559,Menu,Big Kids Bugs N' Cheese,,,860,45,102,31,false,false,,
-edde287c-485a-5f45-bfa3-d8efe44b84f8,Menu,Chicken Fingers,,,360,20,48,9,false,false,,
+af2940ba-cd66-5ee7-a792-792a34120ede,Menu,Bugs N' Cheese,,,430,23,51,15,false,false,,/images/menu/boston-pizza/155-bugs-n-cheese.webp
+623452db-92f0-56c3-abe3-7e577c60b559,Menu,Big Kids Bugs N' Cheese,,,860,45,102,31,false,false,,/images/menu/boston-pizza/156-big-kids-bugs-n-cheese.webp
+edde287c-485a-5f45-bfa3-d8efe44b84f8,Menu,Chicken Fingers,,,360,20,48,9,false,false,,/images/menu/boston-pizza/157-chicken-fingers.webp
 da5136ec-fe50-5b4b-a3c3-cae4850346f7,Menu,Chicken Fingers (Kids Quesadilla*),,,460,30,33,22,false,false,,
 430b67c0-2b6e-57dc-a651-d9374be8b6f0,Menu,Cheeseburger,,,500,22,51,24,false,false,,
 e31e49ec-748a-5280-a634-e3358a7988af,Menu,Sides for above items Garden Salad,,,50,1,6,3,false,false,,
-4a294844-24bd-506b-9472-1d9786f8543c,Menu,Caesar Salad,,,100,3,4,10,false,false,,
-e63c556c-0e51-5169-b343-2fb4bd5c1dda,Menu,Fries,,,210,3,34,7,false,false,,
+4a294844-24bd-506b-9472-1d9786f8543c,Menu,Caesar Salad,,,100,3,4,10,false,false,,/images/menu/boston-pizza/057-caesar-salad.webp
+e63c556c-0e51-5169-b343-2fb4bd5c1dda,Menu,Fries,,,210,3,34,7,false,false,,/images/menu/boston-pizza/161-fries.webp
 11dfc70f-c01a-5db9-8e06-33ff45474ba7,Menu,Steamed Vegetables,,,40,2,8,0.3,false,false,,
 61f3932b-4581-54ac-aa7e-0b5c38ded12c,Menu,Organic Apple Sauce,,,50,0.3,14,0,false,false,,
 7de4f48e-a572-545c-be97-7721278857ce,Menu,Cucumber Coins & Carrot Sticks With Ranch Dip,,,170,1,6,17,false,false,,
@@ -251,7 +251,7 @@ fc13653e-8d7a-52b6-b51b-9c1c4e30b9f7,Menu,Oreo,,,360,7,49,15,false,false,,
 dd49ce1a-0b1a-50ba-a4d0-a938bf3ee915,Menu,Peppercorn Sauce,,,45,1,3,2,false,false,,
 992fda31-d1e4-576a-a501-674870c89d44,Menu,Sides Spaghetti With Beefy Bolognese,,,370,15,70,4.5,false,false,,
 edfc2f2f-5da2-5fc1-aef1-a5a0e0402f84,Menu,Garlic Mashed Potatoes,,,320,5,37,15,false,false,,
-8400d606-cf3f-58d5-9d60-e5cbac51b0f2,Menu,Garden Salad,,,60,2,9,3,false,false,,
+8400d606-cf3f-58d5-9d60-e5cbac51b0f2,Menu,Garden Salad,,,60,2,9,3,false,false,,/images/menu/boston-pizza/029-garden-salad.webp
 6c333dc2-01c4-5a44-9d1c-156e248bf7e4,Menu,Protiens Chicken Breast,,,150,33,0,1.5,false,false,,
 92d97d5c-3ccb-5eac-859f-c473395dd2f8,Menu,Baked Salmon Filet,,,370,35,1,26,false,false,,
 98c51379-7689-5b0a-ba34-726b759263f9,Menu,One Meatball,,,170,10,4,13,false,false,,
@@ -274,7 +274,7 @@ cd57e91f-ec1a-53cf-8617-66418212cc7a,Menu,Orange Juice,,,155,1,37,0,false,false,
 6a01c713-bef5-58a9-8c86-556b75c04967,Menu,Bottled,,,110,0,27,0,false,false,,
 c9fd4dc6-0ce3-5270-a32f-8433c0dced67,Menu,Pepsi,,,150,0,41,0,false,false,,
 7a3fe54b-5c95-5d9d-a800-6954aafbc199,Menu,Brisk Iced Tea,,,110,0,33,0,false,false,,
-151464e6-ddcc-583c-b187-8af33b86c089,Menu,Fever Tree Ginger Beer,,,80,0,20,0,false,false,,
+151464e6-ddcc-583c-b187-8af33b86c089,Menu,Fever Tree Ginger Beer,,,80,0,20,0,false,false,,/images/menu/boston-pizza/199-fever-tree-ginger-beer.webp
 de2bccc1-799c-5485-a8a7-ebf645fb2562,Menu,Handcrafted Drinks Black Raspberry Quencher,,,40,0,10,0,false,false,,
 dfd28df7-a7b9-542b-b870-f181a9f2066a,Menu,Peach Mango Quencher,,,45,0,11,0,false,false,,
 b6885004-7924-5373-a464-6da2e83eb5c2,Menu,Handcrafted Lemonade,,,110,0.2,30,0,false,false,,

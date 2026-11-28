@@ -1,30 +1,30 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
-843d6915-6090-55ef-8402-bd47a41cad40,Start Or Share (No Sides ),Spinach & Artichoke Dip,,368,990,24,103,49,false,true,,
-efb36251-edc4-5a78-bd13-a55e5313ce1f,Start Or Share (No Sides ),Roasted Mushroom Soup,,392,260,4,21,18,false,true,,
+843d6915-6090-55ef-8402-bd47a41cad40,Start Or Share (No Sides ),Spinach & Artichoke Dip,,368,990,24,103,49,false,true,,/images/menu/milestones/001-spinach-and-artichoke-dip.webp
+efb36251-edc4-5a78-bd13-a55e5313ce1f,Start Or Share (No Sides ),Roasted Mushroom Soup,,392,260,4,21,18,false,true,,/images/menu/milestones/002-roasted-mushroom-soup.webp
 d92b09cc-cf0d-50ce-9ae4-de4d0c69851b,Start Or Share (No Sides ),Wham Bam Shrimp,,352,650,25,87,22,false,true,,
-04e29081-e09f-544f-bc92-e1cbf0b955fe,Start Or Share (No Sides ),Coconut Calamari,,295,900,38,53,61,false,true,,
-b1c1434a-100d-529d-ae48-1331b7f98d16,Start Or Share (No Sides ),Sweet Chili Chicken Bites,,353,890,46,90,39,false,true,,
-f75d71ab-f14a-58b7-b4da-68840a4a7811,Salads & Bowls With Dressings,Entree California Spring Salad - With Dressing,,306,580,12,27,50,false,false,,
-3844c8c9-9e73-560a-9304-fb88610b75fc,Salads & Bowls With Dressings,Starter California Spring Salad - With Dressing,,180,360,6,17,32,false,false,,
-815b12d7-b265-539a-80d6-b8e76a0a53a7,Salads & Bowls With Dressings,Roasted Beet & Goat Cheese Salad,,374,420,11,42,23,false,false,,
+04e29081-e09f-544f-bc92-e1cbf0b955fe,Start Or Share (No Sides ),Coconut Calamari,,295,900,38,53,61,false,true,,/images/menu/milestones/004-coconut-calamari.webp
+b1c1434a-100d-529d-ae48-1331b7f98d16,Start Or Share (No Sides ),Sweet Chili Chicken Bites,,353,890,46,90,39,false,true,,/images/menu/milestones/005-sweet-chili-chicken-bites.webp
+f75d71ab-f14a-58b7-b4da-68840a4a7811,Salads & Bowls With Dressings,Entree California Spring Salad - With Dressing,,306,580,12,27,50,false,false,,/images/menu/milestones/006-entree-california-spring-salad-with-dressing.webp
+3844c8c9-9e73-560a-9304-fb88610b75fc,Salads & Bowls With Dressings,Starter California Spring Salad - With Dressing,,180,360,6,17,32,false,false,,/images/menu/milestones/007-starter-california-spring-salad-with-dressing.webp
+815b12d7-b265-539a-80d6-b8e76a0a53a7,Salads & Bowls With Dressings,Roasted Beet & Goat Cheese Salad,,374,420,11,42,23,false,false,,/images/menu/milestones/008-roasted-beet-and-goat-cheese-salad.webp
 28f76ecf-ec2e-5a92-8029-6e15ea7b79eb,Salads & Bowls With Dressings,Surfside Salad,,439,700,36,31,57,false,false,,
-6f81ae6f-02df-5011-9daf-c25e0450fa7d,Salads & Bowls With Dressings,Sushi Bowl,,550,830,47,86,32,false,false,,
-1c29284c-e711-5dd0-a1bc-1941bf42df21,Burgers (No Sides),1989 Burger,,379,1050,47,44,69,false,false,,
-b6b997d6-26d9-5767-8524-d5eafc60959a,Burgers (No Sides),Garden Burger,,380,800,27,70,46,false,false,,
+6f81ae6f-02df-5011-9daf-c25e0450fa7d,Salads & Bowls With Dressings,Sushi Bowl,,550,830,47,86,32,false,false,,/images/menu/milestones/010-sushi-bowl.webp
+1c29284c-e711-5dd0-a1bc-1941bf42df21,Burgers (No Sides),1989 Burger,,379,1050,47,44,69,false,false,,/images/menu/milestones/011-1989-burger.webp
+b6b997d6-26d9-5767-8524-d5eafc60959a,Burgers (No Sides),Garden Burger,,380,800,27,70,46,false,false,,/images/menu/milestones/012-garden-burger.webp
 197568a6-d6ad-5784-9b94-c477cbbea8d7,Burgers (No Sides),California Burger,,416,1210,49,49,70,false,false,,
 0be0610b-edf9-5afc-b27d-ed92be0ee376,Burgers (No Sides),Gluten Free Burger Bun,,100,250,3,50,6,false,false,,
 6156aada-c97f-5860-a9f6-7d9cc7e14b67,Burgers (No Sides),Caesar Salad,,134,420,8,12,39,false,false,,
 e96586e4-8034-5759-bcbf-e9d556b38e93,Burgers (No Sides),California Spring Salad,,95,190,4,8,16,false,false,,
 22f2c3a2-d386-5f37-bd42-46a19cd5e350,Mains,Chicken Parm Stack,,757,1370,84,106,69,false,false,,
-57e74232-ae29-558d-97d5-444441b79fef,Mains,Portobello Mushroom Chicken,,857,1330,72,107,81,false,false,,
+57e74232-ae29-558d-97d5-444441b79fef,Mains,Portobello Mushroom Chicken,,857,1330,72,107,81,false,false,,/images/menu/milestones/018-portobello-mushroom-chicken.webp
 5e7fc7de-1e5b-56fe-8c15-b0500a3a3027,Mains,Wagyu Beef Meatloaf,,738,1230,43,66,66,false,false,,
 70d06d68-b81f-5c2d-a6f6-b4e8c7e262c0,Mains,Seafood Topper,,226,460,20,4,39,false,false,,
-e4b17644-139e-5407-965b-be6cfcf17a3d,Mains,Sautèed Mushrooms,,247,230,7,12,19,false,false,,
+e4b17644-139e-5407-965b-be6cfcf17a3d,Mains,Sautèed Mushrooms,,247,230,7,12,19,false,false,,/images/menu/milestones/021-sauteed-mushrooms.webp
 d3c51047-419d-574b-b1fe-4afa4a8b7f86,Pasta & Noodles,Seafood Spaghettini,,660,980,37,90,53,false,false,,
 b62413bb-d36a-5ffb-addc-0fe01a0acb89,Pasta & Noodles Sauces,Roasted Garlic Cream Sauce,90 ml,,170,2,4,16,false,false,,
 116c4ebd-768c-5a22-ab0c-98f12a013697,Pasta & Noodles Sauces,Sweet Thai Chili Sauce,45 ml,,100,0.3,25,0,false,false,,
 8c31aab4-9ec2-5b8c-b8ab-b90ae12731cc,Pasta & Noodles Sauces,Peanut Sauce,15 ml,,60,1,3,5,false,false,,
-1be80ed6-dab0-5cf7-9350-1e63150d0ad0,Handhelds,Steak Sandwhich,,469,1180,77,84,63,false,false,,
+1be80ed6-dab0-5cf7-9350-1e63150d0ad0,Handhelds,Steak Sandwhich,,469,1180,77,84,63,false,false,,/images/menu/milestones/026-steak-sandwhich.webp
 a6ef0bfb-648e-56f0-a1e0-2625798ed72f,Handhelds,Caprese Crispy Chicken Sandwhich,,354,830,43,64,45,false,false,,
 24113bd5-3825-54d6-b885-b22585bc683f,Handhelds,Baja Fish Tacos,,302,560,23,46,32,false,false,,
 2e8e90b7-18b9-5b81-8602-2bafc89a6d68,Brunch,Avocado Toast,,680,1090,36,126,53,false,false,,
@@ -64,7 +64,7 @@ e4410cfc-ad30-5b47-9e1d-dbbdd2bef5d0,Kids,Kid: Dessert - Vanilla Ice Cream (NO S
 b399b581-dc13-550d-a11f-fc0446948e35,Kids,Kid: Dessert - Add on: Caramel Sauce,30 ml,,120,0.3,11,8,false,false,,
 8294e679-c706-5315-83e0-9c0aa703ab86,Kids,Kid: Dessert - Add on: Chocolate Sauce,,74,320,2,52,12,false,false,,
 f4473a43-4842-5fe5-a739-a9a0d6ade62e,Kids,Kid: Dessert - Chapman's Li'l Sammich,60 ml,,90,1,15,2,false,false,,
-1c78be34-abc6-52b4-8ecc-592914745552,Desserts,The Cookie,,239,810,8,123,33,false,false,,
-24c7cc8a-9626-53ad-a6d7-154df9b7d3f9,Desserts,White Chocolate Cheesecake,,296,1030,10,90,69,false,false,,
+1c78be34-abc6-52b4-8ecc-592914745552,Desserts,The Cookie,,239,810,8,123,33,false,false,,/images/menu/milestones/066-the-cookie.webp
+24c7cc8a-9626-53ad-a6d7-154df9b7d3f9,Desserts,White Chocolate Cheesecake,,296,1030,10,90,69,false,false,,/images/menu/milestones/067-white-chocolate-cheesecake.webp
 139895aa-455d-5616-a2c2-7538726eccbd,Desserts,Side Sauce:Chocolate Sauce,30 ml,,120,1,11,9,false,false,,
 523e9ae7-f4a4-510a-af19-dbd2eb53016b,Desserts,Side Sauce: Caramel,30 ml,,210,0.4,19,14,false,false,,

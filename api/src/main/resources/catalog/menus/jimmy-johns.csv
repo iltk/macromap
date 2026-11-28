@@ -1,40 +1,40 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
-ddabf095-501b-5266-9b9a-b4c83a5ae058,Sandwiches,Chicken Bacon Ranch,"6""",,720,40,63,34,false,false,,
-39de0538-1974-53e5-b234-09294a0bd8fb,Sandwiches,Beach Club,"6""",,660,27,64,33,false,false,,
+ddabf095-501b-5266-9b9a-b4c83a5ae058,Sandwiches,Chicken Bacon Ranch,"6""",,720,40,63,34,false,false,,/images/menu/jimmy-johns/001-chicken-bacon-ranch.webp
+39de0538-1974-53e5-b234-09294a0bd8fb,Sandwiches,Beach Club,"6""",,660,27,64,33,false,false,,/images/menu/jimmy-johns/002-beach-club.webp
 6afa9c88-0f6f-5c15-8a2c-1b2c5537ba91,Sandwiches,Spicy Buffalo Chicken Melt,"6""",,650,32,64,29,false,false,,
 b2d87f81-b1cc-593d-a9fe-b862a144d122,Sandwiches,Meatball Parmesan,"6""",,920,37,68,55,false,false,,
 cf9d0f1c-a02c-5640-bab0-0c257c5935f2,Sandwiches,Italian Club,"6""",,790,37,64,43,false,false,,
-bc64957f-aba8-51d5-85e3-1b6323ddb230,Sandwiches,Country Club,"6""",,680,35,63,32,false,false,,
-4da087d7-caf6-58b5-90b1-4a355e86812a,Sandwiches,Sweet Chili Chicken,"6""",,710,37,71,31,false,false,,
-4dddcd6a-6be8-5400-9a77-bcfb6654675d,Sandwiches,Bootlegger Club,"6""",,700,37,64,33,false,false,,
-8d513588-d9fa-5dc3-9ddf-4574f4145aef,Sandwiches,Hunter's Club,"6""",,710,38,64,34,false,false,,
-0bd04e29-f6e9-5a78-8696-77cab93f69c6,Sandwiches,Jimmy Cubano,"6""",,690,31,63,35,false,false,,
-4ed127a1-9dc4-5a99-a752-5286e9f9db68,Sandwiches,The Pepe,"6""",,590,24,54,31,false,false,,
-816ef7bb-424a-548a-9815-b15cb6820473,Sandwiches,The Veggie,"6""",,670,23,57,38,false,false,,
-2ad69f36-82d7-573b-ab4d-df701bb09e78,Sandwiches,Turkey Tom,"6""",,600,26,55,31,false,false,,
-bff553c4-ae99-5c2f-83b7-7fbe0404beaa,Sandwiches,Chicken Bacon Ranch,"12""",,1440,80,126,68,false,false,,
-ca74be93-475b-5611-8556-a39c8a192ac3,Sandwiches,Beach Club,"12""",,1330,54,128,66,false,false,,
+bc64957f-aba8-51d5-85e3-1b6323ddb230,Sandwiches,Country Club,"6""",,680,35,63,32,false,false,,/images/menu/jimmy-johns/006-country-club.webp
+4da087d7-caf6-58b5-90b1-4a355e86812a,Sandwiches,Sweet Chili Chicken,"6""",,710,37,71,31,false,false,,/images/menu/jimmy-johns/007-sweet-chili-chicken.webp
+4dddcd6a-6be8-5400-9a77-bcfb6654675d,Sandwiches,Bootlegger Club,"6""",,700,37,64,33,false,false,,/images/menu/jimmy-johns/008-bootlegger-club.webp
+8d513588-d9fa-5dc3-9ddf-4574f4145aef,Sandwiches,Hunter's Club,"6""",,710,38,64,34,false,false,,/images/menu/jimmy-johns/009-hunters-club.webp
+0bd04e29-f6e9-5a78-8696-77cab93f69c6,Sandwiches,Jimmy Cubano,"6""",,690,31,63,35,false,false,,/images/menu/jimmy-johns/010-jimmy-cubano.webp
+4ed127a1-9dc4-5a99-a752-5286e9f9db68,Sandwiches,The Pepe,"6""",,590,24,54,31,false,false,,/images/menu/jimmy-johns/011-the-pepe.webp
+816ef7bb-424a-548a-9815-b15cb6820473,Sandwiches,The Veggie,"6""",,670,23,57,38,false,false,,/images/menu/jimmy-johns/012-the-veggie.webp
+2ad69f36-82d7-573b-ab4d-df701bb09e78,Sandwiches,Turkey Tom,"6""",,600,26,55,31,false,false,,/images/menu/jimmy-johns/013-turkey-tom.webp
+bff553c4-ae99-5c2f-83b7-7fbe0404beaa,Sandwiches,Chicken Bacon Ranch,"12""",,1440,80,126,68,false,false,,/images/menu/jimmy-johns/001-chicken-bacon-ranch.webp
+ca74be93-475b-5611-8556-a39c8a192ac3,Sandwiches,Beach Club,"12""",,1330,54,128,66,false,false,,/images/menu/jimmy-johns/002-beach-club.webp
 2afc43f3-a339-5e60-bc86-8db6d1206b08,Sandwiches,Spicy Buffalo Chicken Melt,"12""",,1290,63,129,57,false,false,,
 b3df095a-b029-593d-b4a2-f6223bc2d235,Sandwiches,Meatball Parmesan,"12""",,1840,75,137,111,false,false,,
 84a16349-8d91-5a11-86b8-237d45deeea7,Sandwiches,Italian Club,"12""",,1570,73,127,85,false,false,,
-903c44a5-e736-583d-ba08-43c361d53686,Sandwiches,Country Club,"12""",,1350,69,125,64,false,false,,
-b540ba07-7626-5e9c-a0fb-a491301d9cb8,Sandwiches,Sweet Chili Chicken,"12""",,1430,73,143,63,false,false,,
-45c7c801-07b7-53a8-af18-53b894d54f40,Sandwiches,Bootlegger Club,"12""",,1390,73,127,65,false,false,,
-3c5870f6-c09e-5fb6-bb5e-bddf62bc4ed9,Sandwiches,Hunter's Club,"12""",,1420,75,128,68,false,false,,
-c836f949-af14-5a9b-be2c-02b2343b959e,Sandwiches,Jimmy Cubano,"12""",,1390,62,125,71,false,false,,
-2217ba30-cb7f-59fb-992e-63f54decf394,Sandwiches,The Pepe,"12""",,1190,49,108,62,false,false,,
-1079c3d5-2697-52f2-9d81-1880c98197ba,Sandwiches,The Veggie,"12""",,1340,47,114,77,false,false,,
-3d619d38-d774-5708-a360-251e4b7a9fde,Sandwiches,Turkey Tom,"12""",,1200,51,109,62,false,false,,
-c898d9ea-fe55-5059-8c51-da391eb1cba3,Unwiches,Chicken Bacon Ranch,,,420,29,5,31,false,false,,
-db82da1f-e659-56b1-a61a-f703f3406c34,Unwiches,Beach Club,,,360,16,6,30,false,false,,
+903c44a5-e736-583d-ba08-43c361d53686,Sandwiches,Country Club,"12""",,1350,69,125,64,false,false,,/images/menu/jimmy-johns/006-country-club.webp
+b540ba07-7626-5e9c-a0fb-a491301d9cb8,Sandwiches,Sweet Chili Chicken,"12""",,1430,73,143,63,false,false,,/images/menu/jimmy-johns/007-sweet-chili-chicken.webp
+45c7c801-07b7-53a8-af18-53b894d54f40,Sandwiches,Bootlegger Club,"12""",,1390,73,127,65,false,false,,/images/menu/jimmy-johns/008-bootlegger-club.webp
+3c5870f6-c09e-5fb6-bb5e-bddf62bc4ed9,Sandwiches,Hunter's Club,"12""",,1420,75,128,68,false,false,,/images/menu/jimmy-johns/009-hunters-club.webp
+c836f949-af14-5a9b-be2c-02b2343b959e,Sandwiches,Jimmy Cubano,"12""",,1390,62,125,71,false,false,,/images/menu/jimmy-johns/010-jimmy-cubano.webp
+2217ba30-cb7f-59fb-992e-63f54decf394,Sandwiches,The Pepe,"12""",,1190,49,108,62,false,false,,/images/menu/jimmy-johns/011-the-pepe.webp
+1079c3d5-2697-52f2-9d81-1880c98197ba,Sandwiches,The Veggie,"12""",,1340,47,114,77,false,false,,/images/menu/jimmy-johns/012-the-veggie.webp
+3d619d38-d774-5708-a360-251e4b7a9fde,Sandwiches,Turkey Tom,"12""",,1200,51,109,62,false,false,,/images/menu/jimmy-johns/013-turkey-tom.webp
+c898d9ea-fe55-5059-8c51-da391eb1cba3,Unwiches,Chicken Bacon Ranch,,,420,29,5,31,false,false,,/images/menu/jimmy-johns/001-chicken-bacon-ranch.webp
+db82da1f-e659-56b1-a61a-f703f3406c34,Unwiches,Beach Club,,,360,16,6,30,false,false,,/images/menu/jimmy-johns/002-beach-club.webp
 165c3a86-8a33-596d-bd07-66ad991b6b38,Unwiches,Spicy Buffalo Chicken Melt,,,340,21,6,26,false,false,,
 30cae6b2-7630-5952-92ca-9e66dd711f16,Unwiches,Meatball Parmesan,,,620,26,10,53,false,false,,
 31c0d625-f708-5e2a-81bb-1c7ed8adccca,Unwiches,Italian Club,,,480,26,5,40,false,false,,
-9802f569-d2fd-521c-8959-64043a5ea1f6,Unwiches,Country Club,,,370,24,4,29,false,false,,
-8c63f2d5-8018-50ba-8214-4653d9d935a2,Unwiches,Sweet Chili Chicken,,,410,25,13,29,false,false,,
-7c627675-f4ac-5d5a-9370-c61bca809be0,Unwiches,Bootlegger Club,,,390,26,5,30,false,false,,
-ece00913-0b47-5548-869e-0e3c1cedeb51,Unwiches,Hunter's Club,,,410,27,6,31,false,false,,
-b077860b-de7f-5d2f-9fb8-393f0c7e624c,Unwiches,Jimmy Cubano,,,390,20,4,33,false,false,,
-647f5949-7f25-532a-915c-3d4fe00e8585,Unwiches,The Pepe,,,330,15,3,29,false,false,,
-579c236c-35bb-5488-86da-06490089d3a4,Unwiches,The Veggie,,,400,14,6,36,false,false,,
-238b507d-b12b-5b20-81f7-60711ed7f8f0,Unwiches,Turkey Tom,,,330,16,4,28,false,false,,
+9802f569-d2fd-521c-8959-64043a5ea1f6,Unwiches,Country Club,,,370,24,4,29,false,false,,/images/menu/jimmy-johns/006-country-club.webp
+8c63f2d5-8018-50ba-8214-4653d9d935a2,Unwiches,Sweet Chili Chicken,,,410,25,13,29,false,false,,/images/menu/jimmy-johns/007-sweet-chili-chicken.webp
+7c627675-f4ac-5d5a-9370-c61bca809be0,Unwiches,Bootlegger Club,,,390,26,5,30,false,false,,/images/menu/jimmy-johns/008-bootlegger-club.webp
+ece00913-0b47-5548-869e-0e3c1cedeb51,Unwiches,Hunter's Club,,,410,27,6,31,false,false,,/images/menu/jimmy-johns/009-hunters-club.webp
+b077860b-de7f-5d2f-9fb8-393f0c7e624c,Unwiches,Jimmy Cubano,,,390,20,4,33,false,false,,/images/menu/jimmy-johns/010-jimmy-cubano.webp
+647f5949-7f25-532a-915c-3d4fe00e8585,Unwiches,The Pepe,,,330,15,3,29,false,false,,/images/menu/jimmy-johns/011-the-pepe.webp
+579c236c-35bb-5488-86da-06490089d3a4,Unwiches,The Veggie,,,400,14,6,36,false,false,,/images/menu/jimmy-johns/012-the-veggie.webp
+238b507d-b12b-5b20-81f7-60711ed7f8f0,Unwiches,Turkey Tom,,,330,16,4,28,false,false,,/images/menu/jimmy-johns/013-turkey-tom.webp

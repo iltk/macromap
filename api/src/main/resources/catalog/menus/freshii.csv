@@ -1,27 +1,27 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
-01d4f45f-c18a-5cff-afed-b6c645e4fc54,Salads,Berrii Crunchii,,,610,13,64,35,false,false,,
-98d0bf43-41b9-50d0-acdd-a3a4daba921a,Salads,Cobb,,,430,21,21,30,false,false,,
-7aa03412-2fdf-5457-a474-7fcd41cd4dea,Salads,Fiiesta,,,560,11,35,44,false,false,,
+01d4f45f-c18a-5cff-afed-b6c645e4fc54,Salads,Berrii Crunchii,,,610,13,64,35,false,false,,/images/menu/freshii/001-berrii-crunchii.webp
+98d0bf43-41b9-50d0-acdd-a3a4daba921a,Salads,Cobb,,,430,21,21,30,false,false,,/images/menu/freshii/002-cobb.webp
+7aa03412-2fdf-5457-a474-7fcd41cd4dea,Salads,Fiiesta,,,560,11,35,44,false,false,,/images/menu/freshii/003-fiiesta.webp
 537b9d82-641b-5c5c-a5f9-49109121a9c2,Salads,Greek,,,580,12,43,41,false,false,,
-1ec5aba8-95ca-511e-b924-b0f6728674ae,Salads,Kale Caesar,,,680,29,78,31,false,false,,
+1ec5aba8-95ca-511e-b924-b0f6728674ae,Salads,Kale Caesar,,,680,29,78,31,false,false,,/images/menu/freshii/005-kale-caesar.webp
 3c006b8b-a603-5b95-99f0-7f725a9727c4,Salads,Sesame Crunch,,,210,4,20,13,false,false,,
-4cc2c9f9-f1e0-553d-ae6f-33235b83b500,Wraps,Berrii Crunchii,,,800,17,92,43,false,false,,
-433b018b-c0f6-5ba2-86b7-1d691d8377cd,Wraps,Cobb,,,710,33,62,38,false,false,,
-d954338b-08c9-58cf-a96b-fafcf0b7c45d,Wraps,Fiiesta,,,830,17,77,53,false,false,,
+4cc2c9f9-f1e0-553d-ae6f-33235b83b500,Wraps,Berrii Crunchii,,,800,17,92,43,false,false,,/images/menu/freshii/001-berrii-crunchii.webp
+433b018b-c0f6-5ba2-86b7-1d691d8377cd,Wraps,Cobb,,,710,33,62,38,false,false,,/images/menu/freshii/002-cobb.webp
+d954338b-08c9-58cf-a96b-fafcf0b7c45d,Wraps,Fiiesta,,,830,17,77,53,false,false,,/images/menu/freshii/003-fiiesta.webp
 2050fa7c-6ff3-5ab3-9454-f11ca6da7655,Wraps,Greek,,,640,15,60,39,false,false,,
-d041f1a8-0ac7-562f-a98f-2c39f1da89ef,Wraps,Kale Caesar,,,720,27,76,34,false,false,,
+d041f1a8-0ac7-562f-a98f-2c39f1da89ef,Wraps,Kale Caesar,,,720,27,76,34,false,false,,/images/menu/freshii/005-kale-caesar.webp
 c3a97c3a-28e2-59be-8f82-11a7fbf2a1ec,Wraps,Sesame Crunch,,,490,11,71,23,false,false,,
 cbdb6138-e12d-548f-8f65-08e7e0a64f2b,Bowls,Chiipotle Cheddar,,,730,17,107,26,false,false,,
 121adc3f-b541-52b8-85ad-ae38c88fc904,Bowls,Mezze Deliight,,,660,19,88,29,false,false,,
 b9214434-ce57-5cc2-abe6-0d635571dda9,Bowls,Oaxaca,,,660,20,119,14,false,false,,
-677c2d97-34ad-5573-ae90-e1a9d44cd0c7,Bowls,Spiicy Buffalo,,,450,14,68,15,false,false,,
+677c2d97-34ad-5573-ae90-e1a9d44cd0c7,Bowls,Spiicy Buffalo,,,450,14,68,15,false,false,,/images/menu/freshii/010-spiicy-buffalo.webp
 e450e8ae-a462-50bd-a729-13a24d5d12df,Bowls,Teriyaki Twiist,,,590,15,115,9,false,false,,
 3e108588-d2da-565a-903c-e89654dcbb29,Bowls,Tex Mex,,,810,23,121,29,false,false,,
 d6d6e4ed-2db2-5202-9e42-02cb7d0991f2,Burritos,Buddha's Satay,,,720,18,115,23,false,false,,
 c5e92468-f4c9-5228-ace2-4bcd17868112,Burritos,Chiipotle Cheddar,,,630,18,91,24,false,false,,
 9564e716-a79d-56aa-9722-c7ee7cf741bc,Burritos,Mezze Deliight,,,730,18,91,35,false,false,,
 c0b151c1-162d-5225-ac33-a0c985e8890b,Burritos,Oaxaca,,,730,22,121,21,false,false,,
-4b00d0c1-2a53-51ad-85e6-6e2a618cf625,Burritos,Spiicy Buffalo,,,590,18,84,22,false,false,,
+4b00d0c1-2a53-51ad-85e6-6e2a618cf625,Burritos,Spiicy Buffalo,,,590,18,84,22,false,false,,/images/menu/freshii/010-spiicy-buffalo.webp
 89655e8e-2b67-5fb8-bf97-80dc31cf3d94,Burritos,Teriyaki Twiist,,,650,16,95,14,false,false,,
 0bfe8294-0e0d-5fef-a8f8-e70355ee69d8,Burritos,Tex Mex,,,820,25,110,35,false,false,,
 06a24169-5b77-5973-a411-bb6c2c4065d9,Proteins,Chicken (3oz/85g),,,110,23,1,1.5,false,false,,
@@ -31,33 +31,33 @@ db9f15e9-223a-54c6-ae97-93a24317b939,Proteins,Falafel Balls (3pcs/57g),,,160,5,1
 dde205e6-c8d4-5c61-8519-3c92bc27c854,Proteins,Hard Boiled Eggs,,,160,13,1,11,false,false,,
 8ead7b61-6d80-55ca-a3e0-1cda986573fb,Soups,Sm. Spiicy Lemongrass,,,150,3,31,1,false,false,,
 f09b1ea1-7fde-5fef-acd8-ba745856a818,Soups,Lrg. Spiicy Lemongrass,,,370,8,80,2.5,false,false,,
-23941aff-6dd8-50e1-9768-851a3d5044c8,Smoothiis (12oz),Chocolate Peanut Butter,,,480,15,57,23,false,false,,
-fd590585-1dbf-5577-96b5-66ca20c7c0ff,Smoothiis (12oz),Freshii Green,,,260,6,46,8,false,false,,
-42a5972e-5aa3-5b07-b541-931bedcb5ea1,Smoothiis (12oz),Mixed Berrii,,,130,1,33,0.4,false,false,,
-2fc1c6e3-c622-5ae4-8bd2-593ac51ddee0,Smoothiis (12oz),Strawberry Banana,,,320,7,65,4.5,false,false,,
-d1ce40b8-688a-5f0b-abe6-60d6961a5d4b,Smoothiis (12oz),Tropical Mango,,,280,2,37,14,false,false,,
-4490bacc-01e6-57c8-9897-c280c0af8b72,Smoothiis (16oz),Chocolate Peanut Butter,,,650,20,78,31,false,false,,
-6cebc9d5-7737-5958-81df-253e8b0cc8fe,Smoothiis (16oz),Freshii Green,,,380,9,68,10,false,false,,
-f32fc68d-2259-5551-8604-387a22e226a8,Smoothiis (16oz),Mixed Berrii,,,170,2,45,0.5,false,false,,
-b7230fc7-a6eb-5e88-aa11-9ef66b9e9b12,Smoothiis (16oz),Strawberry Banana,,,320,7,67,4.5,false,false,,
-ebe5b332-96eb-5ce6-9a5b-9a140f1b1601,Smoothiis (16oz),Tropical Mango,,,440,3,52,25,false,false,,
-e1d6e933-d6d4-5665-9f0e-6d1744fe5cf0,Smoothiis (24oz),Chocolate Peanut Butter,,,730,22,108,27,false,false,,
-02c74205-758f-5c1b-89ca-41e7cc9c5fb3,Smoothiis (24oz),Freshii Green,,,530,12,91,17,false,false,,
-6ecf59e5-e285-5c4e-851f-8ee84cdbfde0,Smoothiis (24oz),Mixed Berrii,,,220,2,54,0.5,false,false,,
-cb6706ce-f68b-5b52-a5bc-41387974b8c5,Smoothiis (24oz),Strawberry Banana,,,530,13,104,8,false,false,,
-a47324a9-98ae-5f9b-801e-89c05613bb7c,Smoothiis (24oz),Tropical Mango,,,570,5,74,29,false,false,,
-3508aec5-53fa-5849-abbd-4514cc186026,Sweet Treats,Peanut Butter Energii,,,270,7,26,16,false,false,,
-22633299-917a-5a28-b263-3f19d2a9baa1,Bites (3 bites),Cocoa Energii Bites,,,230,5,31,12,false,false,,
-d6d6028e-9524-56e6-984a-1641fc095079,Bites (3 bites),Coconut Chia Pudding,,,270,4,24,19,false,false,,
-083e190d-5980-50d6-b496-e7ac5cb98ab7,Kids Menu,Cheesy Chicken Pocket,,,320,22,24,15,false,false,,
+23941aff-6dd8-50e1-9768-851a3d5044c8,Smoothiis (12oz),Chocolate Peanut Butter,,,480,15,57,23,false,false,,/images/menu/freshii/021-chocolate-peanut-butter.webp
+fd590585-1dbf-5577-96b5-66ca20c7c0ff,Smoothiis (12oz),Freshii Green,,,260,6,46,8,false,false,,/images/menu/freshii/022-freshii-green.webp
+42a5972e-5aa3-5b07-b541-931bedcb5ea1,Smoothiis (12oz),Mixed Berrii,,,130,1,33,0.4,false,false,,/images/menu/freshii/023-mixed-berrii.webp
+2fc1c6e3-c622-5ae4-8bd2-593ac51ddee0,Smoothiis (12oz),Strawberry Banana,,,320,7,65,4.5,false,false,,/images/menu/freshii/024-strawberry-banana.webp
+d1ce40b8-688a-5f0b-abe6-60d6961a5d4b,Smoothiis (12oz),Tropical Mango,,,280,2,37,14,false,false,,/images/menu/freshii/025-tropical-mango.webp
+4490bacc-01e6-57c8-9897-c280c0af8b72,Smoothiis (16oz),Chocolate Peanut Butter,,,650,20,78,31,false,false,,/images/menu/freshii/021-chocolate-peanut-butter.webp
+6cebc9d5-7737-5958-81df-253e8b0cc8fe,Smoothiis (16oz),Freshii Green,,,380,9,68,10,false,false,,/images/menu/freshii/022-freshii-green.webp
+f32fc68d-2259-5551-8604-387a22e226a8,Smoothiis (16oz),Mixed Berrii,,,170,2,45,0.5,false,false,,/images/menu/freshii/023-mixed-berrii.webp
+b7230fc7-a6eb-5e88-aa11-9ef66b9e9b12,Smoothiis (16oz),Strawberry Banana,,,320,7,67,4.5,false,false,,/images/menu/freshii/024-strawberry-banana.webp
+ebe5b332-96eb-5ce6-9a5b-9a140f1b1601,Smoothiis (16oz),Tropical Mango,,,440,3,52,25,false,false,,/images/menu/freshii/025-tropical-mango.webp
+e1d6e933-d6d4-5665-9f0e-6d1744fe5cf0,Smoothiis (24oz),Chocolate Peanut Butter,,,730,22,108,27,false,false,,/images/menu/freshii/021-chocolate-peanut-butter.webp
+02c74205-758f-5c1b-89ca-41e7cc9c5fb3,Smoothiis (24oz),Freshii Green,,,530,12,91,17,false,false,,/images/menu/freshii/022-freshii-green.webp
+6ecf59e5-e285-5c4e-851f-8ee84cdbfde0,Smoothiis (24oz),Mixed Berrii,,,220,2,54,0.5,false,false,,/images/menu/freshii/023-mixed-berrii.webp
+cb6706ce-f68b-5b52-a5bc-41387974b8c5,Smoothiis (24oz),Strawberry Banana,,,530,13,104,8,false,false,,/images/menu/freshii/024-strawberry-banana.webp
+a47324a9-98ae-5f9b-801e-89c05613bb7c,Smoothiis (24oz),Tropical Mango,,,570,5,74,29,false,false,,/images/menu/freshii/025-tropical-mango.webp
+3508aec5-53fa-5849-abbd-4514cc186026,Sweet Treats,Peanut Butter Energii,,,270,7,26,16,false,false,,/images/menu/freshii/026-peanut-butter-energii.webp
+22633299-917a-5a28-b263-3f19d2a9baa1,Bites (3 bites),Cocoa Energii Bites,,,230,5,31,12,false,false,,/images/menu/freshii/027-cocoa-energii-bites.webp
+d6d6028e-9524-56e6-984a-1641fc095079,Bites (3 bites),Coconut Chia Pudding,,,270,4,24,19,false,false,,/images/menu/freshii/028-coconut-chia-pudding.webp
+083e190d-5980-50d6-b496-e7ac5cb98ab7,Kids Menu,Cheesy Chicken Pocket,,,320,22,24,15,false,false,,/images/menu/freshii/029-cheesy-chicken-pocket.webp
 b793a74d-1c08-58c5-a3c6-cb27c0d04ac3,Kids Menu,Power Bowl,,,400,18,71,5,false,false,,
-0dbd1893-5bde-5252-a33b-6cdee316e4d7,Kids Menu,Super Kids Salad,,,180,16,7,10,false,false,,
+0dbd1893-5bde-5252-a33b-6cdee316e4d7,Kids Menu,Super Kids Salad,,,180,16,7,10,false,false,,/images/menu/freshii/031-super-kids-salad.webp
 04d85585-fd76-5af6-9bb7-e32fcdc81191,Breakfast,Calii Breakfast Bowl,,,520,11,83,19,false,false,,
-acfde1d1-a9e5-51ff-a981-d286e4724c0d,Breakfast,Green Eggs & Kale Bowl,,,270,15,17,16,false,false,,
-323161b8-adc2-5803-b927-0fb7cd17ed75,Breakfast,Huevos Bowl,,,430,20,40,23,false,false,,
+acfde1d1-a9e5-51ff-a981-d286e4724c0d,Breakfast,Green Eggs & Kale Bowl,,,270,15,17,16,false,false,,/images/menu/freshii/033-green-eggs-and-kale-bowl.webp
+323161b8-adc2-5803-b927-0fb7cd17ed75,Breakfast,Huevos Bowl,,,430,20,40,23,false,false,,/images/menu/freshii/034-huevos-bowl.webp
 7d0fcad1-06c2-58aa-888c-42588cd93088,Breakfast,"Steak, Egg & Cheese",,,580,34,50,29,false,false,,
 6caa6975-e9f8-5a39-8d86-4727992404d3,Burrito,"Bacon, Egg & Cheese",,,340,18,26,19,false,false,,
-c1358425-7a83-55b0-8672-15e3d44cf1bf,Pocket,Veggii & Egg Pocket,,,310,13,26,17,false,false,,
+c1358425-7a83-55b0-8672-15e3d44cf1bf,Pocket,Veggii & Egg Pocket,,,310,13,26,17,false,false,,/images/menu/freshii/037-veggii-and-egg-pocket.webp
 f61fed91-cfa2-5575-9bad-f57d1b325f0b,Pocket,Greek Yogurt Parfait,,,470,13,72,16,false,false,,
 e2abfe71-1b14-58da-a9cc-d75dcc4163cd,Dressings & Sauces,Balsamic Vinaigrette,,,110,0.2,5,10,false,false,,
 2fa8abd0-4dfd-507b-88d2-02af89f72c9a,Dressings & Sauces,Cilantro Lime Vinaigrette,,,160,0.2,4,16,false,false,,
@@ -72,7 +72,7 @@ d5988bd9-2dd5-55e7-8f67-34867b30036d,Dressings & Sauces,Olive Oil,,,240,0,0,27,f
 fa34d318-b971-54b3-a0df-e8db2896905b,Dressings & Sauces,Spicy Yogurt,,,60,1,11,0.5,false,false,,
 4cb1f26b-c30d-5371-aad3-2777bb896372,Dressings & Sauces,Thai Sesame Vinaigrette,,,150,1,9,12,false,false,,
 2799ea69-da2e-50b5-a750-a75bd911b154,Dressings & Sauces,Teriyaki,,,40,1,9,0,false,false,,
-6f210895-5e07-50c3-ac22-7b4db3160f78,Freshii Juices (Per Bottle),Beta Boost,,,80,2,18,0.3,false,false,,
+6f210895-5e07-50c3-ac22-7b4db3160f78,Freshii Juices (Per Bottle),Beta Boost,,,80,2,18,0.3,false,false,,/images/menu/freshii/051-beta-boost.webp
 92212721-a079-5e12-a586-b62ad52c365a,Freshii Juices (Per Bottle),Green Genius,,,100,1,25,0.1,false,false,,
 95cbd6a1-bb12-5f12-831e-46696f0a25fd,Freshii Juices (Per Bottle),Recharge,,,90,1,22,0.2,false,false,,
-4f6b7919-96e0-550d-92f3-fac6a2435e2d,Freshii Juices (Per Bottle),Immune Elixir,,,40,0,10,0,false,false,,
+4f6b7919-96e0-550d-92f3-fac6a2435e2d,Freshii Juices (Per Bottle),Immune Elixir,,,40,0,10,0,false,false,,/images/menu/freshii/054-immune-elixir.webp

@@ -1,41 +1,41 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
-647974a8-1a22-5e6a-bb05-cbf61f122db9,Menu,Fries,Small,,327,3.4,38.8,17.7,false,false,,
-011b4955-b009-5e37-8249-39f63e0f6e0b,Menu,Fries,Medium,,710,7.4,84.1,38.5,false,false,,
-fbd707fa-d130-5f4b-92eb-82ac71c71c20,Menu,Fries,Large,,1077,11.2,127.6,58.4,false,false,,
+647974a8-1a22-5e6a-bb05-cbf61f122db9,Menu,Fries,Small,,327,3.4,38.8,17.7,false,false,,/images/menu/mary-browns/001-fries.webp
+011b4955-b009-5e37-8249-39f63e0f6e0b,Menu,Fries,Medium,,710,7.4,84.1,38.5,false,false,,/images/menu/mary-browns/001-fries.webp
+fbd707fa-d130-5f4b-92eb-82ac71c71c20,Menu,Fries,Large,,1077,11.2,127.6,58.4,false,false,,/images/menu/mary-browns/001-fries.webp
 0d70de1a-5c7c-5d87-aff2-4a18e24feb7d,Menu,Macaroni Salad,Small,,204,2.8,20.4,13,false,false,,
 38c09d4d-78c1-5c0d-badf-9eee52145a5e,Menu,Macaroni Salad,Medium,,544,7.4,54.4,34.6,false,false,,
 b42736c0-ce64-5984-8668-3de6e359e1df,Menu,Macaroni Salad,Large,,680,9.3,68,43.3,false,false,,
-2f30e2ad-de95-5edb-9e15-a327a005e9c0,Menu,Chicken Tenders - 3 pc 3 pieces,,,370,32.4,20.6,16.7,false,false,,
+2f30e2ad-de95-5edb-9e15-a327a005e9c0,Menu,Chicken Tenders - 3 pc 3 pieces,,,370,32.4,20.6,16.7,false,false,,/images/menu/mary-browns/003-chicken-tenders-3-piece-3-piece.webp
 900fb6df-549f-57f8-98e1-c73a0af96783,Menu,Chicken Tenders - 3 pc + 1 oz BBQ Sauce 3 pieces,,,430,32.5,35.6,16.7,false,false,,
 4188a0a7-0cf6-5e33-a76b-93e66ba9c620,Menu,Buffalo Chicken Tenders - 3 pc + 2 oz Sauce 3 pieces,,,444,32.8,35.4,18.4,false,false,,
-c943fece-7a07-5fab-87a0-88a041da3728,Menu,Chicken Tenders - 5 pc 5 pieces,,,616,54.1,34.6,27.7,false,false,,
+c943fece-7a07-5fab-87a0-88a041da3728,Menu,Chicken Tenders - 5 pc 5 pieces,,,616,54.1,34.6,27.7,false,false,,/images/menu/mary-browns/006-chicken-tenders-5-piece-5-piece.webp
 5f689af2-91c5-501f-8619-08164ade5cfd,Menu,Chicken Tenders - 5 pc + 1 oz BBQ Sauce 5 pieces,,,659,54.3,43.9,28.3,false,false,,
 951c72ec-0e93-50d6-a5af-baf4df2aaba6,Menu,Buffalo Chicken Tenders - 5 pc + 3.5 oz Sauce 5 pieces,,,745,54.7,60.5,30.6,false,false,,
-0da29939-f5bc-51cf-8e22-e7cc10824357,Menu,Big Mary on a Bun,,,530,28.7,40.2,28.1,false,false,,
-012d0946-2eed-50c2-8441-390016c8a9c4,Menu,Spicy Big Mary on a Bun,,,521,28.7,40.6,27,false,false,,
-92270fb6-3193-5208-9907-b2fa992bccb4,Menu,Nashville Mary,,,660,34,54,35,false,false,,
+0da29939-f5bc-51cf-8e22-e7cc10824357,Menu,Big Mary on a Bun,,,530,28.7,40.2,28.1,false,false,,/images/menu/mary-browns/009-big-mary-on-a-bun.webp
+012d0946-2eed-50c2-8441-390016c8a9c4,Menu,Spicy Big Mary on a Bun,,,521,28.7,40.6,27,false,false,,/images/menu/mary-browns/010-spicy-big-mary-on-a-bun.webp
+92270fb6-3193-5208-9907-b2fa992bccb4,Menu,Nashville Mary,,,660,34,54,35,false,false,,/images/menu/mary-browns/011-nashville-mary.webp
 3ece4e61-b48b-5c96-be85-6acd31448ae3,Menu,Wrap - No Sauce,,,439,26.8,45.3,17.2,false,false,,
 3320db8c-5743-58e0-966b-7c063c1c4e4f,Menu,Wrap - With Sauce,,,590,27.3,46.5,33.3,false,false,,
 37d84c4a-1b2b-590b-9839-bc633570149d,Menu,Buffalo Mary on a Bun,,,690,35,71,30,false,false,,
 f9296987-36ee-5943-ad6b-b97920a9a026,Menu,Grilled Chicken Sandwich,,,570,36,48,27,false,false,,
-8c6013c7-c74c-569b-9fe2-fc43f17ecc3a,Menu,Chicken Pop-ins,Kids,,151,15.4,5.2,7.6,false,false,,
-cd1d76f7-99f7-56df-b5a0-7e341123a217,Menu,Chicken Pop-ins,Regular,,301,30.8,10.4,15.3,false,false,,
-1e7733ab-9e17-5cef-ab2c-0f88955801c3,Menu,Chicken Pop-ins,Large,,452,46.2,15.5,22.9,false,false,,
+8c6013c7-c74c-569b-9fe2-fc43f17ecc3a,Menu,Chicken Pop-ins,Kids,,151,15.4,5.2,7.6,false,false,,/images/menu/mary-browns/016-chicken-pop-ins.webp
+cd1d76f7-99f7-56df-b5a0-7e341123a217,Menu,Chicken Pop-ins,Regular,,301,30.8,10.4,15.3,false,false,,/images/menu/mary-browns/016-chicken-pop-ins.webp
+1e7733ab-9e17-5cef-ab2c-0f88955801c3,Menu,Chicken Pop-ins,Large,,452,46.2,15.5,22.9,false,false,,/images/menu/mary-browns/016-chicken-pop-ins.webp
 e7b39310-450d-5405-aaec-0bbb7804d78d,Menu,Strawberry Pie,,,320,3,31,20.2,false,false,,
 30c9f656-3075-568e-a6cb-2a0ab21753ae,Menu,Apple Pies,,,297,1.7,38.7,14.8,false,false,,
 72edb02a-4662-59c1-8c5e-8e9c2c6a3a66,Menu,Caramilk Chocolate Cake Cup,,,300,3,33,17,false,false,,
 3bd40791-000f-5259-ab47-45a053b4be1e,Menu,1 Biscuit,,,210,3,22,12.1,false,false,,
-1112bb67-94ff-52e4-b238-26cffac90bd5,Menu,Sidekick Sandwich Original,,,300,14,22,17,false,false,,
+1112bb67-94ff-52e4-b238-26cffac90bd5,Menu,Sidekick Sandwich Original,,,300,14,22,17,false,false,,/images/menu/mary-browns/021-sidekick-sandwich-original.webp
 c5ce26a8-08c6-5eb0-ae2f-95a35d90b413,Menu,Sidekick Sandwich Sweet Heat,,,280,14,25,13,false,false,,
 f79c9edd-9578-57f1-b6c3-539174072b5d,Menu,Fried Pickle Chips - no dip,,,270,4,24,19,false,false,,
 12888d2a-1d0e-588b-a9a1-fec3488af1a9,Menu,Crispy Chicken Twists - no dip 2 rolls/serving,,,420,19,40,21,false,false,,
-40e00a46-abd3-5cfe-b8f9-2115a12493c5,Menu,Nashville Taters,,,570,10,57,35,false,false,,
-cad39b58-7c81-5be2-8fc2-6506e14b9bce,Menu,Sweet & Sour,,,70,0.1,16,1,false,false,,
-4a4930cc-5c0a-5fc9-99df-e9c2f90983b0,Menu,BBQ,,,40,0.5,8,0.2,false,false,,
-ef6479f0-f4cf-59c8-8d3c-e241cf6196c3,Menu,Honey Mustard,,,60,1,12,1,false,false,,
+40e00a46-abd3-5cfe-b8f9-2115a12493c5,Menu,Nashville Taters,,,570,10,57,35,false,false,,/images/menu/mary-browns/025-nashville-taters.webp
+cad39b58-7c81-5be2-8fc2-6506e14b9bce,Menu,Sweet & Sour,,,70,0.1,16,1,false,false,,/images/menu/mary-browns/026-sweet-and-sour.webp
+4a4930cc-5c0a-5fc9-99df-e9c2f90983b0,Menu,BBQ,,,40,0.5,8,0.2,false,false,,/images/menu/mary-browns/027-bbq.webp
+ef6479f0-f4cf-59c8-8d3c-e241cf6196c3,Menu,Honey Mustard,,,60,1,12,1,false,false,,/images/menu/mary-browns/028-honey-mustard.webp
 21e55ac2-2882-546a-80ec-1a24fcb4374f,Menu,Honey Flavor,,,90,0,23,0,false,false,,
 53612809-639d-5c22-8ddd-a46aab26d8e9,Menu,Plum,,,50,0,12,0,false,false,,
-b906e5f7-3aa4-59c3-b605-20b45114bc87,Menu,Honey Dill,,,140,0.2,10,11,false,false,,
-9a1ef752-985f-57d3-b310-2705cc9f6735,Menu,Ranch,,,120,0.3,2,12,false,false,,
-492c1a4f-c440-502a-90dc-a5698858ca99,Menu,Spicy Mayo,,,170,0.4,1,19,false,false,,
+b906e5f7-3aa4-59c3-b605-20b45114bc87,Menu,Honey Dill,,,140,0.2,10,11,false,false,,/images/menu/mary-browns/031-honey-dill.webp
+9a1ef752-985f-57d3-b310-2705cc9f6735,Menu,Ranch,,,120,0.3,2,12,false,false,,/images/menu/mary-browns/032-ranch.webp
+492c1a4f-c440-502a-90dc-a5698858ca99,Menu,Spicy Mayo,,,170,0.4,1,19,false,false,,/images/menu/mary-browns/033-spicy-mayo.webp
 b71a7460-064e-55b1-84f6-05bbc6de4aa4,Menu,Sidekick Sauce,,,150,0.4,2,16,false,false,,

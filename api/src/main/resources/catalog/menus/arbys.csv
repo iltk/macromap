@@ -1,29 +1,29 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
-60a9784e-86f1-581c-b212-e18c919f63cc,Slow Roasted Beef,Classic Beef 'n Cheddar,,,450,23,33,21,false,false,,
-ada57564-b809-5407-bcd5-7a138384edee,Slow Roasted Beef,Double Beef 'n Cheddar,,,610,38,34,31,false,false,,
-d1333903-b30b-5100-8ca9-663bcd5847ad,Slow Roasted Beef,Half Pound Beef 'n Cheddar,,,710,48,34,37,false,false,,
-601e93dc-9af1-57bf-b598-c6e67258e8aa,Slow Roasted Beef,Classic Roast Beef,,,350,22,35,14,false,false,,
-5a28589a-4064-5851-91a3-183ef42f118e,Slow Roasted Beef,Double Roast Beef,,,500,38,36,24,false,false,,
-f90d282f-9cc0-5034-aeb3-5697bcf5201c,Slow Roasted Beef,Half Pound Roast Beef,,,610,48,36,30,false,false,,
+60a9784e-86f1-581c-b212-e18c919f63cc,Slow Roasted Beef,Classic Beef 'n Cheddar,,,450,23,33,21,false,false,,/images/menu/arbys/001-classic-beef-n-cheddar.webp
+ada57564-b809-5407-bcd5-7a138384edee,Slow Roasted Beef,Double Beef 'n Cheddar,,,610,38,34,31,false,false,,/images/menu/arbys/002-double-beef-n-cheddar.webp
+d1333903-b30b-5100-8ca9-663bcd5847ad,Slow Roasted Beef,Half Pound Beef 'n Cheddar,,,710,48,34,37,false,false,,/images/menu/arbys/003-half-pound-beef-n-cheddar.webp
+601e93dc-9af1-57bf-b598-c6e67258e8aa,Slow Roasted Beef,Classic Roast Beef,,,350,22,35,14,false,false,,/images/menu/arbys/004-classic-roast-beef.webp
+5a28589a-4064-5851-91a3-183ef42f118e,Slow Roasted Beef,Double Roast Beef,,,500,38,36,24,false,false,,/images/menu/arbys/005-double-roast-beef.webp
+f90d282f-9cc0-5034-aeb3-5697bcf5201c,Slow Roasted Beef,Half Pound Roast Beef,,,610,48,36,30,false,false,,/images/menu/arbys/006-half-pound-roast-beef.webp
 1e6a6cee-1c44-514f-87ae-679cf5e223d8,Slow Roasted Beef,French Dip 'n Swiss Sandwich/Au Jus,,,590,37,59,22,false,false,,
 693c8345-69dd-5448-befb-590a71328965,Slow Roasted Beef,Half Pound French Dip 'n Swiss Sandwich/Au Jus,,,790,57,60,36,false,false,,
-ddd28f52-bf36-52df-a2fb-a6750ce03570,Slow Roasted Beef,Three Cheese & Bacon,,,760,44,51,42,false,false,,
-0933c5d0-b1e2-516d-8f08-4becf77d4ff6,Crispy Juicy Chicken,Chicken Bacon Swiss,,,630,35,60,29,false,false,,
-a7ca776b-09a5-5190-9433-cd04b36dd89b,Crispy Juicy Chicken,Crispy Chicken,,,490,26,57,18,false,false,,
+ddd28f52-bf36-52df-a2fb-a6750ce03570,Slow Roasted Beef,Three Cheese & Bacon,,,760,44,51,42,false,false,,/images/menu/arbys/009-three-cheese-and-bacon.webp
+0933c5d0-b1e2-516d-8f08-4becf77d4ff6,Crispy Juicy Chicken,Chicken Bacon Swiss,,,630,35,60,29,false,false,,/images/menu/arbys/010-chicken-bacon-swiss.webp
+a7ca776b-09a5-5190-9433-cd04b36dd89b,Crispy Juicy Chicken,Crispy Chicken,,,490,26,57,18,false,false,,/images/menu/arbys/011-crispy-chicken.webp
 7e0d10a9-a422-5f63-819f-1d5517f5a726,Crispy Juicy Chicken,3 Piece Chicken Strips,,,410,25,36,19,false,false,,
 7912fdd4-6978-5358-bacd-d9cda00f1fc4,Crispy Juicy Chicken,5 Piece Chicken Strips,,,680,42,59,31,false,false,,
 aa5c352e-7958-5cf4-89b4-d1738ad930e4,Crispy Juicy Chicken,Barbeque Dip Adds,,,40,1,9,0,false,false,,
 d9611eab-d482-53a6-b185-65d628951604,Crispy Juicy Chicken,Honey Mustard Dip Adds,,,60,0,14,0,false,false,,
-a346bc25-808c-5e76-97a7-d99c2a97bb40,Savoury Selections,Turkey Ranch & Bacon,,,780,43,77,34,false,false,,
-9f079302-aa01-5c59-b0ed-e2e2e9dd6734,Savoury Selections,Reuben,,,610,34,59,26,false,false,,
-a4442415-8184-5d5e-93a3-7d19029ce8d9,Savoury Selections,Triple Cheese Turkey BLT,,,770,49,37,47,false,false,,
-40aa637b-76cc-5564-b777-a7944248881b,Loaded Fries,Curly Fries Poutine,,,640,20,56,39,false,false,,
-e5ddb227-3208-5595-9a6c-a0e6bc8e67cd,Loaded Fries,Montreal Smoked Meat Poutine,,,760,27,56,48,false,false,,
-01511073-0c10-5142-93c1-44294dfbe521,Loaded Fries,Loaded Curly Fries,,,620,14,59,37,false,false,,
-75b27d5d-d126-55d7-97b8-a29953ec2379,Everyday Value,Jr Roast Beef,,,210,13,24,7,false,false,,
-c5a156e7-87ef-5e37-8328-ba2713f9fd33,Everyday Value,Jr Buffalo Chicken,,,310,13,34,13,false,false,,
-d506fab9-315d-5023-ae85-0a58887dbf99,Sides & Snacks,Curly Fries,Regular,,410,5,51,22,false,false,,
-d1d60a5d-0d12-594a-ae1b-519f6190e34c,Sides & Snacks,Curly Fries,Large,,550,7,68,29,false,false,,
+a346bc25-808c-5e76-97a7-d99c2a97bb40,Savoury Selections,Turkey Ranch & Bacon,,,780,43,77,34,false,false,,/images/menu/arbys/016-turkey-ranch-and-bacon.webp
+9f079302-aa01-5c59-b0ed-e2e2e9dd6734,Savoury Selections,Reuben,,,610,34,59,26,false,false,,/images/menu/arbys/017-reuben.webp
+a4442415-8184-5d5e-93a3-7d19029ce8d9,Savoury Selections,Triple Cheese Turkey BLT,,,770,49,37,47,false,false,,/images/menu/arbys/018-triple-cheese-turkey-blt.webp
+40aa637b-76cc-5564-b777-a7944248881b,Loaded Fries,Curly Fries Poutine,,,640,20,56,39,false,false,,/images/menu/arbys/019-curly-fries-poutine.webp
+e5ddb227-3208-5595-9a6c-a0e6bc8e67cd,Loaded Fries,Montreal Smoked Meat Poutine,,,760,27,56,48,false,false,,/images/menu/arbys/020-montreal-smoked-meat-poutine.webp
+01511073-0c10-5142-93c1-44294dfbe521,Loaded Fries,Loaded Curly Fries,,,620,14,59,37,false,false,,/images/menu/arbys/021-loaded-curly-fries.webp
+75b27d5d-d126-55d7-97b8-a29953ec2379,Everyday Value,Jr Roast Beef,,,210,13,24,7,false,false,,/images/menu/arbys/022-jr-roast-beef.webp
+c5a156e7-87ef-5e37-8328-ba2713f9fd33,Everyday Value,Jr Buffalo Chicken,,,310,13,34,13,false,false,,/images/menu/arbys/023-jr-buffalo-chicken.webp
+d506fab9-315d-5023-ae85-0a58887dbf99,Sides & Snacks,Curly Fries,Regular,,410,5,51,22,false,false,,/images/menu/arbys/024-curly-fries.webp
+d1d60a5d-0d12-594a-ae1b-519f6190e34c,Sides & Snacks,Curly Fries,Large,,550,7,68,29,false,false,,/images/menu/arbys/024-curly-fries.webp
 f3f8da5b-bb8b-518e-8990-4fdfece8560f,Sides & Snacks,Mozzarella Sticks - Snack,,,230,11,20,12,false,false,,
 a0371551-85a6-5240-aac8-af6d1b05d891,Sides & Snacks,Mozzarella Sticks,Regular,,450,21,39,24,false,false,,
 2acc631b-a26e-5d12-92be-42e91cf9d129,Sides & Snacks,Mozzarella Sticks,Large,,610,7,71,34,false,false,,

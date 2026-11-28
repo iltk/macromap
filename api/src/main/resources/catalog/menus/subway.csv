@@ -1,16 +1,16 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
 8b489e15-f79e-591c-95c3-86eace0f4304,Sandwiches,#1 Canuck Classic,"6""",,550,25,48,30,false,false,,
 711c3dc1-9cbc-5aa1-afc3-7529fe63ddc4,Sandwiches,#1 Canuck Classic,Footlong,,1100.0,50.0,96.0,60.0,false,false,,
-fe073b43-4cf0-5e27-aba9-b79b06bbcc41,Sandwiches,#2 Great Canadian Club,"6""",,470,26,47,20,false,false,,
-a4d6495b-1f9b-5165-aa44-070c5e33f7ca,Sandwiches,#2 Great Canadian Club,Footlong,,940.0,52.0,94.0,40.0,false,false,,
+fe073b43-4cf0-5e27-aba9-b79b06bbcc41,Sandwiches,#2 Great Canadian Club,"6""",,470,26,47,20,false,false,,/images/menu/subway/002-2-great-canadian-club.webp
+a4d6495b-1f9b-5165-aa44-070c5e33f7ca,Sandwiches,#2 Great Canadian Club,Footlong,,940.0,52.0,94.0,40.0,false,false,,/images/menu/subway/002-2-great-canadian-club.webp
 380b5861-b60b-519c-9d8f-fa22a17fb47e,Sandwiches,#3 Turkey Rancher,"6""",,490,26,45,23,false,false,,
 5ebafd69-811e-5198-b7bf-4bfb3e34d695,Sandwiches,#3 Turkey Rancher,Footlong,,980.0,52.0,90.0,46.0,false,false,,
-09ea085d-95b5-5dbe-99cc-e1cb8aabd4a6,Sandwiches,#5 Chicken Rancher,"6""",,550,36,43,26,false,false,,
-cd237071-d2a1-5707-9d64-b844bea2a9db,Sandwiches,#5 Chicken Rancher,Footlong,,1100.0,72.0,86.0,52.0,false,false,,
-4565b374-edad-5d16-bea5-8cedb50b297f,Sandwiches,#6 Teriyaki Crunch,"6""",,530,29,65,15,false,false,,
-28c88441-e065-58bb-b1ce-c331d033e7ea,Sandwiches,#6 Teriyaki Crunch,Footlong,,1060.0,58.0,130.0,30.0,false,false,,
-80d850b2-4d1d-55d3-b08f-43550a138581,Sandwiches,#8 Steak'n Bacon,"6""",,590,31,44,32,false,false,,
-6755c3b1-2d02-56aa-ab33-065c13a8009d,Sandwiches,#8 Steak'n Bacon,Footlong,,1180.0,62.0,88.0,64.0,false,false,,
+09ea085d-95b5-5dbe-99cc-e1cb8aabd4a6,Sandwiches,#5 Chicken Rancher,"6""",,550,36,43,26,false,false,,/images/menu/subway/004-5-chicken-rancher.webp
+cd237071-d2a1-5707-9d64-b844bea2a9db,Sandwiches,#5 Chicken Rancher,Footlong,,1100.0,72.0,86.0,52.0,false,false,,/images/menu/subway/004-5-chicken-rancher.webp
+4565b374-edad-5d16-bea5-8cedb50b297f,Sandwiches,#6 Teriyaki Crunch,"6""",,530,29,65,15,false,false,,/images/menu/subway/005-6-teriyaki-crunch.webp
+28c88441-e065-58bb-b1ce-c331d033e7ea,Sandwiches,#6 Teriyaki Crunch,Footlong,,1060.0,58.0,130.0,30.0,false,false,,/images/menu/subway/005-6-teriyaki-crunch.webp
+80d850b2-4d1d-55d3-b08f-43550a138581,Sandwiches,#8 Steak'n Bacon,"6""",,590,31,44,32,false,false,,/images/menu/subway/006-8-steakn-bacon.webp
+6755c3b1-2d02-56aa-ab33-065c13a8009d,Sandwiches,#8 Steak'n Bacon,Footlong,,1180.0,62.0,88.0,64.0,false,false,,/images/menu/subway/006-8-steakn-bacon.webp
 424252e8-dda9-5dfb-9e7b-8f4227ade67a,Sandwiches,#9 Stampede Brisket,"6""",,750,34,78,33,false,false,,
 2933b79e-6f1f-556b-bc88-c28241992e62,Sandwiches,#9 Stampede Brisket,Footlong,,1500.0,68.0,156.0,66.0,false,false,,
 6c8cf669-4696-5af4-a1a3-83f2f99b1984,Sandwiches,#13 Suprimo,"6""",,570,27,45,32,false,false,,
@@ -21,8 +21,8 @@ ca08c97f-8114-56f9-8d30-abf829bcd45b,Sandwiches,#16 Tandoori Twist,"6""",,750,33
 2339448f-db93-5066-b3db-9a4c29e59adc,Sandwiches,#16 Tandoori Twist,Footlong,,1500.0,66.0,98.0,94.0,false,false,,
 3030c99a-f12f-5cde-ab53-632584b3a0e0,Sandwiches,#17 Cuban Crunch,"6""",,690,29,52,40,false,false,,
 7b72f85e-ddb2-563c-8364-fda5be816b24,Sandwiches,#17 Cuban Crunch,Footlong,,1380.0,58.0,104.0,80.0,false,false,,
-827b84a1-56e3-5e6c-b0ff-8cad039b2156,Sandwiches,#18 Nashville-Style Hot Chicken,"6""",,580,31,51,26,false,false,,
-6dd18f23-e6f0-5f68-bcd6-4cc416b752dd,Sandwiches,#18 Nashville-Style Hot Chicken,Footlong,,1160.0,62.0,102.0,52.0,false,false,,
+827b84a1-56e3-5e6c-b0ff-8cad039b2156,Sandwiches,#18 Nashville-Style Hot Chicken,"6""",,580,31,51,26,false,false,,/images/menu/subway/012-18-nashville-style-hot-chicken.webp
+6dd18f23-e6f0-5f68-bcd6-4cc416b752dd,Sandwiches,#18 Nashville-Style Hot Chicken,Footlong,,1160.0,62.0,102.0,52.0,false,false,,/images/menu/subway/012-18-nashville-style-hot-chicken.webp
 e697eac4-f6ba-5dad-9038-0dd7a13cdef6,Sandwiches,#19 Chimichurri Steak & Cheese,"6""",,480,27,44,22,false,false,,
 34396bd1-1e0a-5bb0-a8a6-74914105564b,Sandwiches,#19 Chimichurri Steak & Cheese,Footlong,,960.0,54.0,88.0,44.0,false,false,,
 36486e4d-375e-58f0-a762-4940c41147f6,Sandwiches,#20 Little Sicily,"6""",,640,26,48,37,false,false,,
@@ -37,32 +37,32 @@ ee1d318d-c15d-5298-b444-f48d3ea51e30,Sandwiches,#23 Mozzarella Melt,Footlong,,10
 732740fc-387e-5efe-a962-029ab9007d5b,Sandwiches,#24 Chimichurri Veggie,Footlong,,1240.0,38.0,118.0,66.0,false,false,,
 166b3d09-43b6-504c-bbcb-17639eea4179,Sandwiches,#30 The Carnivore,"6""",,770,31,51,47,false,false,,
 b52a191b-3a3f-5c96-be2a-bdd6dde373b9,Sandwiches,#30 The Carnivore,Footlong,,1540.0,62.0,102.0,94.0,false,false,,
-782db6a3-3b76-5cdc-bd13-17b16c999f2a,Sandwiches,Black Forest Ham,"6""",,290,18,43,5,false,false,,
-97264118-08e6-5e2b-9d07-1597fcd54ecc,Sandwiches,Black Forest Ham,Footlong,,580.0,36.0,86.0,10.0,false,false,,
-6f103b67-ba7a-570c-bb59-92e6c87275dd,Sandwiches,Cold Cut Combo,"6""",,370,16,43,16,false,false,,
-a87f007d-ac0a-5e4e-8c67-85959894c61b,Sandwiches,Cold Cut Combo,Footlong,,740.0,32.0,86.0,32.0,false,false,,
-e0a58c53-4bbe-5658-b569-ea9ee247f7f0,Sandwiches,Italian B.M.T,"6""",,410,20,44,17,false,false,,
-fccd5896-1a05-56e6-8a52-29c89330c42c,Sandwiches,Italian B.M.T,Footlong,,820.0,40.0,88.0,34.0,false,false,,
-a2ec08ea-517b-530a-a238-e84deaf453b3,Sandwiches,Meatball Marinara,"6""",,450,24,49,17,false,false,,
-fd3eb8dc-02d5-5765-bc6f-097d347a5902,Sandwiches,Meatball Marinara,Footlong,,900.0,48.0,98.0,34.0,false,false,,
+782db6a3-3b76-5cdc-bd13-17b16c999f2a,Sandwiches,Black Forest Ham,"6""",,290,18,43,5,false,false,,/images/menu/subway/020-black-forest-ham.webp
+97264118-08e6-5e2b-9d07-1597fcd54ecc,Sandwiches,Black Forest Ham,Footlong,,580.0,36.0,86.0,10.0,false,false,,/images/menu/subway/020-black-forest-ham.webp
+6f103b67-ba7a-570c-bb59-92e6c87275dd,Sandwiches,Cold Cut Combo,"6""",,370,16,43,16,false,false,,/images/menu/subway/021-cold-cut-combo.webp
+a87f007d-ac0a-5e4e-8c67-85959894c61b,Sandwiches,Cold Cut Combo,Footlong,,740.0,32.0,86.0,32.0,false,false,,/images/menu/subway/021-cold-cut-combo.webp
+e0a58c53-4bbe-5658-b569-ea9ee247f7f0,Sandwiches,Italian B.M.T,"6""",,410,20,44,17,false,false,,/images/menu/subway/022-italian-b-m-t.webp
+fccd5896-1a05-56e6-8a52-29c89330c42c,Sandwiches,Italian B.M.T,Footlong,,820.0,40.0,88.0,34.0,false,false,,/images/menu/subway/022-italian-b-m-t.webp
+a2ec08ea-517b-530a-a238-e84deaf453b3,Sandwiches,Meatball Marinara,"6""",,450,24,49,17,false,false,,/images/menu/subway/023-meatball-marinara.webp
+fd3eb8dc-02d5-5765-bc6f-097d347a5902,Sandwiches,Meatball Marinara,Footlong,,900.0,48.0,98.0,34.0,false,false,,/images/menu/subway/023-meatball-marinara.webp
 0b34f3bf-4495-5eff-8653-a6575fb164c2,Sandwiches,Pizza Sub Melt (on Italian bread),"6""",,420,17,42,20,false,false,,
 50cb262e-3d5a-5b0e-adce-19aa2eee0296,Sandwiches,Pizza Sub Melt (on Italian bread),Footlong,,840.0,34.0,84.0,40.0,false,false,,
-6ac047de-eb3e-5f6f-84c8-86ac7743506b,Sandwiches,Rotisserie-Style Chicken,"6""",,310,25,41,5,false,false,,
-eaed86b2-fd3c-51d7-b28f-103d832316ad,Sandwiches,Rotisserie-Style Chicken,Footlong,,620.0,50.0,82.0,10.0,false,false,,
-1e71a4a1-8e9f-57ea-b1f3-60ac92510e73,Sandwiches,Steak & Cheese,"6""",,360,24,41,10,false,false,,
-1e56d93f-8ce7-5add-b415-3dbf8d0cb483,Sandwiches,Steak & Cheese,Footlong,,720.0,48.0,82.0,20.0,false,false,,
-a299b365-8c8a-5c11-947f-29942f754af3,Sandwiches,Sweet Onion Chicken Teriyaki,"6""",,360,23,57,4,false,false,,
-9991b833-0261-534a-96bf-c3b52be9aeeb,Sandwiches,Sweet Onion Chicken Teriyaki,Footlong,,720.0,46.0,114.0,8.0,false,false,,
+6ac047de-eb3e-5f6f-84c8-86ac7743506b,Sandwiches,Rotisserie-Style Chicken,"6""",,310,25,41,5,false,false,,/images/menu/subway/025-rotisserie-style-chicken.webp
+eaed86b2-fd3c-51d7-b28f-103d832316ad,Sandwiches,Rotisserie-Style Chicken,Footlong,,620.0,50.0,82.0,10.0,false,false,,/images/menu/subway/025-rotisserie-style-chicken.webp
+1e71a4a1-8e9f-57ea-b1f3-60ac92510e73,Sandwiches,Steak & Cheese,"6""",,360,24,41,10,false,false,,/images/menu/subway/026-steak-and-cheese.webp
+1e56d93f-8ce7-5add-b415-3dbf8d0cb483,Sandwiches,Steak & Cheese,Footlong,,720.0,48.0,82.0,20.0,false,false,,/images/menu/subway/026-steak-and-cheese.webp
+a299b365-8c8a-5c11-947f-29942f754af3,Sandwiches,Sweet Onion Chicken Teriyaki,"6""",,360,23,57,4,false,false,,/images/menu/subway/027-sweet-onion-chicken-teriyaki.webp
+9991b833-0261-534a-96bf-c3b52be9aeeb,Sandwiches,Sweet Onion Chicken Teriyaki,Footlong,,720.0,46.0,114.0,8.0,false,false,,/images/menu/subway/027-sweet-onion-chicken-teriyaki.webp
 427a0833-3b14-56c7-8c7e-f28e7b0cb1fd,Sandwiches,Tuna (includes Mayonnaise),"6""",,440,19,40,22,false,false,,
 b72a251d-6d71-5e97-ae58-fa81799dc7b7,Sandwiches,Tuna (includes Mayonnaise),Footlong,,880.0,38.0,80.0,44.0,false,false,,
-1fc0abac-6970-5824-a089-4e24416043c6,Sandwiches,Turkey Breast,"6""",,280,19,43,5,false,false,,
-159fed0b-ec88-5612-8559-4b52312bc384,Sandwiches,Turkey Breast,Footlong,,560.0,38.0,86.0,10.0,false,false,,
-0ec9bb80-639d-59c8-8e78-dd61f16a3000,Sandwiches,Veggie Delite,"6""",,210,10,39,3,false,false,,
-fb0d5bb9-969d-529d-aabe-ea6195f59482,Sandwiches,Veggie Delite,Footlong,,420.0,20.0,78.0,6.0,false,false,,
-87ea5550-96de-5c15-a2e8-c779c6fa2aea,Sandwiches,Veggie Patty,"6""",,390,16,56,11,false,false,,
-2b76c9f2-550b-5729-a251-0a10e5598a8b,Sandwiches,Veggie Patty,Footlong,,780.0,32.0,112.0,22.0,false,false,,
-6aad412c-b802-5aca-bad5-fc0e5a0f1746,Sandwiches,Grilled Chicken,"6""",,270,22,40,4,false,false,,
-125a1f3f-3e35-5c07-9151-b82ca4666898,Sandwiches,Grilled Chicken,Footlong,,540.0,44.0,80.0,8.0,false,false,,
+1fc0abac-6970-5824-a089-4e24416043c6,Sandwiches,Turkey Breast,"6""",,280,19,43,5,false,false,,/images/menu/subway/029-turkey-breast.webp
+159fed0b-ec88-5612-8559-4b52312bc384,Sandwiches,Turkey Breast,Footlong,,560.0,38.0,86.0,10.0,false,false,,/images/menu/subway/029-turkey-breast.webp
+0ec9bb80-639d-59c8-8e78-dd61f16a3000,Sandwiches,Veggie Delite,"6""",,210,10,39,3,false,false,,/images/menu/subway/030-veggie-delite.webp
+fb0d5bb9-969d-529d-aabe-ea6195f59482,Sandwiches,Veggie Delite,Footlong,,420.0,20.0,78.0,6.0,false,false,,/images/menu/subway/030-veggie-delite.webp
+87ea5550-96de-5c15-a2e8-c779c6fa2aea,Sandwiches,Veggie Patty,"6""",,390,16,56,11,false,false,,/images/menu/subway/031-veggie-patty.webp
+2b76c9f2-550b-5729-a251-0a10e5598a8b,Sandwiches,Veggie Patty,Footlong,,780.0,32.0,112.0,22.0,false,false,,/images/menu/subway/031-veggie-patty.webp
+6aad412c-b802-5aca-bad5-fc0e5a0f1746,Sandwiches,Grilled Chicken,"6""",,270,22,40,4,false,false,,/images/menu/subway/032-grilled-chicken.webp
+125a1f3f-3e35-5c07-9151-b82ca4666898,Sandwiches,Grilled Chicken,Footlong,,540.0,44.0,80.0,8.0,false,false,,/images/menu/subway/032-grilled-chicken.webp
 76f80567-67b1-53a8-abd8-b1a5ffbb1204,Sandwiches,Honey Mustard Ham,"6""",,320,13,42,13,false,false,,
 2a3f22f3-cdc0-5582-8863-2dcf7a2c4599,Sandwiches,Honey Mustard Ham,Footlong,,640.0,26.0,84.0,26.0,false,false,,
 b870ab67-7797-5df9-94de-2f6ecb155058,Sandwiches,Turkey Ranch,"6""",,350,14,40,15,false,false,,
@@ -71,19 +71,19 @@ bee55470-799c-50ba-97ec-325f500a7cdc,Sandwiches,BLT,"6""",,400,14,38,22,false,fa
 24e9ffb9-9db1-57f5-bccd-846153124782,Sandwiches,BLT,Footlong,,800.0,28.0,76.0,44.0,false,false,,
 4b1a9a3b-adcf-5691-92ec-394c26a710e7,Sandwiches,Three Cheese,"6""",,350,14,37,16,false,false,,
 ec427ccd-a98c-5c1c-82af-87478847ce17,Sandwiches,Three Cheese,Footlong,,700.0,28.0,74.0,32.0,false,false,,
-5b4e0999-8d15-51dd-ad34-d70184e12d66,Salads,Black Forest Ham,,,130,11,13,3,false,false,,
-c6277553-35bb-5a1a-b4e5-9f29f77a669f,Salads,Cold Cut Combo,,,210,10,12,15,false,false,,
-c0f5498a-7598-51ce-9d62-55d2fbfc5c62,Salads,Italian B.M.T,,,240,15,13,16,false,false,,
-aeb8b07b-720d-5c43-8653-00edf8544f6f,Salads,Meatball Marinara,,,290,18,22,16,false,false,,
-55643dd4-f560-501b-857d-f85dfc6360d9,Salads,Pizza Sub Melt,,,270,13,15,19,false,false,,
-6ac65d69-bfb7-572b-9e99-33f5bf9942e9,Salads,Rotisserie-Style Chicken,,,150,20,10,4,false,false,,
+5b4e0999-8d15-51dd-ad34-d70184e12d66,Salads,Black Forest Ham,,,130,11,13,3,false,false,,/images/menu/subway/020-black-forest-ham.webp
+c6277553-35bb-5a1a-b4e5-9f29f77a669f,Salads,Cold Cut Combo,,,210,10,12,15,false,false,,/images/menu/subway/021-cold-cut-combo.webp
+c0f5498a-7598-51ce-9d62-55d2fbfc5c62,Salads,Italian B.M.T,,,240,15,13,16,false,false,,/images/menu/subway/022-italian-b-m-t.webp
+aeb8b07b-720d-5c43-8653-00edf8544f6f,Salads,Meatball Marinara,,,290,18,22,16,false,false,,/images/menu/subway/023-meatball-marinara.webp
+55643dd4-f560-501b-857d-f85dfc6360d9,Salads,Pizza Sub Melt,,,270,13,15,19,false,false,,/images/menu/subway/037-pizza-sub-melt.webp
+6ac65d69-bfb7-572b-9e99-33f5bf9942e9,Salads,Rotisserie-Style Chicken,,,150,20,10,4,false,false,,/images/menu/subway/025-rotisserie-style-chicken.webp
 a8285169-b7ae-593c-a04b-ca0ab068d200,Salads,Steak,,,160,17,13,6,false,false,,
-4c90c95a-486a-5b66-adfa-bc6a9c10b2aa,Salads,Sweet Onion Chicken Teriyaki,,,240,18,34,4,false,false,,
+4c90c95a-486a-5b66-adfa-bc6a9c10b2aa,Salads,Sweet Onion Chicken Teriyaki,,,240,18,34,4,false,false,,/images/menu/subway/027-sweet-onion-chicken-teriyaki.webp
 3d023053-7f35-57f1-90ee-f624d2f0de29,Salads,Tuna (includes Mayonnaise),,,280,14,10,21,false,false,,
-36da9d95-890b-56fe-8df8-9277715ec30b,Salads,Turkey Breast,,,120,12,13,3,false,false,,
-e3766d5a-aa07-54ef-a853-31bca9d341eb,Salads,Veggie Delite,,,50,3,9,1,false,false,,
-d9a72ad6-b606-5e0b-b24b-58521a07f90b,Salads,Veggie Patty,,,220,9,26,10,false,false,,
-f11ebe98-8d28-595a-8036-079d6eba75fb,Limited Time Offer/Regional Salads,Grilled Chicken,,,110,14,10,2,false,false,,
+36da9d95-890b-56fe-8df8-9277715ec30b,Salads,Turkey Breast,,,120,12,13,3,false,false,,/images/menu/subway/029-turkey-breast.webp
+e3766d5a-aa07-54ef-a853-31bca9d341eb,Salads,Veggie Delite,,,50,3,9,1,false,false,,/images/menu/subway/030-veggie-delite.webp
+d9a72ad6-b606-5e0b-b24b-58521a07f90b,Salads,Veggie Patty,,,220,9,26,10,false,false,,/images/menu/subway/031-veggie-patty.webp
+f11ebe98-8d28-595a-8036-079d6eba75fb,Limited Time Offer/Regional Salads,Grilled Chicken,,,110,14,10,2,false,false,,/images/menu/subway/032-grilled-chicken.webp
 02461377-9b89-5ab1-8f0d-bb893bc469ac,Rice Bowls,Jerk-Spiced Chicken Rice Bowl,,,670,25,74,30,false,false,,
 895aef9a-170d-5e1b-9e8a-44156d49d26d,Rice Bowls,Shawarma Chicken Rice Bowl,,,750,30,81,32,false,false,,
 cd302e5b-c05d-5710-9b1a-3dc3fe461847,Rice Bowls,Southwest Steak & Avocado Rice Bowl,,,600,26,69,26,false,false,,
@@ -92,32 +92,32 @@ cd302e5b-c05d-5710-9b1a-3dc3fe461847,Rice Bowls,Southwest Steak & Avocado Rice B
 37053398-7f06-50a6-87ad-96510a87d5ab,Rice Wraps,Shawarma Chicken Rice Bowl,,,850,35,107,30,false,false,,
 03caacff-2888-5c79-ab65-9f652dc38210,Rice Wraps,Southwest Steak & Avocado Rice Wrap,,,800,32,100,32,false,false,,
 9f8da301-1aa1-53d1-ac2d-c0b3dd22b07e,Rice Wraps,Sweet Onion Chicken Teriyaki Rice Wrap,,,690,29,117,12,false,false,,
-72fc0387-e6f9-5607-8382-d99b32cfcf17,Breakfast Sandwiches,Bacon & Egg,"6""",,540,22,42,31,false,false,,
-f2dba71a-ba88-5bd3-8dce-e5a3a99aef82,Breakfast Sandwiches,Bacon & Egg,Footlong,,1080.0,44.0,84.0,62.0,false,false,,
-0e9757e6-12b8-592f-8c29-2166d7405409,Breakfast Sandwiches,Cheese & Egg,"6""",,490,18,42,28,false,false,,
-e47c17da-d6cd-5997-9cdd-980eac099d55,Breakfast Sandwiches,Cheese & Egg,Footlong,,980.0,36.0,84.0,56.0,false,false,,
-95634283-bac0-5790-875e-08c99238a754,Breakfast Sandwiches,Ham & Egg,"6""",,530,23,44,29,false,false,,
-63fd6c2e-71c1-5b3a-93a0-e4b781c19f45,Breakfast Sandwiches,Ham & Egg,Footlong,,1060.0,46.0,88.0,58.0,false,false,,
-a585163f-5ef6-5b42-9fd1-9765d05b48bd,Breakfast Sandwiches,Sausage & Egg,"6""",,640,26,42,41,false,false,,
-705cd6b3-6789-59dd-86e5-669773a0fa3d,Breakfast Sandwiches,Sausage & Egg,Footlong,,1280.0,52.0,84.0,82.0,false,false,,
-8ab22951-c5f6-5924-a7a0-6696ce508150,Breakfast Sandwiches,Bacon & Egg,"6""",,640,23,55,37,false,false,,
-9f79650a-704a-5d6a-941b-53180062d5b8,Breakfast Sandwiches,Bacon & Egg,Footlong,,1280.0,46.0,110.0,74.0,false,false,,
-1408d802-99ec-5707-bc04-d18991d05c13,Breakfast Sandwiches,Cheese & Egg,"6""",,590,19,55,33,false,false,,
-26444fff-9c8e-5b71-81c0-a7bc0b7492ae,Breakfast Sandwiches,Cheese & Egg,Footlong,,1180.0,38.0,110.0,66.0,false,false,,
-e97c2665-93f4-54c8-a412-47c3505f03be,Breakfast Sandwiches,Ham & Egg,"6""",,630,23,57,34,false,false,,
-6027181d-caac-5047-961d-0805f26c3513,Breakfast Sandwiches,Ham & Egg,Footlong,,1260.0,46.0,114.0,68.0,false,false,,
-c80f8dfe-adba-51c0-9e80-fa2973fffd71,Breakfast Sandwiches,Sausage & Egg,"6""",,740,27,55,46,false,false,,
-3d469544-9cf1-53de-91af-07de02963a0c,Breakfast Sandwiches,Sausage & Egg,Footlong,,1480.0,54.0,110.0,92.0,false,false,,
-531cde95-f9fc-5b06-a6e3-e707e0d99c79,Breakfast Sandwiches,Bacon & Egg,"6""",,450,17,39,25,false,false,,
-af190588-9e8a-568d-a46a-885af219e8b3,Breakfast Sandwiches,Bacon & Egg,Footlong,,900.0,34.0,78.0,50.0,false,false,,
-79001cdb-a806-5913-a251-d01d38afde3a,Breakfast Sandwiches,Cheese & Egg,"6""",,400,13,39,22,false,false,,
-9011cc7a-6542-5218-81aa-29c69b246e57,Breakfast Sandwiches,Cheese & Egg,Footlong,,800.0,26.0,78.0,44.0,false,false,,
-2c009fab-a78e-58bd-9f4d-68d777912355,Breakfast Sandwiches,Ham & Egg,"6""",,420,16,40,22,false,false,,
-fa6dcd2a-74ff-5ef0-8fb4-40feab37cf1d,Breakfast Sandwiches,Ham & Egg,Footlong,,840.0,32.0,80.0,44.0,false,false,,
-bbe6e9e7-19bd-56bd-852b-a2f4ebedc1f9,Breakfast Sandwiches,Sausage & Cheese,"6""",,550,21,39,35,false,false,,
-4c58b702-f760-5d95-9a63-4f4508e3424e,Breakfast Sandwiches,Sausage & Cheese,Footlong,,1100.0,42.0,78.0,70.0,false,false,,
-744c9392-f4ab-51d1-a248-7d3c1c570b9d,Breakfast Sandwiches,Sausage & Egg,"6""",,470,17,37,29,false,false,,
-8db5c8c5-d175-5d8c-bb2f-9186c6c1b114,Breakfast Sandwiches,Sausage & Egg,Footlong,,940.0,34.0,74.0,58.0,false,false,,
+72fc0387-e6f9-5607-8382-d99b32cfcf17,Breakfast Sandwiches,Bacon & Egg,"6""",,540,22,42,31,false,false,,/images/menu/subway/046-bacon-and-egg.webp
+f2dba71a-ba88-5bd3-8dce-e5a3a99aef82,Breakfast Sandwiches,Bacon & Egg,Footlong,,1080.0,44.0,84.0,62.0,false,false,,/images/menu/subway/046-bacon-and-egg.webp
+0e9757e6-12b8-592f-8c29-2166d7405409,Breakfast Sandwiches,Cheese & Egg,"6""",,490,18,42,28,false,false,,/images/menu/subway/047-cheese-and-egg.webp
+e47c17da-d6cd-5997-9cdd-980eac099d55,Breakfast Sandwiches,Cheese & Egg,Footlong,,980.0,36.0,84.0,56.0,false,false,,/images/menu/subway/047-cheese-and-egg.webp
+95634283-bac0-5790-875e-08c99238a754,Breakfast Sandwiches,Ham & Egg,"6""",,530,23,44,29,false,false,,/images/menu/subway/048-ham-and-egg.webp
+63fd6c2e-71c1-5b3a-93a0-e4b781c19f45,Breakfast Sandwiches,Ham & Egg,Footlong,,1060.0,46.0,88.0,58.0,false,false,,/images/menu/subway/048-ham-and-egg.webp
+a585163f-5ef6-5b42-9fd1-9765d05b48bd,Breakfast Sandwiches,Sausage & Egg,"6""",,640,26,42,41,false,false,,/images/menu/subway/049-sausage-and-egg.webp
+705cd6b3-6789-59dd-86e5-669773a0fa3d,Breakfast Sandwiches,Sausage & Egg,Footlong,,1280.0,52.0,84.0,82.0,false,false,,/images/menu/subway/049-sausage-and-egg.webp
+8ab22951-c5f6-5924-a7a0-6696ce508150,Breakfast Sandwiches,Bacon & Egg,"6""",,640,23,55,37,false,false,,/images/menu/subway/046-bacon-and-egg.webp
+9f79650a-704a-5d6a-941b-53180062d5b8,Breakfast Sandwiches,Bacon & Egg,Footlong,,1280.0,46.0,110.0,74.0,false,false,,/images/menu/subway/046-bacon-and-egg.webp
+1408d802-99ec-5707-bc04-d18991d05c13,Breakfast Sandwiches,Cheese & Egg,"6""",,590,19,55,33,false,false,,/images/menu/subway/047-cheese-and-egg.webp
+26444fff-9c8e-5b71-81c0-a7bc0b7492ae,Breakfast Sandwiches,Cheese & Egg,Footlong,,1180.0,38.0,110.0,66.0,false,false,,/images/menu/subway/047-cheese-and-egg.webp
+e97c2665-93f4-54c8-a412-47c3505f03be,Breakfast Sandwiches,Ham & Egg,"6""",,630,23,57,34,false,false,,/images/menu/subway/048-ham-and-egg.webp
+6027181d-caac-5047-961d-0805f26c3513,Breakfast Sandwiches,Ham & Egg,Footlong,,1260.0,46.0,114.0,68.0,false,false,,/images/menu/subway/048-ham-and-egg.webp
+c80f8dfe-adba-51c0-9e80-fa2973fffd71,Breakfast Sandwiches,Sausage & Egg,"6""",,740,27,55,46,false,false,,/images/menu/subway/049-sausage-and-egg.webp
+3d469544-9cf1-53de-91af-07de02963a0c,Breakfast Sandwiches,Sausage & Egg,Footlong,,1480.0,54.0,110.0,92.0,false,false,,/images/menu/subway/049-sausage-and-egg.webp
+531cde95-f9fc-5b06-a6e3-e707e0d99c79,Breakfast Sandwiches,Bacon & Egg,"6""",,450,17,39,25,false,false,,/images/menu/subway/046-bacon-and-egg.webp
+af190588-9e8a-568d-a46a-885af219e8b3,Breakfast Sandwiches,Bacon & Egg,Footlong,,900.0,34.0,78.0,50.0,false,false,,/images/menu/subway/046-bacon-and-egg.webp
+79001cdb-a806-5913-a251-d01d38afde3a,Breakfast Sandwiches,Cheese & Egg,"6""",,400,13,39,22,false,false,,/images/menu/subway/047-cheese-and-egg.webp
+9011cc7a-6542-5218-81aa-29c69b246e57,Breakfast Sandwiches,Cheese & Egg,Footlong,,800.0,26.0,78.0,44.0,false,false,,/images/menu/subway/047-cheese-and-egg.webp
+2c009fab-a78e-58bd-9f4d-68d777912355,Breakfast Sandwiches,Ham & Egg,"6""",,420,16,40,22,false,false,,/images/menu/subway/048-ham-and-egg.webp
+fa6dcd2a-74ff-5ef0-8fb4-40feab37cf1d,Breakfast Sandwiches,Ham & Egg,Footlong,,840.0,32.0,80.0,44.0,false,false,,/images/menu/subway/048-ham-and-egg.webp
+bbe6e9e7-19bd-56bd-852b-a2f4ebedc1f9,Breakfast Sandwiches,Sausage & Cheese,"6""",,550,21,39,35,false,false,,/images/menu/subway/050-sausage-and-cheese.webp
+4c58b702-f760-5d95-9a63-4f4508e3424e,Breakfast Sandwiches,Sausage & Cheese,Footlong,,1100.0,42.0,78.0,70.0,false,false,,/images/menu/subway/050-sausage-and-cheese.webp
+744c9392-f4ab-51d1-a248-7d3c1c570b9d,Breakfast Sandwiches,Sausage & Egg,"6""",,470,17,37,29,false,false,,/images/menu/subway/049-sausage-and-egg.webp
+8db5c8c5-d175-5d8c-bb2f-9186c6c1b114,Breakfast Sandwiches,Sausage & Egg,Footlong,,940.0,34.0,74.0,58.0,false,false,,/images/menu/subway/049-sausage-and-egg.webp
 5a65ff9b-1883-51fc-a261-590af8cdfd86,Cookies & Desserts,Chocolate Chunk Cookie,,,220,2,29,10,false,false,,
 3f634d61-4702-5d71-973b-da9d32849df3,Cookies & Desserts,Double Chocolate Cookie,,,210,2,29,9,false,false,,
 210440e2-1a10-5e32-b029-a473b31894bb,Cookies & Desserts,Chocolate Chip with M&M Candies Cookie,,,210,3,29,9,false,false,,

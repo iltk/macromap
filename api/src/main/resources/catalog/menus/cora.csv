@@ -12,57 +12,57 @@ c7e9a22b-08a2-5ab7-b9dd-9fe384da7c3f,Menu,Lime with sparkling water,,,45,0,10,0,
 bf8649a7-a1d9-579a-a34c-834629f0f7ce,Menu,Cherry with lemonade,,,70,0,15,0,false,false,,
 f83eaa9d-c266-52bc-9811-45e085c097ef,Menu,Bleu raspberry with sparkling water,,,50,0,10,0,false,false,,
 d68f088a-8d73-5c42-aa93-12457d780d75,Menu,Green apple with sparkling water,,,50,0,15,0,false,false,,
-9f4c3cf5-7679-5f9b-b6e8-364b5ef52b58,Menu,Hot chocolate,,,120,0,20,5,false,false,,
+9f4c3cf5-7679-5f9b-b6e8-364b5ef52b58,Menu,Hot chocolate,,,120,0,20,5,false,false,,/images/menu/cora/014-hot-chocolate.webp
 7fcad2cc-6fa2-531d-8a21-bc9545edb036,Menu,Cappuccino cup,,,60,5,5,0,false,false,,
 8552bd4b-d81f-58c5-a6c0-13d55e19c8b4,Menu,Cappuccino bowl,,,130,10,10,5,false,false,,
 a5e1c3ab-ffe9-5877-b176-de3d45458c2e,Menu,Mochaccino cup,,,140,5,20,5,false,false,,
 20eb0006-d7e7-568a-9313-7568da7b2ec9,Menu,Mochaccino bowl,,,260,10,35,10,false,false,,
 ed36a049-e690-59a7-86e9-2a9e34462972,Menu,Latte cup,,,70,5,5,5,false,false,,
 9b5973f9-fc89-5c55-b685-7196ca5532cb,Menu,Latte bowl,,,130,10,15,5,false,false,,
-049da812-ceea-5fe3-842e-5f46dad4020a,Menu,Canadian Maple latte,,,160,5,25,5,false,false,,
+049da812-ceea-5fe3-842e-5f46dad4020a,Menu,Canadian Maple latte,,,160,5,25,5,false,false,,/images/menu/cora/021-canadian-maple-latte.webp
 17d14eb4-31e7-5860-8e96-711de4cb0179,Menu,Canadian Maple latte bowl,,,310,10,50,10,false,false,,
-b9e64e63-14ad-5137-b585-7f57f0edc67e,Menu,Iced Cappuccino,,,410,5,60,15,false,false,,
-8fda22a5-6204-5e85-a25d-ae92c93fd08f,Menu,Strawberry Daiquiri no alcohol,,,110,0,30,0,false,false,,
+b9e64e63-14ad-5137-b585-7f57f0edc67e,Menu,Iced Cappuccino,,,410,5,60,15,false,false,,/images/menu/cora/023-iced-cappuccino.webp
+8fda22a5-6204-5e85-a25d-ae92c93fd08f,Menu,Strawberry Daiquiri no alcohol,,,110,0,30,0,false,false,,/images/menu/cora/024-strawberry-daiquiri-no-alcohol.webp
 8196b5fd-522a-5e85-a9e4-4a2a81c270e0,Menu,Cora Caesar no alcohol,,,110,5,15,5,false,false,,
 20a34846-1f05-5064-a8ab-d2d30e7048eb,Menu,Kale-mango smoothie bowl,,,600,20,100,15,false,false,,
-5c1faf61-6c4a-5e80-aaaa-4fab77f0f30e,Menu,Large bowl of fresh fruit with toast,,,170,5,45,0,false,false,,
+5c1faf61-6c4a-5e80-aaaa-4fab77f0f30e,Menu,Large bowl of fresh fruit with toast,,,170,5,45,0,false,false,,/images/menu/cora/027-large-bowl-of-fresh-fruit-with-toast.webp
 6c1f2638-ad51-53f9-b723-558c268382b2,Menu,Ode to oatmeal,,,470,10,80,15,false,false,,
 d00ceaf0-478e-54b6-8fcf-0c02090dda36,Menu,Samira wake-up,,,430,5,110,0,false,false,,
 4b4a11cb-aa07-5da7-b405-d19ef76608ef,Menu,Samira wake-up with cheddar cheese,,,680,20,110,20,false,false,,
 0f065d50-b309-5da7-aaba-d8e91159ba0d,Menu,Yogurt harvest crunch,,,680,20,140,5,false,false,,
-085588f7-8b71-5907-9366-8ef0a0c828f9,Menu,1990's harvest,,,1130,35,160,40,false,false,,
-2a039af1-1709-5d5b-9a73-2cf12f0b31f9,Menu,Strawberry avalanche,,,510,10,80,10,false,false,,
-6d6bec16-6e21-5ba8-a520-2ecf15995a3d,Menu,Brioche for Elise,,,1140,30,170,40,false,false,,
+085588f7-8b71-5907-9366-8ef0a0c828f9,Menu,1990's harvest,,,1130,35,160,40,false,false,,/images/menu/cora/032-1990-s-harvest.webp
+2a039af1-1709-5d5b-9a73-2cf12f0b31f9,Menu,Strawberry avalanche,,,510,10,80,10,false,false,,/images/menu/cora/033-strawberry-avalanche.webp
+6d6bec16-6e21-5ba8-a520-2ecf15995a3d,Menu,Brioche for Elise,,,1140,30,170,40,false,false,,/images/menu/cora/034-brioche-for-elise.webp
 92c020c9-4dea-5b4e-ba8d-bb44fc90c7c9,Menu,Surprise with ham,,,590,25,90,20,false,false,,
 566f6254-b49f-596c-967b-3e7b63728137,Menu,Surprise with bacon,,,660,25,90,25,false,false,,
 e3d9cae6-bb1f-5451-96c8-cbe16a92a2dd,Menu,S'mores Waffle,,,1000,20,160,30,false,false,,
-fa75b19c-6418-5133-b9a7-26313c4eca7c,Menu,Fresh fruit,,,790,15,150,15,false,false,,
+fa75b19c-6418-5133-b9a7-26313c4eca7c,Menu,Fresh fruit,,,790,15,150,15,false,false,,/images/menu/cora/038-fresh-fruit.webp
 a8a83ba8-9dec-57c7-8f13-6cd1d5f225ac,Menu,Strawberries,,,750,15,140,15,false,false,,
 cc623500-e0b2-5fe7-8e9d-202fe8e3bb72,Menu,Bananas salted caramel,,,1010,15,200,20,false,false,,
 b07935d1-27a1-5a5a-ae62-08d059f6d390,Menu,Bananas cocoa-hazelnut custard,,,990,20,190,20,false,false,,
-7e93c7ae-bc08-59ec-aa37-7dd85bd67857,Menu,Gourmet crepe,,,760,20,90,35,false,false,,
+7e93c7ae-bc08-59ec-aa37-7dd85bd67857,Menu,Gourmet crepe,,,760,20,90,35,false,false,,/images/menu/cora/042-gourmet-crepe.webp
 82eab512-6784-5656-9b8a-a53dbeb7fbca,Menu,Tasty strawberries - Custard,,,660,20,110,15,false,false,,
 8694c5e3-3f12-55b2-8bfb-e46b67c49baa,Menu,Tasty strawberries - Cocoa-hazelnut,,,870,20,130,30,false,false,,
-85c96fd4-5b2f-5ed4-81c7-a1a43528385a,Menu,Banana blast,,,1070,20,180,30,false,false,,
+85c96fd4-5b2f-5ed4-81c7-a1a43528385a,Menu,Banana blast,,,1070,20,180,30,false,false,,/images/menu/cora/045-banana-blast.webp
 395c99e6-b86c-5ee2-ba6a-1bc3bc1569b7,Menu,April 89 - Custard,,,760,20,140,15,false,false,,
 52d0c9b0-8665-58b0-ba16-f3ef09a0fa0b,Menu,April 89 - Cocoa-hazelnut,,,970,20,150,30,false,false,,
 59495dc1-2115-57fe-9cbf-acb91bcf4b59,Menu,13-inch buckwheat crepe,,,320,15,50,10,false,false,,
 b4cb23ab-231d-5a9b-b5b4-05a7f9c67262,Menu,13-inch plain crepe,,,360,15,60,10,false,false,,
 f807e708-b33c-5606-8a90-558f31b4c778,Menu,13-inch cocoa crepe,,,560,20,90,15,false,false,,
-a33e4ce4-6de7-57a5-8950-f798c0484fba,Menu,Triple chocolate,,,1470,25,250,45,false,false,,
-14a5740f-2bbd-5b02-ba3b-23677933c7e0,Menu,Strawberry-banana,,,1080,25,220,15,false,false,,
-6f42c151-6426-5ad5-ae86-033639ba2ceb,Menu,Blueberry fields,,,1100,25,190,30,false,false,,
+a33e4ce4-6de7-57a5-8950-f798c0484fba,Menu,Triple chocolate,,,1470,25,250,45,false,false,,/images/menu/cora/051-triple-chocolate.webp
+14a5740f-2bbd-5b02-ba3b-23677933c7e0,Menu,Strawberry-banana,,,1080,25,220,15,false,false,,/images/menu/cora/052-strawberry-banana.webp
+6f42c151-6426-5ad5-ae86-033639ba2ceb,Menu,Blueberry fields,,,1100,25,190,30,false,false,,/images/menu/cora/053-blueberry-fields.webp
 f0582da6-9fbc-5d5e-a1ac-306cf9cc7d4f,Menu,Sunshine panini-crêpe with bacon,,,860,40,90,40,false,false,,
 5c3928f7-a0c5-517a-a29d-6d22888899d3,Menu,Sunshine panini-crêpe with ham,,,850,45,90,35,false,false,,
 0f9819dc-d9e8-5e98-94bd-f36b379fb25e,Menu,The Boss' favourite,,,1250,60,70,80,false,false,,
 ed902de2-4c14-5c5a-b87c-a05916310168,Menu,Spinach and cheddar,,,830,40,70,45,false,false,,
-c104419b-16e8-5f9e-87cb-47a0257a4505,Menu,Buckwheat blessing,,,1500,50,140,90,false,false,,
+c104419b-16e8-5f9e-87cb-47a0257a4505,Menu,Buckwheat blessing,,,1500,50,140,90,false,false,,/images/menu/cora/058-buckwheat-blessing.webp
 6e8c537d-c551-561d-8744-103150075852,Menu,Spinach and cheddar,,,1110,40,90,70,false,false,,
 787a02a5-6545-53d5-8fab-3b551e38c105,Menu,Chorizo sausage and goat cheese,,,1190,45,90,70,false,false,,
 20d89884-4762-5ea0-8fa1-f08f294d0255,Menu,Western-cheddar,,,1210,50,90,70,false,false,,
-b0439525-409b-55bd-bd85-d26e67826389,Menu,Cora's Special,,,1180,50,90,70,false,false,,
-8723e698-ebe8-5e70-b055-bcf331c26018,Menu,Jo construction,,,1140,40,45,90,false,false,,
-b516cb0c-967f-5899-94a3-20347bfd16ca,Menu,Peggy's poached,,,460,30,70,10,false,false,,
+b0439525-409b-55bd-bd85-d26e67826389,Menu,Cora's Special,,,1180,50,90,70,false,false,,/images/menu/cora/061-coras-special.webp
+8723e698-ebe8-5e70-b055-bcf331c26018,Menu,Jo construction,,,1140,40,45,90,false,false,,/images/menu/cora/062-jo-construction.webp
+b516cb0c-967f-5899-94a3-20347bfd16ca,Menu,Peggy's poached,,,460,30,70,10,false,false,,/images/menu/cora/063-peggys-poached.webp
 e617f306-2eb7-56f8-9f7b-a00f8d4efdd4,Menu,Gargantuan Breakfast(1) (Hors-Quebec),,,1280,60,90,80,false,false,,
 d4294f91-52c1-54c6-8fba-742d85f6778e,Menu,Festin Gargantua(1) (Quebec),,,1530,60,120,90,false,false,,
 a4902a41-ccd7-5ec8-a02f-c58e6e7373c8,Menu,"2 eggs, potatoes",,,500,15,35,35,false,false,,
@@ -75,15 +75,15 @@ b8f94e72-2f0c-545a-ace6-41736e03c918,Menu,Caramelized onions,,,80,0,10,5,false,f
 a92a3183-b673-5627-9ed7-937ac5bc6858,Menu,Mushrooms,,,60,0,0,5,false,false,,
 d6ce51de-343e-5249-9d18-194418daba26,Menu,Three toppings,,,290,15,15,20,false,false,,
 0f1d4a81-3789-59ff-9a47-23ee27ef14c2,Menu,Poutine-style,,,380,15,5,30,false,false,,
-ada07873-3782-5b9e-a773-c23b50b06d96,Menu,Marshmallow cookie treat for Justin,,,1240,25,170,50,false,false,,
+ada07873-3782-5b9e-a773-c23b50b06d96,Menu,Marshmallow cookie treat for Justin,,,1240,25,170,50,false,false,,/images/menu/cora/076-marshmallow-cookie-treat-for-justin.webp
 cd45ce71-eacd-5023-b483-c22af6468c5d,Menu,Mountain of banana-chocolate waffle for Adam,,,980,25,130,45,false,false,,
 007e23b4-d88d-596c-bab4-f1a51c6e187c,Menu,Mountain of banana-caramel waffle for Adam,,,1000,25,140,40,false,false,,
-f6718252-f5cb-50ec-9282-ec7bd326918d,Menu,Paul wants it all,,,850,25,110,40,false,false,,
-c20658b7-93d4-53f6-aaaa-b3ea35b79348,Menu,The Club's youngest,,,1060,30,130,50,false,false,,
-ccf1bdef-ab70-5a1e-8628-25eb1044b7ef,Menu,Strawberry avalanche for Fannie,,,710,20,70,40,false,false,,
+f6718252-f5cb-50ec-9282-ec7bd326918d,Menu,Paul wants it all,,,850,25,110,40,false,false,,/images/menu/cora/079-paul-wants-it-all.webp
+c20658b7-93d4-53f6-aaaa-b3ea35b79348,Menu,The Club's youngest,,,1060,30,130,50,false,false,,/images/menu/cora/080-the-clubs-youngest.webp
+ccf1bdef-ab70-5a1e-8628-25eb1044b7ef,Menu,Strawberry avalanche for Fannie,,,710,20,70,40,false,false,,/images/menu/cora/081-strawberry-avalanche-for-fannie.webp
 1a8af708-574a-5ecd-b49a-14fb46bfce60,Menu,Jessica born in 89 cocoa-hazelnut,,,1010,25,120,50,false,false,,
-13df4321-abfd-5faf-b6ec-7f050136618a,Menu,Rosemary's Sunday,,,970,30,130,40,false,false,,
-37026984-931e-551f-9abf-b684087e3501,Menu,Louis the undecided,,,1020,25,120,50,false,false,,
+13df4321-abfd-5faf-b6ec-7f050136618a,Menu,Rosemary's Sunday,,,970,30,130,40,false,false,,/images/menu/cora/083-rosemarys-sunday.webp
+37026984-931e-551f-9abf-b684087e3501,Menu,Louis the undecided,,,1020,25,120,50,false,false,,/images/menu/cora/084-louis-the-undecided.webp
 80f5c59f-d975-5089-a5d6-fbabce877dfa,Menu,Choice - pulled ham,,,100,10,5,5,false,false,,
 04d85a6f-cf3f-57a4-9b74-fe9be8319077,Menu,Pulled ham and asparagus (2 eggs),,,1180,50,120,80,false,false,,
 814d087c-949c-5fbe-8dc0-9e373c7b1d2e,Menu,Prosciutto and sun-dried tomatoes (2 eggs),,,1040,35,130,60,false,false,,
@@ -93,19 +93,19 @@ ccf1bdef-ab70-5a1e-8628-25eb1044b7ef,Menu,Strawberry avalanche for Fannie,,,710,
 d1662762-ded4-5e55-976f-c9f7951c9cbd,Menu,Smoked salmon (2 eggs),,,1080,40,110,70,false,false,,
 91c467e4-d639-5349-bc4c-9adc18c91ed4,Menu,"Steak lover with peppers, green onions, (2 eggs)",,,1180,50,110,70,false,false,,
 9aede16e-9e69-59b1-a2d6-f29f7735c076,Menu,"Tomatoes, bacon and green onions (2 eggs)",,,1250,40,110,90,false,false,,
-99806260-fd35-587b-9b44-4a80fdb43ac8,Menu,Louis' ham ben,,,1140,30,140,60,false,false,,
+99806260-fd35-587b-9b44-4a80fdb43ac8,Menu,Louis' ham ben,,,1140,30,140,60,false,false,,/images/menu/cora/094-louis-ham-ben.webp
 9540ed6b-b63e-5bc8-84d2-6bf693b9c22b,Menu,Paul's smoked salmon ben,,,980,30,130,50,false,false,,
 9732ff12-38dc-5d00-871a-3059a7bf0949,Menu,Halloumi-chorizo sausage,,,1060,35,70,70,false,false,,
 df81b9f9-7def-5acb-b56a-76e224b2d33b,Menu,Montreal smoked meat,,,1180,50,60,80,false,false,,
 debf54e1-83ea-56a5-b009-c929b06bcbe8,Menu,10 star,,,1200,45,70,80,false,false,,
-d13576fa-0044-51d3-85e8-bf76095e5580,Menu,Burger in a skillet,,,1140,45,60,80,false,false,,
+d13576fa-0044-51d3-85e8-bf76095e5580,Menu,Burger in a skillet,,,1140,45,60,80,false,false,,/images/menu/cora/099-burger-in-a-skillet.webp
 096f22ad-404e-59d6-90ac-5cb98fdc1dc2,Menu,The Vegeterian,,,940,25,80,60,false,false,,
 7d85e3de-852e-53e9-bfda-4a3fcf78fba3,Menu,Theo's,,,880,35,45,60,false,false,,
 793b0d20-a463-50d4-95e4-6b69b97a7dee,Menu,Theo's(1) (egg white option),,,740,35,50,45,false,false,,
-fa79d4c0-b15d-5665-a706-17b136134118,Menu,Western,,,720,35,45,45,false,false,,
+fa79d4c0-b15d-5665-a706-17b136134118,Menu,Western,,,720,35,45,45,false,false,,/images/menu/cora/103-western.webp
 148d25b3-128c-5f42-8e46-82738e62d847,Menu,Western(1) (egg white option),,,530,35,45,25,false,false,,
 50c3e08d-01dd-5262-be1b-b26c2641e122,Menu,Gigi (with gluten free bread),,,760,35,110,20,false,false,,
-72c40b68-1dc3-526f-bdce-6b7dad777fd8,Menu,Smoked salmon,,,700,35,40,45,false,false,,
+72c40b68-1dc3-526f-bdce-6b7dad777fd8,Menu,Smoked salmon,,,700,35,40,45,false,false,,/images/menu/cora/106-smoked-salmon.webp
 f1f3fd6b-69fe-526b-9f62-140a46e6eb53,Menu,Smoked salmon(1) (egg white option),,,540,35,40,30,false,false,,
 dbd04fbf-0a4c-53eb-9a04-df82eb021a0a,Menu,"Goat cheese, tomatoes, bacon",,,840,35,40,60,false,false,,
 f215c8f0-116a-5198-a4d1-7990c326185c,Menu,"Goat cheese, tomatoes, bacon(1) (egg white)",,,670,35,40,45,false,false,,
@@ -115,30 +115,30 @@ fa70ddda-2c99-59d6-beaf-9a75a52c04e1,Menu,10 star,,,1100,45,50,80,false,false,,
 03f34fb9-cb0a-5a67-9462-080cde017ed6,Menu,Spinach and cheddar(1) (egg white option),,,570,30,40,35,false,false,,
 b56be7a1-1509-5c0d-bf38-44ad913aada1,Menu,Smoked meat waffle sandwich with potatoes,,,1070,40,110,50,false,false,,
 24948423-d52e-51cf-baab-4a5c6c0e1843,Menu,Smoked meat panini with salad,,,1130,45,130,50,false,false,,
-87310793-4a07-5098-9c06-8a9fb71cad3b,Menu,Smoked meat panini with potatoes,,,1110,50,80,70,false,false,,
+87310793-4a07-5098-9c06-8a9fb71cad3b,Menu,Smoked meat panini with potatoes,,,1110,50,80,70,false,false,,/images/menu/cora/114-smoked-meat-panini-with-potatoes.webp
 60a1f881-d653-50d6-b6e7-00ec515c3329,Menu,Tuna melt with salad,,,1170,60,100,60,false,false,,
 bd4ab61b-1784-5be4-b8e1-3f20d5a5f6ae,Menu,Tuna melt with potatoes,,,800,45,70,40,false,false,,
 f3994e1e-c772-5279-91f6-2f071eeae138,Menu,Nacho grilled cheese with salad,,,910,50,90,40,false,false,,
-fc1c09c2-027d-5f8c-8117-2d49bacc71f9,Menu,Nacho grilled cheese with potatoes,,,750,40,50,45,false,false,,
+fc1c09c2-027d-5f8c-8117-2d49bacc71f9,Menu,Nacho grilled cheese with potatoes,,,750,40,50,45,false,false,,/images/menu/cora/118-nacho-grilled-cheese-with-potatoes.webp
 4401d9f7-a110-508a-b500-a98cb4a5e84a,Menu,Pizza grilled cheese with salad,,,780,20,100,20,false,false,,
 a8254849-285b-5491-bf50-efe007f7e8e9,Menu,Pizza grilled cheese with potatoes,,,820,20,70,35,false,false,,
 cd034df8-4905-52fa-8d9c-7aecaef039cf,Menu,Bagel and lox with fruit,,,710,30,110,20,false,false,,
-e624ebb0-870f-5501-8356-99b94786dc5d,Menu,Salty sunrise,,,850,45,80,40,false,false,,
+e624ebb0-870f-5501-8356-99b94786dc5d,Menu,Salty sunrise,,,850,45,80,40,false,false,,/images/menu/cora/122-salty-sunrise.webp
 a45ae34e-1773-55b1-94d2-f504bc2610d1,Menu,Salty sunrise - Hollandaise sauce,,,890,45,80,45,false,false,,
-4f760a82-8bab-55c4-837a-bb8005261b26,Menu,Swicy halloumi,,,950,45,90,45,false,false,,
+4f760a82-8bab-55c4-837a-bb8005261b26,Menu,Swicy halloumi,,,950,45,90,45,false,false,,/images/menu/cora/124-swicy-halloumi.webp
 1baae18f-3729-5690-af7a-ef8f292377de,Menu,Swicy halloumi - Hollandaise sauce,,,1090,45,100,60,false,false,,
-0fc8459e-124b-5109-b229-a65daaefca1b,Menu,Home sweet home,,,1130,60,90,60,false,false,,
+0fc8459e-124b-5109-b229-a65daaefca1b,Menu,Home sweet home,,,1130,60,90,60,false,false,,/images/menu/cora/126-home-sweet-home.webp
 7c45d12a-b03f-5ce6-8bfd-831a6d1b9cad,Menu,Home sweet home - Pizza sauce,,,1280,60,90,70,false,true,,
-65a82021-8b25-5971-9c15-17d3e80a77fe,Menu,The Vespa,,,750,35,80,30,false,false,,
+65a82021-8b25-5971-9c15-17d3e80a77fe,Menu,The Vespa,,,750,35,80,30,false,false,,/images/menu/cora/128-the-vespa.webp
 a3f31102-78a9-55dd-a54c-f55ee3b8fa72,Menu,The Vespa - Hollandaise sauce,,,870,40,80,40,false,false,,
-5cd1731b-9984-5645-b004-d0a6f334ca13,Menu,Peach treat,,,1490,40,150,80,false,false,,
-91f52ccb-076e-56e3-82ef-e0d24650c224,Menu,Breakfast tacos,,,1090,40,90,70,false,false,,
-8a06f1bc-c28f-53c1-ad1e-507006ffc7ef,Menu,Carnivore poutine,,,1310,70,70,90,false,false,,
-fc4c4058-15e6-51c8-bd3e-563f79f4b938,Menu,Breakfast poutine,,,1460,45,80,110,false,false,,
-2793b0e0-c232-52f5-9aaa-492add2fe1ab,Menu,The Club,,,1390,70,90,90,false,false,,
-09bc715c-726d-52ff-9261-797d7ed66ce4,Menu,Brunch burger,,,1270,60,80,80,false,false,,
-f6a9e4fe-33a3-5953-9bb8-fcdbbe0b1848,Menu,Burrito crêpe,,,1310,45,120,70,false,false,,
-2e1d8d8f-e9e9-5d62-9ef3-8b0cef6b6a1a,Menu,Morning hot-dogs,,,1130,45,80,60,false,false,,
+5cd1731b-9984-5645-b004-d0a6f334ca13,Menu,Peach treat,,,1490,40,150,80,false,false,,/images/menu/cora/130-peach-treat.webp
+91f52ccb-076e-56e3-82ef-e0d24650c224,Menu,Breakfast tacos,,,1090,40,90,70,false,false,,/images/menu/cora/131-breakfast-tacos.webp
+8a06f1bc-c28f-53c1-ad1e-507006ffc7ef,Menu,Carnivore poutine,,,1310,70,70,90,false,false,,/images/menu/cora/132-carnivore-poutine.webp
+fc4c4058-15e6-51c8-bd3e-563f79f4b938,Menu,Breakfast poutine,,,1460,45,80,110,false,false,,/images/menu/cora/133-breakfast-poutine.webp
+2793b0e0-c232-52f5-9aaa-492add2fe1ab,Menu,The Club,,,1390,70,90,90,false,false,,/images/menu/cora/134-the-club.webp
+09bc715c-726d-52ff-9261-797d7ed66ce4,Menu,Brunch burger,,,1270,60,80,80,false,false,,/images/menu/cora/135-brunch-burger.webp
+f6a9e4fe-33a3-5953-9bb8-fcdbbe0b1848,Menu,Burrito crêpe,,,1310,45,120,70,false,false,,/images/menu/cora/136-burrito-crepe.webp
+2e1d8d8f-e9e9-5d62-9ef3-8b0cef6b6a1a,Menu,Morning hot-dogs,,,1130,45,80,60,false,false,,/images/menu/cora/137-morning-hot-dogs.webp
 dfbc3966-9d6e-5e02-8ed6-3102faeca66d,Menu,Morning panini-crêpe bacon,,,710,35,45,40,false,false,,
 c2aebf71-d185-5238-b7d9-0faaa89d216d,Menu,Morning panini-crêpe ham,,,990,45,80,50,false,false,,
 81348199-c949-5288-8917-3ecbd0c85f4c,Menu,Daily oatmeal,,,530,10,90,15,false,false,,
@@ -149,11 +149,11 @@ fd9eb44e-d759-5642-8d5d-42f60d984b88,Menu,"2 eggs, 2 strips of bacon, 2 blueberr
 e5a7449a-bd7d-52a3-9355-1dcd6fd9c4c1,Menu,"2 eggs, sausage",,,760,25,40,60,false,false,,
 9a79edf9-49c9-57cc-83ac-d92830145fc0,Menu,"2 eggs, turkey sausages",,,570,25,35,40,false,false,,
 97df3924-777b-5ce1-87ed-3c0afb246dd2,Menu,"2 eggs, plant-based breakfast sausage patty",,,580,20,35,40,false,false,,
-e4ca4c83-8b8f-5eeb-a4f7-94f82d7cbc3b,Menu,2 eggs with fruit,,,350,15,45,15,false,false,,
+e4ca4c83-8b8f-5eeb-a4f7-94f82d7cbc3b,Menu,2 eggs with fruit,,,350,15,45,15,false,false,,/images/menu/cora/148-2-eggs-with-fruit.webp
 e2b19be9-8366-5eb8-a305-1cc78c0beb83,Menu,Early Bird Omelette - calories,,,540,20,40,35,false,false,,
 62d8f320-c3c0-5b6b-a53e-5d7d658c0159,Menu,Early Bird Omelette + calories,,,820,30,40,50,false,false,,
 4074df91-fddc-5a13-81e7-6476e3e7a97f,Menu,Apple-grape juice,,,130,0,30,0,false,false,,
-f4ffe6b1-22a9-5e0c-8012-abc179ee65fa,Menu,Apple juice,,,130,0,31,0,false,false,,
+f4ffe6b1-22a9-5e0c-8012-abc179ee65fa,Menu,Apple juice,,,130,0,31,0,false,false,,/images/menu/cora/152-apple-juice.webp
 d3efeadf-c236-58cd-b9ba-3ca9d22a9cd0,Menu,Glass of milk,,,120,10,10,5,false,false,,
 f5716775-2e3b-56af-a19e-4d916ceb5a3c,Menu,Waffle fruits and english cream,,,330,5,70,5,false,false,,
 213f13bd-0d3d-54a1-bfdd-fb0fd3917077,Menu,Pancakes with fruits,,,570,15,120,5,false,false,,
@@ -178,16 +178,16 @@ bf755574-2c2e-5f26-87c6-35be4ebece5c,Menu,2 eggs plant-based breakfast sausage p
 ae48cf8f-47e3-5ac4-b5a1-17ea1cee741d,Menu,2 eggs bacon chocolate chip pancake,,,800,25,70,50,false,false,,
 bb733d47-ead1-57f5-9225-10cc7905b02c,Menu,Whole wheat bread,,,90,5,15,0,false,false,,
 165a0cf1-d343-5493-989a-8293ccd43e5d,Menu,Multigrain bread,,,100,5,15,0,false,false,,
-05997929-95f6-5ca1-8914-4d4595a9dc44,Menu,English cream Cora Style,,,140,5,15,5,false,false,,
-ba30a503-7b19-5776-9e13-0be80373a66c,Menu,Hollandaise sauce,,,330,5,15,30,false,false,,
+05997929-95f6-5ca1-8914-4d4595a9dc44,Menu,English cream Cora Style,,,140,5,15,5,false,false,,/images/menu/cora/177-english-cream-cora-style.webp
+ba30a503-7b19-5776-9e13-0be80373a66c,Menu,Hollandaise sauce,,,330,5,15,30,false,false,,/images/menu/cora/178-hollandaise-sauce.webp
 021f3dc1-8cdf-5063-b21a-130659ac8647,Menu,Single portion of maple syrup,,,70,0,20,0,false,false,,
 cca0b215-c1c5-5f00-8757-25ed1c4580ed,Menu,Salted caramel,,,440,0,80,15,false,false,,
-7183df75-2135-5439-9156-4549e0deea9f,Menu,Custard,,,170,5,30,5,false,false,,
-6fb0e5e3-8ea1-5674-a0e7-9e56c30529ef,Menu,Cocoa-hazelnut custard,,,380,5,45,20,false,false,,
-a0634a97-f725-56a2-a9a9-d706d427cc09,Menu,Cocoa-hazelnut spread,,,790,10,100,40,false,false,,
+7183df75-2135-5439-9156-4549e0deea9f,Menu,Custard,,,170,5,30,5,false,false,,/images/menu/cora/181-custard.webp
+6fb0e5e3-8ea1-5674-a0e7-9e56c30529ef,Menu,Cocoa-hazelnut custard,,,380,5,45,20,false,false,,/images/menu/cora/182-cocoa-hazelnut-custard.webp
+a0634a97-f725-56a2-a9a9-d706d427cc09,Menu,Cocoa-hazelnut spread,,,790,10,100,40,false,false,,/images/menu/cora/183-cocoa-hazelnut-spread.webp
 5e1289f2-3f84-5116-b70b-c73193d2d2c3,Menu,Egg,,,90,5,0,5,false,false,,
 9d932272-2ddc-5ec3-9524-c82abecd821d,Menu,Canadian peameal bacon (Hors-Quebec),,,130,15,0,5,false,false,,
-4fcef578-9c5b-574a-9885-97898bf778ca,Menu,Potatoes,,,300,5,30,20,false,false,,
+4fcef578-9c5b-574a-9885-97898bf778ca,Menu,Potatoes,,,300,5,30,20,false,false,,/images/menu/cora/186-potatoes.webp
 18895c0e-995c-5614-b445-fc0e0d968194,Menu,Creamy cauliflower and leek soup,,,40,0,5,5,false,false,,
 7cca8c44-e522-5819-91f2-d921c18e3f81,Menu,Carrot and cantaloup soup,,,80,0,15,5,false,false,,
 d045f170-5b39-5266-a95f-a7dfaa0297bd,Menu,Chicken and noodle soup,,,90,5,10,5,false,false,,
@@ -211,13 +211,13 @@ ea9043c1-e079-5eb5-91a3-1461cabd11de,Menu,Lunch poutine chicken breast,,,1360,50
 7fb000f4-7c10-5c43-9b4e-b336ccabc5ac,Menu,Aurélie's salad chicken breast,,,800,40,45,50,false,false,,
 7ed67d59-ec29-52f1-b307-bb84ff498327,Menu,Aurélie's salad smoked salmon,,,820,35,45,60,false,false,,
 1b854ed3-ec89-5a2a-a3d7-f61cff464281,Menu,Aurélie's salad tuna,,,820,50,45,50,false,false,,
-649ebf5d-418b-51f6-8013-458a29397766,Menu,Potatoes,,,450,5,45,30,false,false,,
+649ebf5d-418b-51f6-8013-458a29397766,Menu,Potatoes,,,450,5,45,30,false,false,,/images/menu/cora/186-potatoes.webp
 3fa48fcb-06fd-5d84-b76c-eb2ba8b5d25a,Menu,Gigi omelette,,,290,25,15,15,false,false,,
-b3130c11-cbf5-5417-90ee-09c46962cb78,Menu,Spinach and cheddar omelette,,,430,25,5,35,false,false,,
+b3130c11-cbf5-5417-90ee-09c46962cb78,Menu,Spinach and cheddar omelette,,,430,25,5,35,false,false,,/images/menu/cora/211-spinach-and-cheddar-omelette.webp
 00fe0bca-972b-5c80-9168-6e91c6c8e8d0,Menu,Theo omelette,,,580,30,15,40,false,false,,
-76ab26cb-03e0-5edf-bf86-92923bf03c68,Menu,Western omelette,,,400,30,15,25,false,false,,
+76ab26cb-03e0-5edf-bf86-92923bf03c68,Menu,Western omelette,,,400,30,15,25,false,false,,/images/menu/cora/213-western-omelette.webp
 9b128aaa-d870-5214-896c-ed8fad55342f,Menu,Goat cheese and bacon omelette,,,530,30,5,40,false,false,,
-01ebc325-e5c9-5202-a1f7-37bee7afdfbd,Menu,10 star omelette,,,780,40,15,60,false,false,,
+01ebc325-e5c9-5202-a1f7-37bee7afdfbd,Menu,10 star omelette,,,780,40,15,60,false,false,,/images/menu/cora/215-10-star-omelette.webp
 8ea520e1-a5f7-54c1-b23c-4879095e5cf2,Menu,S'mores waffles,,,440,5,80,10,false,false,,
 97531d8c-c1cb-5d9e-a65f-dd1ef1f50ceb,Menu,Fruit waffle,,,280,5,60,5,false,false,,
 8490bfdc-a97a-5b1a-86e1-7c2698111713,Menu,Strawberry waffle,,,260,5,50,5,false,false,,
@@ -225,7 +225,7 @@ bfa92611-e3be-5852-814e-357b5490a1d2,Menu,Cocoa-hazelnut waffle,,,380,5,80,5,fal
 a09e3a3d-f88e-5d7b-8581-bf553185e31b,Menu,Banana and Salted Caramel waffle,,,390,5,80,5,false,false,,
 634db8b0-1de8-5794-809e-5261ad206be7,Menu,Plain pancakes,,,450,10,90,5,false,false,,
 675a8614-d00f-5675-b069-89649157fadd,Menu,Blueberry Fields pancakes,,,480,10,90,5,false,false,,
-f13f3075-fe17-5a49-99dc-ed6facf83c5f,Menu,Triple Chocolate pancakes,,,710,15,120,20,false,false,,
+f13f3075-fe17-5a49-99dc-ed6facf83c5f,Menu,Triple Chocolate pancakes,,,710,15,120,20,false,false,,/images/menu/cora/223-triple-chocolate-pancakes.webp
 97e2ae71-afd6-56a2-8bb7-1c45cbb2cfc9,Menu,Choice - Bacon,,,110,5,0,10,false,false,,
 b920a8ba-2b3c-54c9-a077-c245e5a8d32d,Menu,Choice - Sausages,,,270,5,5,25,false,false,,
 498b98e2-a8c6-5efd-bba5-218ea4d6a760,Menu,Choice - Turkey Sausages,,,80,10,0,5,false,false,,

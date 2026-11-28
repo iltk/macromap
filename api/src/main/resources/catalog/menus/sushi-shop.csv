@@ -1,11 +1,11 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
 d9923fb6-3b50-5e18-ae47-75935c96e9f8,Appetizers & Salads,Imperial Rolls (2 rolls),,,280,6,30,12,false,false,,
 4de82fee-11bc-5176-b911-ee08ba1984f2,Appetizers & Salads,Popcorn Shrimp (2 pcs),,,200,17,18,7,false,false,,
-3885ec80-48c3-5768-8e24-29fe3c0683cc,Appetizers & Salads,Shrimp Tempura (3 pcs),,,180,8,18,8,false,false,,
+3885ec80-48c3-5768-8e24-29fe3c0683cc,Appetizers & Salads,Shrimp Tempura (3 pcs),,,180,8,18,8,false,false,,/images/menu/sushi-shop/003-shrimp-tempura-3-piece.webp
 4096a5c7-d6f9-5886-b8d9-515435ad453d,Appetizers & Salads,Wakame Salad (Regular Miso Soup),,,120,10,6,7,false,false,,
-36a4ef93-f60a-51c6-a61a-f371c984173b,Appetizers & Salads,Edamame Beans,,,200,16,18,6,false,false,,
-85db1038-2a9c-5612-951f-0d6435039115,Appetizers & Salads,Karaage Chicken (6 pcs),,,330,17,18,21,false,false,,
-a50774a2-db0c-5aab-baad-2bb7e479cf05,Appetizers & Salads,Crispy Tuna Tartare Bites,,,130,21,6,2,false,false,,
+36a4ef93-f60a-51c6-a61a-f371c984173b,Appetizers & Salads,Edamame Beans,,,200,16,18,6,false,false,,/images/menu/sushi-shop/005-edamame-beans.webp
+85db1038-2a9c-5612-951f-0d6435039115,Appetizers & Salads,Karaage Chicken (6 pcs),,,330,17,18,21,false,false,,/images/menu/sushi-shop/006-karaage-chicken-6-piece.webp
+a50774a2-db0c-5aab-baad-2bb7e479cf05,Appetizers & Salads,Crispy Tuna Tartare Bites,,,130,21,6,2,false,false,,/images/menu/sushi-shop/007-crispy-tuna-tartare-bites.webp
 fab4d7fa-4788-5f41-9a66-2ccce6abcefb,Appetizers & Salads,Crispy Tuna Tartare Bites (2 pcs),,,260,42,12,4,false,false,,
 cb1fa27d-833a-5048-bd00-77fdce4800c8,Appetizers & Salads,Crispy Salmon Tartare Bites,,,160,16,6,6,false,false,,
 80658521-c477-521d-9051-b7d60cdac166,Appetizers & Salads,Crispy Salmon Tartare Bites (2 pcs),,,320,32,12,12,false,false,,
@@ -13,57 +13,57 @@ cb1fa27d-833a-5048-bd00-77fdce4800c8,Appetizers & Salads,Crispy Salmon Tartare B
 a29fc1b1-528d-5566-940c-249e8af31e9d,INARI / 2 pcs,Vegetarian Inari (brown rice),,,190,6,26,6,false,false,,
 b0e30740-4c57-5011-a90f-be50eccad416,INARI / 2 pcs,Salmon Inari,,,200,11,22,8,false,false,,
 550be7f5-2326-5156-b434-afaaf8c6de13,INARI / 2 pcs,Tuna Inari,,,190,13,22,5,false,false,,
-f23a40ec-c987-5d47-a72b-246f4b7555f4,NIGIRI & SASHIMI / 2 pcs,Syake Nigiri,,,80,7,8,2,false,false,,
+f23a40ec-c987-5d47-a72b-246f4b7555f4,NIGIRI & SASHIMI / 2 pcs,Syake Nigiri,,,80,7,8,2,false,false,,/images/menu/sushi-shop/015-syake-nigiri.webp
 39a85a6c-8c01-5898-8e92-41cb30403855,NIGIRI & SASHIMI / 2 pcs,Syake Nigiri (brown rice),,,100,7,10,2.5,false,false,,
 d4a6aedc-e86c-5811-9585-6b5de3387fc2,NIGIRI & SASHIMI / 2 pcs,Syake Sashimi,,,45,6,0,2,false,false,,
-243c771e-abed-5b8f-b702-03e5dd9fa0c2,NIGIRI & SASHIMI / 2 pcs,Kunsei Syake Nigiri,,,50,4,8,0.5,false,false,,
+243c771e-abed-5b8f-b702-03e5dd9fa0c2,NIGIRI & SASHIMI / 2 pcs,Kunsei Syake Nigiri,,,50,4,8,0.5,false,false,,/images/menu/sushi-shop/018-kunsei-syake-nigiri.webp
 1852c033-98c0-5dba-852f-4b544304eb1d,NIGIRI & SASHIMI / 2 pcs,Kunsei Syake Nigiri (brown rice),,,70,4,10,1,false,false,,
 e18b7fe7-b81a-5dfa-be19-3deedffa604a,NIGIRI & SASHIMI / 2 pcs,Ebi Nigiri,,,50,3,8,0.2,false,false,,
 4bb82ebb-f5aa-5583-9b8b-f19af73775c3,NIGIRI & SASHIMI / 2 pcs,Ebi Nigiri (brown rice),,,70,4,10,0.5,false,false,,
-0a59459d-cc84-5382-b402-361112afa527,NIGIRI & SASHIMI / 2 pcs,Maguro Nigiri,,,70,7,8,0.3,false,false,,
+0a59459d-cc84-5382-b402-361112afa527,NIGIRI & SASHIMI / 2 pcs,Maguro Nigiri,,,70,7,8,0.3,false,false,,/images/menu/sushi-shop/022-maguro-nigiri.webp
 f1efc388-5786-5e5d-8608-dd58721046de,NIGIRI & SASHIMI / 2 pcs,Maguro Nigiri (brown rice),,,80,7,10,0.5,false,false,,
-30b312c7-6d09-5bbf-ae30-2bcf9e27c9b7,HOSOMAKI / 6 pcs,Avocado,,,160,4,20,8,false,false,,
+30b312c7-6d09-5bbf-ae30-2bcf9e27c9b7,HOSOMAKI / 6 pcs,Avocado,,,160,4,20,8,false,false,,/images/menu/sushi-shop/024-avocado.webp
 01098c17-e3a6-5f72-a5e4-564875453a51,HOSOMAKI / 6 pcs,Avocado (brown rice),,,160,3,18,9,false,false,,
-8487d5e7-de06-553b-906d-003850f72b80,HOSOMAKI / 6 pcs,Kappa,,,90,3,18,1,false,false,,
+8487d5e7-de06-553b-906d-003850f72b80,HOSOMAKI / 6 pcs,Kappa,,,90,3,18,1,false,false,,/images/menu/sushi-shop/026-kappa.webp
 39b8f490-6611-5e42-b78e-28a58c873fa4,HOSOMAKI / 6 pcs,Kappa (brown rice),,,120,3,22,2,false,false,,
 888193a8-ce25-5388-8fcf-9de53974f726,HOSOMAKI / 6 pcs,Philly Kappa,,,130,4,18,4.5,false,false,,
 86f3f10f-c023-5087-9127-4400cc1012e3,HOSOMAKI / 6 pcs,Philly Kappa (brown rice),,,160,4,23,6,false,false,,
-abd32f23-054e-5055-978a-8a54d7425ba5,HOSOMAKI / 6 pcs,Akanasu,,,310,7,24,20,false,false,,
+abd32f23-054e-5055-978a-8a54d7425ba5,HOSOMAKI / 6 pcs,Akanasu,,,310,7,24,20,false,false,,/images/menu/sushi-shop/030-akanasu.webp
 8d43e594-2468-5574-a315-e2a507759cba,HOSOMAKI / 6 pcs,Akanasu (brown rice),,,340,7,28,21,false,false,,
 994da10c-6410-500a-9e5d-c654c541d633,HOSOMAKI / 6 pcs,Avocado Akanasu,,,370,8,27,26,false,false,,
 fe98ebea-5f6e-546b-88e0-97c84138b79b,HOSOMAKI / 6 pcs,Avocado Akanasu (brown rice),,,400,8,31,27,false,false,,
-326b26e2-59ee-5286-a48a-33e7b4d6136e,HOSOMAKI / 6 pcs,Syake,,,140,11,17,3.5,false,false,,
+326b26e2-59ee-5286-a48a-33e7b4d6136e,HOSOMAKI / 6 pcs,Syake,,,140,11,17,3.5,false,false,,/images/menu/sushi-shop/034-syake.webp
 492021fc-ab81-545e-9f91-ad5d093f7ea7,HOSOMAKI / 6 pcs,Syake (brown rice),,,170,11,22,4.5,false,false,,
-e13cde1e-baa9-5af0-a783-bb97bf7606e1,HOSOMAKI / 6 pcs,Syake Tempura,,,170,9,24,4,false,false,,
+e13cde1e-baa9-5af0-a783-bb97bf7606e1,HOSOMAKI / 6 pcs,Syake Tempura,,,170,9,24,4,false,false,,/images/menu/sushi-shop/036-syake-tempura.webp
 18bd779f-78b3-597f-9c1a-771979b60d3c,HOSOMAKI / 6 pcs,Syake Tempura (brown rice),,,200,10,28,5,false,false,,
-8f491507-12e6-5f1e-9e1b-8e7fa08f8042,HOSOMAKI / 6 pcs,Tekka,,,130,12,17,1.5,false,false,,
+8f491507-12e6-5f1e-9e1b-8e7fa08f8042,HOSOMAKI / 6 pcs,Tekka,,,130,12,17,1.5,false,false,,/images/menu/sushi-shop/038-tekka.webp
 a44e38bd-aa02-5d47-a3e4-5f000ae8da10,HOSOMAKI / 6 pcs,Tekka (brown rice),,,160,13,22,2.5,false,false,,
-fb756800-53bf-5a59-b082-da1edf44b19a,HOSOMAKI / 6 pcs,Tekka Tempura,,,160,11,24,2.5,false,false,,
+fb756800-53bf-5a59-b082-da1edf44b19a,HOSOMAKI / 6 pcs,Tekka Tempura,,,160,11,24,2.5,false,false,,/images/menu/sushi-shop/040-tekka-tempura.webp
 b489664c-d486-57ca-bf02-8b653db23793,HOSOMAKI / 6 pcs,Tekka Tempura (brown rice),,,190,11,28,3,false,false,,
-2112df4f-e65d-57e5-8389-3dd983fe5b1e,MAKI / 8 pcs,California Classic,,,180,7,27,5,false,false,,
+2112df4f-e65d-57e5-8389-3dd983fe5b1e,MAKI / 8 pcs,California Classic,,,180,7,27,5,false,false,,/images/menu/sushi-shop/042-california-classic.webp
 11c1890e-3469-513e-bbda-6ae185c670dc,MAKI / 8 pcs,California Classic (brown rice),,,220,8,33,6,false,false,,
-4d27f052-39b0-5bfe-94b7-ca707494be6b,MAKI / 8 pcs,Teriyaki Chicken,,,270,6,34,12,false,false,,
+4d27f052-39b0-5bfe-94b7-ca707494be6b,MAKI / 8 pcs,Teriyaki Chicken,,,270,6,34,12,false,false,,/images/menu/sushi-shop/044-teriyaki-chicken.webp
 fe71072b-5190-523a-9057-6a6012219993,MAKI / 8 pcs,Teriyaki Chicken (brown rice),,,310,7,40,13,false,false,,
-78bcc2e5-098e-5943-bd20-c2afd3897edb,MAKI / 8 pcs,Vancouver,,,230,10,26,11,false,false,,
+78bcc2e5-098e-5943-bd20-c2afd3897edb,MAKI / 8 pcs,Vancouver,,,230,10,26,11,false,false,,/images/menu/sushi-shop/046-vancouver.webp
 7227fe94-ad44-5a83-8cdf-bedbaa9ca7b7,MAKI / 8 pcs,Vancouver (brown rice),,,270,11,31,12,false,false,,
-00dee46a-9735-5684-be1d-b8855cb04dd3,MAKI / 8 pcs,Twin Salmon,,,230,13,26,9,false,false,,
+00dee46a-9735-5684-be1d-b8855cb04dd3,MAKI / 8 pcs,Twin Salmon,,,230,13,26,9,false,false,,/images/menu/sushi-shop/048-twin-salmon.webp
 4bcaf1af-dc3a-56b4-9e49-018aa6ce952c,MAKI / 8 pcs,Twin Salmon (brown rice),,,270,13,32,10,false,false,,
-f64c5e1b-9fbc-57f1-925d-2dd5541e7a3c,MAKI / 8 pcs,Ebi Maki,,,190,9,30,4,false,false,,
+f64c5e1b-9fbc-57f1-925d-2dd5541e7a3c,MAKI / 8 pcs,Ebi Maki,,,190,9,30,4,false,false,,/images/menu/sushi-shop/050-ebi-maki.webp
 fd1efc7a-7a5a-5959-95e8-574faca417e0,MAKI / 8 pcs,Ebi Maki (brown rice),,,230,10,36,5,false,false,,
 3992a0ed-31ef-5773-b53b-83047e8cc1f5,MAKI / 8 pcs,911 (brown rice),,,240,12,36,5,false,false,,
-b50f39be-c96b-58a2-91ff-61520cd7a1c4,MAKI / 8 pcs,Dragon,,,320,10,40,13,false,false,,
+b50f39be-c96b-58a2-91ff-61520cd7a1c4,MAKI / 8 pcs,Dragon,,,320,10,40,13,false,false,,/images/menu/sushi-shop/053-dragon.webp
 dd2609c0-2226-589b-acce-d2da61ecc87b,MAKI / 8 pcs,Dragon (brown rice),,,360,11,46,13,false,false,,
-3340a573-40b7-5d08-b875-f8d12e5eeeb3,MAKI / 8 pcs,Tokyo,,,260,12,28,12,false,false,,
+3340a573-40b7-5d08-b875-f8d12e5eeeb3,MAKI / 8 pcs,Tokyo,,,260,12,28,12,false,false,,/images/menu/sushi-shop/055-tokyo.webp
 d3c66319-cd15-58db-abaa-eafb033a277b,MAKI / 8 pcs,Tokyo (brown rice),,,300,12,34,13,false,false,,
-e4a7f42d-092e-5cd0-976d-45d6874a104b,MAKI / 8 pcs,Sunkiss,,,270,15,25,11,false,false,,
+e4a7f42d-092e-5cd0-976d-45d6874a104b,MAKI / 8 pcs,Sunkiss,,,270,15,25,11,false,false,,/images/menu/sushi-shop/057-sunkiss.webp
 bfab8a5e-11af-51de-bc40-75352c7c7e8a,MAKI / 8 pcs,Sunkiss (brown rice),,,310,16,31,13,false,false,,
-feda78ae-add8-5554-b18d-5950c8c6f533,MAKI / 8 pcs,Black Mamba,,,400,20,37,18,false,false,,
+feda78ae-add8-5554-b18d-5950c8c6f533,MAKI / 8 pcs,Black Mamba,,,400,20,37,18,false,false,,/images/menu/sushi-shop/059-black-mamba.webp
 877e449e-c38a-5f46-8694-996ab2851046,MAKI / 8 pcs,Black Mamba (brown rice),,,440,21,43,19,false,false,,
-698fe860-e949-5802-8269-8b1f8da88878,MAKI / 8 pcs,Red Tiger,,,340,16,25,19,false,false,,
+698fe860-e949-5802-8269-8b1f8da88878,MAKI / 8 pcs,Red Tiger,,,340,16,25,19,false,false,,/images/menu/sushi-shop/061-red-tiger.webp
 a63e8c9f-c8e4-5eff-a5e6-b65a49e20d39,MAKI / 8 pcs,Red Tiger (brown rice),,,380,17,31,20,false,false,,
-ad36d283-bab8-5706-8f6c-094a8d1aae46,Blossom,Cherry Blossom 8 pcs,,,440,20,56,14,false,false,,
+ad36d283-bab8-5706-8f6c-094a8d1aae46,Blossom,Cherry Blossom 8 pcs,,,440,20,56,14,false,false,,/images/menu/sushi-shop/063-cherry-blossom-8-piece.webp
 a6c509e5-a07c-5223-90d0-cceccc89670f,Blossom,Cherry Blossom (brown rice) 8 pcs,,,480,20,62,15,false,false,,
-6c553040-5edd-56f2-8bb0-eaef16d98c13,Blossom,Volcano,,,650,31,56,32,false,false,,
+6c553040-5edd-56f2-8bb0-eaef16d98c13,Blossom,Volcano,,,650,31,56,32,false,false,,/images/menu/sushi-shop/065-volcano.webp
 ef923581-4d93-5603-987e-08355443fb0c,Blossom,Volcano (brown rice),,,720,32,67,34,false,false,,
 a4e4d50e-b733-5108-840f-d6f772d382e5,Blossom,Mini Volcano 4 pcs,,,190,8,15,9,false,false,,
 50788cec-27fb-5871-8572-a9e2caaa1ee4,Blossom,Mini Volcano (brown rice) 4 pcs,,,200,8,18,10,false,false,,
@@ -75,7 +75,7 @@ b5401527-ceeb-5d1d-bf13-17b6db90d5ae,Blossom,Phoenix 6 pcs,,,430,16,59,13,false,
 0be525dd-bd08-5eff-9d79-048da3b821a8,Blossom,Phoenix (brown rice) 6 pcs,,,470,17,65,14,false,false,,
 c2410f1b-ffbd-5c0f-89d7-eb43bfa73ca4,Blossom,Diablo,,,320,18,34,12,false,false,,
 98771d28-9171-5256-a75b-7a8a77facae5,Blossom,Diablo (brown rice),,,360,19,39,13,false,false,,
-b534f0fa-ab3c-5fef-9383-0b3d3c78a93d,)lack(,Sircocco,,,360,15,40,15,false,false,,
+b534f0fa-ab3c-5fef-9383-0b3d3c78a93d,)lack(,Sircocco,,,360,15,40,15,false,false,,/images/menu/sushi-shop/077-sircocco.webp
 d39a4eee-d553-5d1a-8d08-f9c604ad9cab,)lack(,Sircocco (brown rice),,,410,16,47,17,false,false,,
 14d8f0d0-2183-5eaa-a168-ee2cd3870678,)lack(,New Aburi,,,690,27,80,27,false,false,,
 87c51778-68d5-5c38-a4b6-25857dd54707,)lack(,New Aburi (brown rice),,,760,28,90,30,false,false,,
@@ -87,9 +87,9 @@ f80bd967-771c-5631-ae06-fbc6946edcb5,)lack(,New Mizu (brown rice),,,650,27,77,26
 d1b23fe7-262a-5f05-93a9-b5b4ebaf4142,SUMOMAKI / 5 pcs,Lion Roll (brown rice),,,390,7,44,19,false,false,,
 5d4044e3-b92f-58a9-94db-4545f87efec4,SUMOMAKI / 5 pcs,Dynamite Roll,,,230,7,29,10,false,false,,
 694b8965-e9ba-5b97-ab84-d1bfe8a1ce83,SUMOMAKI / 5 pcs,Dynamite Roll (brown rice),,,260,7,34,11,false,false,,
-09bbc3ce-cc44-5feb-b0b1-c03a528310a1,SUMOMAKI / 5 pcs,Salmon Kamikaze Roll,,,210,11,29,6,false,false,,
+09bbc3ce-cc44-5feb-b0b1-c03a528310a1,SUMOMAKI / 5 pcs,Salmon Kamikaze Roll,,,210,11,29,6,false,false,,/images/menu/sushi-shop/089-salmon-kamikaze-roll.webp
 3e805abe-6441-5219-ae3b-37592405773a,SUMOMAKI / 5 pcs,Salmon Kamikaze Roll (brown rice),,,250,12,34,7,false,false,,
-5e54ac21-913e-5ff7-a211-744a2096d7a4,SUMOMAKI / 5 pcs,Tuna Kamikaze Roll,,,200,12,29,4.5,false,false,,
+5e54ac21-913e-5ff7-a211-744a2096d7a4,SUMOMAKI / 5 pcs,Tuna Kamikaze Roll,,,200,12,29,4.5,false,false,,/images/menu/sushi-shop/091-tuna-kamikaze-roll.webp
 9c0c3b2c-303e-5009-8ff2-3ac501bac4c6,SUMOMAKI / 5 pcs,Tuna Kamikaze Roll (brown rice),,,240,12,34,5,false,false,,
 1fa1d1e6-ad7d-5862-a494-f52afed736dd,SUMOMAKI / 5 pcs,Spicy Shrimp Roll,,,200,10,28,6,false,false,,
 fa378b25-84bc-5b5d-879d-91b65eb9c11f,SUMOMAKI / 5 pcs,Spicy Shrimp Roll (brown rice),,,230,10,33,7,false,false,,
@@ -117,11 +117,11 @@ dbab6cb7-f5cb-5253-843a-507cc6071ad0,SUMOMAKI / 5 pcs,Boston Roll (brown rice),,
 b64e09f9-8197-57ba-82b4-e589097ca205,SUMOMAKI / 5 pcs,Grilled Chicken Roll (brown rice),,,310,11,34,15,false,false,,
 9265921d-d803-5021-b108-77dc779ccb82,SUMOMAKI / 5 pcs,Snow Crab Roll,,,190,11,26,4,false,false,,
 8bf82655-d7ac-5b81-9db4-7553459f9dad,SUMOMAKI / 5 pcs,Snow Crab Roll (brown rice),,,220,11,31,5,false,false,,
-c6a18ba1-fe05-51b6-a2b5-99a30497d593,CRISPY ROLLS / 5 pcs,Dragon Eye,,,410,22,34,22,false,false,,
+c6a18ba1-fe05-51b6-a2b5-99a30497d593,CRISPY ROLLS / 5 pcs,Dragon Eye,,,410,22,34,22,false,false,,/images/menu/sushi-shop/119-dragon-eye.webp
 42a1a825-b33b-59ca-b851-2fd116a012a7,CRISPY ROLLS / 5 pcs,Dragon Eye (brown rice),,,430,22,36,22,false,false,,
-b21221fd-d0cf-576a-b77a-78972e7faafa,CRISPY ROLLS / 5 pcs,Philly,,,420,12,40,24,false,false,,
+b21221fd-d0cf-576a-b77a-78972e7faafa,CRISPY ROLLS / 5 pcs,Philly,,,420,12,40,24,false,false,,/images/menu/sushi-shop/121-philly.webp
 f068ede6-9986-58fe-867a-d0a7c19ac680,CRISPY ROLLS / 5 pcs,Philly (brown rice),,,450,12,45,25,false,false,,
-a2998bc1-ef65-51db-a052-361efb06c49d,CRISPY ROLLS / 5 pcs,Deluxe Veggie,,,180,5,27,7,false,false,,
+a2998bc1-ef65-51db-a052-361efb06c49d,CRISPY ROLLS / 5 pcs,Deluxe Veggie,,,180,5,27,7,false,false,,/images/menu/sushi-shop/123-deluxe-veggie.webp
 0ba72dd2-5786-5eb0-aa2c-d87dc4e4fe42,CRISPY ROLLS / 5 pcs,Deluxe Veggie (brown rice),,,220,5,32,8,false,false,,
 e528f215-13e3-5c42-b764-11b9da2233be,Poke Bowls,Salmon - white rice,,,490,22,52,21,false,false,,
 5c12c40e-5dbf-54d3-8b3b-90af3eb89e88,Poke Bowls,Salmon - brown rice,,,570,23,63,23,false,false,,
@@ -172,27 +172,27 @@ d0e09cca-56a6-5c5a-9d3b-7f88f01172fe,Poke Bowls,New Tuna Passion Poke - brown ri
 55dfbd6c-2b48-5d19-a493-e553ea02f84e,Poke Bowls,New Salmon Passion Poke - white rice,,,606,26.9,69.4,23.6,false,false,,
 3fe86adb-7cd6-5048-a52d-ea3a4518c2bd,Poke Bowls,New Salmon Passion Poke - brown rice,,,686,26.9,69.4,23.6,false,false,,
 36381a93-71ae-5a3a-bf6e-9031338a3522,Poke Bowls,New Salmon Passion Poke - crispy rice,,,706,26.9,69.4,23.6,false,false,,
-5243f3ec-7184-5ce2-b86b-d60637cec8ee,Sushi Burrito,Salmon & Shrimp Tempura,,,500,23,56,19,false,false,,
-f7cb0941-abae-5531-8a75-97e8c89f3823,Sushi Burrito,Spicy Shrimp & Mango,,,450,19,56,16,false,false,,
-321f309c-1a88-5f1b-b938-a62a549100a3,Sushi Burrito,Tuna & Salmon,,,420,24,55,11,false,false,,
-c4d718e7-7695-5c18-b342-cd511b1996e8,TARTARE MAKI / 4 pcs Tartare,Salmon Tartare Maki,,,170,10,19,6,false,false,,
-2af1ed2b-4413-5f79-bf5f-454e0ed36510,TARTARE MAKI / 4 pcs Tartare,Shrimp Tartare Maki,,,160,10,19,4,false,false,,
-f55bd5ff-81c8-5a1c-b48d-7af3b701cb6f,TARTARE MAKI / 4 pcs Tartare,Tuna Tartare Maki,,,160,12,19,4,false,false,,
-34904fb5-04ca-52f7-bdae-f274899a4ca6,Tartare,Tuna Tartare,,,140,22,3,4.5,false,false,,
+5243f3ec-7184-5ce2-b86b-d60637cec8ee,Sushi Burrito,Salmon & Shrimp Tempura,,,500,23,56,19,false,false,,/images/menu/sushi-shop/174-salmon-and-shrimp-tempura.webp
+f7cb0941-abae-5531-8a75-97e8c89f3823,Sushi Burrito,Spicy Shrimp & Mango,,,450,19,56,16,false,false,,/images/menu/sushi-shop/175-spicy-shrimp-and-mango.webp
+321f309c-1a88-5f1b-b938-a62a549100a3,Sushi Burrito,Tuna & Salmon,,,420,24,55,11,false,false,,/images/menu/sushi-shop/176-tuna-and-salmon.webp
+c4d718e7-7695-5c18-b342-cd511b1996e8,TARTARE MAKI / 4 pcs Tartare,Salmon Tartare Maki,,,170,10,19,6,false,false,,/images/menu/sushi-shop/177-salmon-tartare-maki.webp
+2af1ed2b-4413-5f79-bf5f-454e0ed36510,TARTARE MAKI / 4 pcs Tartare,Shrimp Tartare Maki,,,160,10,19,4,false,false,,/images/menu/sushi-shop/178-shrimp-tartare-maki.webp
+f55bd5ff-81c8-5a1c-b48d-7af3b701cb6f,TARTARE MAKI / 4 pcs Tartare,Tuna Tartare Maki,,,160,12,19,4,false,false,,/images/menu/sushi-shop/179-tuna-tartare-maki.webp
+34904fb5-04ca-52f7-bdae-f274899a4ca6,Tartare,Tuna Tartare,,,140,22,3,4.5,false,false,,/images/menu/sushi-shop/180-tuna-tartare.webp
 114a33c1-04c7-58f9-9ed6-bc12b03d1eab,Tartare,Salmon Tartare,,,160,17,3,8,false,false,,
-6bed1f48-4761-5e8b-83fa-6e5159f30d2c,SPRING MAKI / 2 pcs,Shrimp Spring Maki,,,310,12,43,9,false,false,,
+6bed1f48-4761-5e8b-83fa-6e5159f30d2c,SPRING MAKI / 2 pcs,Shrimp Spring Maki,,,310,12,43,9,false,false,,/images/menu/sushi-shop/182-shrimp-spring-maki.webp
 ae829e72-1fc2-59fa-8754-7a0d31aae7c0,SPRING MAKI / 2 pcs,Shrimp Spring Maki (brown rice),,,360,13,51,11,false,false,,
-418d0ec1-1131-5275-b40b-21ced13c6fe1,SPRING MAKI / 2 pcs,Salmon Spring Maki,,,320,13,47,9,false,false,,
+418d0ec1-1131-5275-b40b-21ced13c6fe1,SPRING MAKI / 2 pcs,Salmon Spring Maki,,,320,13,47,9,false,false,,/images/menu/sushi-shop/184-salmon-spring-maki.webp
 24134533-7ee2-5bfd-a426-5b348edfc732,SPRING MAKI / 2 pcs,Salmon Spring Maki (brown rice),,,370,13,54,11,false,false,,
-8920fc24-9019-55dd-86d7-08cf4469fa00,SPRING MAKI / 2 pcs,Tuna Spring Maki,,,280,10,42,8,false,false,,
+8920fc24-9019-55dd-86d7-08cf4469fa00,SPRING MAKI / 2 pcs,Tuna Spring Maki,,,280,10,42,8,false,false,,/images/menu/sushi-shop/186-tuna-spring-maki.webp
 85e6aa4b-afed-5177-8890-77381028ddc3,SPRING MAKI / 2 pcs,Tuna Spring Maki (brown rice),,,330,11,49,9,false,false,,
-3e7a8d5b-eafa-5caa-a6ee-237a2d91cbb2,SPRING MAKI / 2 pcs,Chicken Spring Maki,,,310,12,43,14,false,false,,
+3e7a8d5b-eafa-5caa-a6ee-237a2d91cbb2,SPRING MAKI / 2 pcs,Chicken Spring Maki,,,310,12,43,14,false,false,,/images/menu/sushi-shop/188-chicken-spring-maki.webp
 a02af1af-0dd5-5ffc-b146-594482bb45fe,SPRING MAKI / 2 pcs,Chicken Spring Maki (brown rice),,,390,13,51,15,false,false,,
-cceda99a-08bc-5718-83d3-73b799c4ec34,SPRING MAKI / 2 pcs,Veggie Spring Maki,,,330,7,48,12,false,false,,
+cceda99a-08bc-5718-83d3-73b799c4ec34,SPRING MAKI / 2 pcs,Veggie Spring Maki,,,330,7,48,12,false,false,,/images/menu/sushi-shop/190-veggie-spring-maki.webp
 66c79f23-57db-5d70-ac93-2a67d129f20d,SPRING MAKI / 2 pcs,Veggie Spring Maki (brown rice),,,380,8,56,14,false,false,,
-4f7fd6eb-ce4b-5fd8-b8a8-a22f0208ed8c,SUSHI PIZZA / 6 pcs,Sunrise,,,550,19,51,29,false,false,,
+4f7fd6eb-ce4b-5fd8-b8a8-a22f0208ed8c,SUSHI PIZZA / 6 pcs,Sunrise,,,550,19,51,29,false,false,,/images/menu/sushi-shop/192-sunrise.webp
 8c212f85-6158-5fef-bdad-cea065c836af,SUSHI PIZZA / 6 pcs,Sunrise (brown rice),,,590,20,56,31,false,false,,
-5dc55b3f-bcfa-5d6b-ac9b-e65b3b513b45,SUSHI PIZZA / 6 pcs,Authentik,,,530,22,43,30,false,false,,
+5dc55b3f-bcfa-5d6b-ac9b-e65b3b513b45,SUSHI PIZZA / 6 pcs,Authentik,,,530,22,43,30,false,false,,/images/menu/sushi-shop/194-authentik.webp
 8e622991-1081-5baa-9d8e-459eb74859db,SUSHI PIZZA / 6 pcs,Authentik (brown rice),,,570,22,48,31,false,false,,
 7b0fa5eb-06bf-58a8-ab87-aea18152d6b3,TEMARI / 4 pcs,Teriyaki Bombs 4 pcs,,,600,16,48,36,false,false,,
 4ee19982-5bc3-539e-916f-58e11e428aaf,TEMARI / 4 pcs,Teriyaki Bombs (brown rice) 4 pcs,,,640,16,56,36,false,false,,

@@ -1,52 +1,52 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
-1de6d0b3-4d6f-5734-99e3-52aeecc6253c,Classics,Strawberry Sunshine (R),710 ml,,410,4,97,1,false,false,,
+1de6d0b3-4d6f-5734-99e3-52aeecc6253c,Classics,Strawberry Sunshine (R),710 ml,,410,4,97,1,false,false,,/images/menu/booster-juice/001-strawberry-sunshine-r.webp
 881f9ba1-654d-5700-888d-4423973a2b63,Classics,Strawberry Sunshine (S),355 ml,,210,2,48,0.5,false,false,,
-b44e80e7-bd98-57b1-9120-653bb4a44a8f,Classics,Pirates Nectar (R),710 ml,,410,4,100,1,false,false,,
+b44e80e7-bd98-57b1-9120-653bb4a44a8f,Classics,Pirates Nectar (R),710 ml,,410,4,100,1,false,false,,/images/menu/booster-juice/003-pirates-nectar-r.webp
 72e58e52-62eb-5f28-b6dc-db7be8659cbe,Classics,Pirates Nectar (S),355 ml,,210,2,50,0.5,false,false,,
-2c4ebda7-cccd-5f16-bc6b-1df203cfee88,Classics,Very Berry (R),710 ml,,390,3,89,1.5,false,false,,
+2c4ebda7-cccd-5f16-bc6b-1df203cfee88,Classics,Very Berry (R),710 ml,,390,3,89,1.5,false,false,,/images/menu/booster-juice/005-very-berry-r.webp
 6ce3d80e-82f8-50b9-affa-a4538c1089c6,Classics,Very Berry (S),355 ml,,200,2,44,0.5,false,false,,
-9a12d6ea-c542-53f9-9be3-07b115cec6c5,Classics,Mango Hurricane (R),710 ml,,360,3,84,1,false,false,,
+9a12d6ea-c542-53f9-9be3-07b115cec6c5,Classics,Mango Hurricane (R),710 ml,,360,3,84,1,false,false,,/images/menu/booster-juice/007-mango-hurricane-r.webp
 626eff8c-dbd8-547e-9d93-b9d548bced24,Classics,Mango Hurricane (S),355 ml,,180,2,42,0.4,false,false,,
-05599ebe-58e2-53e9-a93d-e2c00355a2f2,Classics,Tropical Tornado (R),710 ml,,440,4,104,1,false,false,,
+05599ebe-58e2-53e9-a93d-e2c00355a2f2,Classics,Tropical Tornado (R),710 ml,,440,4,104,1,false,false,,/images/menu/booster-juice/009-tropical-tornado-r.webp
 1d2a0493-ed46-5bed-81bf-8351f456a37c,Classics,Tropical Tornado (S),355 ml,,220,2,52,0.5,false,false,,
-096eaca5-89e5-5b79-bf38-e6d3ef954c25,High Protein,Bananas-A-Whey (R),710 ml,,470,28,88,3.5,false,false,,
-d433d115-8a06-582c-9903-9131e952f06f,High Protein,Ripped Berry (R),710 ml,,470,29,84,3.5,false,false,,
-15ece349-3450-5257-bb36-beaa8c21f2dd,High Protein,Strawberry Storm (R),710 ml,,390,23,70,3,false,false,,
-2dae79c5-f5fa-5ff4-a5a7-e951e710bdc6,High Protein,Nuttin' Better (R),710 ml,,770,39,100,27,false,false,,
-25276927-4b0c-5b4a-9438-539e2caf86f2,Spirit,Mangosicle (R),710 ml,,420,4,100,2,false,false,,
+096eaca5-89e5-5b79-bf38-e6d3ef954c25,High Protein,Bananas-A-Whey (R),710 ml,,470,28,88,3.5,false,false,,/images/menu/booster-juice/011-bananas-a-whey-r.webp
+d433d115-8a06-582c-9903-9131e952f06f,High Protein,Ripped Berry (R),710 ml,,470,29,84,3.5,false,false,,/images/menu/booster-juice/012-ripped-berry-r.webp
+15ece349-3450-5257-bb36-beaa8c21f2dd,High Protein,Strawberry Storm (R),710 ml,,390,23,70,3,false,false,,/images/menu/booster-juice/013-strawberry-storm-r.webp
+2dae79c5-f5fa-5ff4-a5a7-e951e710bdc6,High Protein,Nuttin' Better (R),710 ml,,770,39,100,27,false,false,,/images/menu/booster-juice/014-nuttin-better-r.webp
+25276927-4b0c-5b4a-9438-539e2caf86f2,Spirit,Mangosicle (R),710 ml,,420,4,100,2,false,false,,/images/menu/booster-juice/015-mangosicle-r.webp
 cf376b9a-b724-5dd6-b44c-200927036a45,Spirit,Mangosicle (S),355 ml,,210,2,50,1,false,false,,
-2c5e5ce9-6601-5e94-a17b-5c0e5256eb38,Spirit,Funky Monkey (R),710 ml,,520,6,116,6,false,false,,
+2c5e5ce9-6601-5e94-a17b-5c0e5256eb38,Spirit,Funky Monkey (R),710 ml,,520,6,116,6,false,false,,/images/menu/booster-juice/017-funky-monkey-r.webp
 de0d3a57-3d24-5069-a2a4-ad4b9039a6e4,Spirit,Funky Monkey (S),355 ml,,260,3,58,3,false,false,,
-bf18e4c2-a6ad-5cfc-8471-5f5e58a67847,Spirit,Canadian Colada (R),710 ml,,510,8,109,8,false,false,,
+bf18e4c2-a6ad-5cfc-8471-5f5e58a67847,Spirit,Canadian Colada (R),710 ml,,510,8,109,8,false,false,,/images/menu/booster-juice/019-canadian-colada-r.webp
 d42498b2-ae96-5f2b-a88d-bda85d924d98,Spirit,Canadian Colada (S),355 ml,,240,3,53,3.5,false,false,,
-bcab37b2-1899-5870-b242-62628724c075,Spirit,Hawaiian Sunset (R),710 ml,,410,6,95,2,false,false,,
+bcab37b2-1899-5870-b242-62628724c075,Spirit,Hawaiian Sunset (R),710 ml,,410,6,95,2,false,false,,/images/menu/booster-juice/021-hawaiian-sunset-r.webp
 8187331f-7d85-5d01-befa-3ba2aca18f2a,Spirit,Hawaiian Sunset (S),355 ml,,200,3,48,1,false,false,,
 b5c78256-a26f-59cd-bde3-b10d1ccf16be,Spirit,Chocolate Not-ty Butter (R),710 ml,,750,24,102,30,false,false,,
 900499bc-3e40-5795-891f-6216db82fef0,Spirit,Chocolate Not-ty Butter (S),355 ml,,360,12,48,15,false,false,,
-6ff6d413-f768-5557-96b7-d36d4671ea1c,Superfood,Brazilian Thunder (R),710 ml,,500,4,111,5,false,false,,
+6ff6d413-f768-5557-96b7-d36d4671ea1c,Superfood,Brazilian Thunder (R),710 ml,,500,4,111,5,false,false,,/images/menu/booster-juice/025-brazilian-thunder-r.webp
 fd77efb2-eccd-563b-8b38-fe3207f21c11,Superfood,Brazilian Thunder (S),355 ml,,250,2,55,2.5,false,false,,
-ebfec23e-59ff-54d7-9106-a00d440c5b5e,Superfood,Ocean Mist (R),710 ml,,410,9,93,0,false,false,,
+ebfec23e-59ff-54d7-9106-a00d440c5b5e,Superfood,Ocean Mist (R),710 ml,,410,9,93,0,false,false,,/images/menu/booster-juice/027-ocean-mist-r.webp
 a43ade3e-7fcc-5360-87a2-f90e1dcd1020,Superfood,Ocean Mist (S),355 ml,,200,4,46,0,false,false,,
-ab0ad830-ba1e-5edd-8e64-83999dc25479,Superfood,Matcha Monsoon (R),710 ml,,400,16,67,7,false,false,,
+ab0ad830-ba1e-5edd-8e64-83999dc25479,Superfood,Matcha Monsoon (R),710 ml,,400,16,67,7,false,false,,/images/menu/booster-juice/029-matcha-monsoon-r.webp
 ae980914-ba39-521d-b651-fdee0d3facbd,Superfood,Matcha Monsoon (S),355 ml,,200,8,33,3.5,false,false,,
-801dbc83-bdfd-5e0e-a482-56bf70b0ddb0,Superfood,Pomegranate Passion (R),710 ml,,380,5,89,1.5,false,false,,
+801dbc83-bdfd-5e0e-a482-56bf70b0ddb0,Superfood,Pomegranate Passion (R),710 ml,,380,5,89,1.5,false,false,,/images/menu/booster-juice/031-pomegranate-passion-r.webp
 8c20dc5f-4815-5e91-91c4-0b355b10b95c,Superfood,Pomegranate Passion (S),355 ml,,190,2,45,1,false,false,,
-9d205d11-e2be-5756-86a3-9186412b7493,Superfood+,High Impact Açai (R),710 ml,,630,28,119,7,false,false,,
-429db5c9-04ea-5179-a011-31a87eab418f,Superfood+,Mind Over Matcha (R),710 ml,,440,31,63,8,false,false,,
-b1aec16a-2af7-593f-a0c1-ccbc1014d8eb,Superfood+,Açai Avalanche (R),710 ml,,470,26,80,6,false,false,,
-9e3aa6fc-698a-5c8d-b579-6b6e5c446605,Superfood+,Pomegranate Punch (R),710 ml,,450,23,87,2.5,false,false,,
-351884a7-3f83-5d82-afd8-115836c8308d,Refresh,Spinach Is In It (R),710 ml,,310,3,72,3.5,false,false,,
+9d205d11-e2be-5756-86a3-9186412b7493,Superfood+,High Impact Açai (R),710 ml,,630,28,119,7,false,false,,/images/menu/booster-juice/033-high-impact-acai-r.webp
+429db5c9-04ea-5179-a011-31a87eab418f,Superfood+,Mind Over Matcha (R),710 ml,,440,31,63,8,false,false,,/images/menu/booster-juice/034-mind-over-matcha-r.webp
+b1aec16a-2af7-593f-a0c1-ccbc1014d8eb,Superfood+,Açai Avalanche (R),710 ml,,470,26,80,6,false,false,,/images/menu/booster-juice/035-acai-avalanche-r.webp
+9e3aa6fc-698a-5c8d-b579-6b6e5c446605,Superfood+,Pomegranate Punch (R),710 ml,,450,23,87,2.5,false,false,,/images/menu/booster-juice/031-pomegranate-passion-r.webp
+351884a7-3f83-5d82-afd8-115836c8308d,Refresh,Spinach Is In It (R),710 ml,,310,3,72,3.5,false,false,,/images/menu/booster-juice/037-spinach-is-in-it-r.webp
 50257f82-6875-5b96-a8a7-527641b31439,Refresh,Spinach Is In It (S),355 ml,,170,1,39,2,false,false,,
-10b4de91-0370-5255-8c49-fedf979af9af,Refresh,Tropi-Kale (R),710 ml,,310,3,75,1.5,false,false,,
+10b4de91-0370-5255-8c49-fedf979af9af,Refresh,Tropi-Kale (R),710 ml,,310,3,75,1.5,false,false,,/images/menu/booster-juice/039-tropi-kale-r.webp
 740f6738-9f8b-532f-8f1b-418854aeaa1d,Refresh,Tropi-Kale (S),355 ml,,150,1,36,0.5,false,false,,
 1f15841a-8b4b-55b7-9158-0aeb879b9a0f,Refresh,Orange Sunset (R),710 ml,,280,3,67,1,false,false,,
 dc1aab29-8456-51d3-ab95-976a7891d826,Refresh,Orange Sunset (S),355 ml,,150,2,35,0.5,false,false,,
-8fedaf8e-763a-5939-8374-dca23eed1bd2,Booster Mix’Rs,Bango Mango,475 ml,,150,1,36,0,false,false,,
-c4345ae2-3977-557c-ba81-a42ca5c94fb7,Booster Mix’Rs,"Game, Set, Matcha",475 ml,,190,5,30,6,false,false,,
-90ba1034-dadd-5204-a2af-533e14bc9168,Booster Mix’Rs,Berry Sunrise,475 ml,,120,0.5,28,0,false,false,,
-04822bbf-0fb4-5166-afdd-ff8ed309c28d,Booster Mix’Rs,Green Gains,475 ml,,250,19,30,7,false,false,,
-82170e42-f533-5e75-95f3-46accbb349dc,Booster Mix’Rs,Whey Too Good,475 ml,,590,31,53,31,false,false,,
-576c8f4e-6442-5c5b-a12c-db3cc8387e77,Booster Mix’Rs,Oranges 'N' Cream,475 ml,,300,11,57,3.5,false,false,,
+8fedaf8e-763a-5939-8374-dca23eed1bd2,Booster Mix’Rs,Bango Mango,475 ml,,150,1,36,0,false,false,,/images/menu/booster-juice/043-bango-mango.webp
+c4345ae2-3977-557c-ba81-a42ca5c94fb7,Booster Mix’Rs,"Game, Set, Matcha",475 ml,,190,5,30,6,false,false,,/images/menu/booster-juice/044-game-set-matcha.webp
+90ba1034-dadd-5204-a2af-533e14bc9168,Booster Mix’Rs,Berry Sunrise,475 ml,,120,0.5,28,0,false,false,,/images/menu/booster-juice/045-berry-sunrise.webp
+04822bbf-0fb4-5166-afdd-ff8ed309c28d,Booster Mix’Rs,Green Gains,475 ml,,250,19,30,7,false,false,,/images/menu/booster-juice/046-green-gains.webp
+82170e42-f533-5e75-95f3-46accbb349dc,Booster Mix’Rs,Whey Too Good,475 ml,,590,31,53,31,false,false,,/images/menu/booster-juice/047-whey-too-good.webp
+576c8f4e-6442-5c5b-a12c-db3cc8387e77,Booster Mix’Rs,Oranges 'N' Cream,475 ml,,300,11,57,3.5,false,false,,/images/menu/booster-juice/048-oranges-n-cream.webp
 6fbc2086-c47a-52c0-8cf5-37cf6687273b,Fresh Juices,Heavenly Horizon (S),475 ml,,220,1,53,1,false,false,,
 789e64aa-254e-5025-aa95-0d0583edd870,Fresh Juices,Heavenly Horizon (L),710 ml,,330,1,80,1.5,false,false,,
 1560cfc2-5af0-50b7-a183-902405c186f9,Fresh Juices,Strawberry Lemon-Aid (S),475 ml,,190,2,44,1,false,false,,
@@ -65,23 +65,23 @@ ff3564b4-1184-5a16-8f5c-6acd1eebe284,Fresh Juices,Apple (L),710 ml,,340,1,81,2,f
 188f082c-7de0-5bc0-aff4-cb4ee9837033,Fresh Juices,Carrot (L),710 ml,,280,7,64,1,false,false,,
 972b2bce-82ea-5422-8084-f3adeb3edf9c,Fresh Juices,Orange (S),475 ml,,210,3,50,1,false,false,,
 73efb514-1d23-5eb0-b68b-97b84d0dd411,Fresh Juices,Orange (L),710 ml,,320,5,74,1.5,false,false,,
-0e0e9abc-7043-5cbf-b5de-5d7ff6b1c2bd,& Coconut Water,The Busy Bee Açai Bowl,,,630,12,97,22,false,false,,
-2fb1ad88-ba4f-5b0e-a0d1-de4a5f25036e,& Coconut Water,The Hippie Açai Bowl,,,560,11,85,20,false,false,,
+0e0e9abc-7043-5cbf-b5de-5d7ff6b1c2bd,& Coconut Water,The Busy Bee Açai Bowl,,,630,12,97,22,false,false,,/images/menu/booster-juice/067-the-busy-bee-acai-bowl.webp
+2fb1ad88-ba4f-5b0e-a0d1-de4a5f25036e,& Coconut Water,The Hippie Açai Bowl,,,560,11,85,20,false,false,,/images/menu/booster-juice/068-the-hippie-acai-bowl.webp
 e18850bd-a959-5760-a250-ff4744b3b0ca,& Coconut Water,Holy Hazelnut,,,740,13,108,29,false,false,,
-689b1124-7a3d-50de-b5d2-7c16a84ec3dc,& Coconut Water,The PB & A Açai Bowl,,,570,13,88,19,false,false,,
+689b1124-7a3d-50de-b5d2-7c16a84ec3dc,& Coconut Water,The PB & A Açai Bowl,,,570,13,88,19,false,false,,/images/menu/booster-juice/070-the-pb-and-a-acai-bowl.webp
 97216069-43f9-54c6-9b14-cfea930a94a9,Booster Balls,Chocolate Chip Booster Ball,,,140,4,14,9,false,false,,
 eee9a7f7-58c9-57b3-afbc-f7157c47cb25,Booster Balls,Oatmeal Coconut Booster Ball,,,140,4,17,7,false,false,,
 ecbec91c-bac7-5ede-a55c-b211e6bcb575,Booster Balls,Monster Booster Ball,,,140,4,18,6,false,false,,
-f882ace6-6ace-5421-8728-57273133eede,Booster Bars,Coconut Pecan Booster Bar,,,230,2,27,13,false,false,,
-3290d8e1-5929-5b5e-921c-8c7836537465,Booster Bars,Harvest Booster Bar,,,300,10,25,20,false,false,,
+f882ace6-6ace-5421-8728-57273133eede,Booster Bars,Coconut Pecan Booster Bar,,,230,2,27,13,false,false,,/images/menu/booster-juice/074-coconut-pecan-booster-bar.webp
+3290d8e1-5929-5b5e-921c-8c7836537465,Booster Bars,Harvest Booster Bar,,,300,10,25,20,false,false,,/images/menu/booster-juice/075-harvest-booster-bar.webp
 cfb27d1c-67bc-58b4-b575-1b16cb863bf2,Paninis,Blueberry BBQ Steak,,,460,25,55,17,false,false,,
 06e64142-4aaa-535f-ad5d-71e396726783,Paninis,Chipotle Chicken,,,490,29,46,21,false,false,,
 92cd90d2-68e8-56b2-822c-b0dbe66c7b35,Paninis,Pesto Chicken,,,460,30,46,17,false,false,,
-cfaed901-94fd-512f-ae6e-e8edd745f2c9,Paninis,Grilled Cheese,,,510,26,44,28,false,false,,
+cfaed901-94fd-512f-ae6e-e8edd745f2c9,Paninis,Grilled Cheese,,,510,26,44,28,false,false,,/images/menu/booster-juice/079-grilled-cheese.webp
 32cdd214-5fa5-590a-9b1f-348e464909cc,Wraps,Blueberry BBQ Chicken,,,450,32,48,15,false,false,,
 43c615f2-793e-5ff5-b869-901c4a3e184a,Wraps,Chipotle Chicken,,,440,29,35,20,false,false,,
 ab7d1ea7-19c4-56b8-b73b-3bbdc8148da9,Wraps,Chipotle Steak,,,490,28,36,26,false,false,,
-244b4ec3-4b2e-5438-ba09-dce533555c09,Wraps,Chicken Quesadilla,,,390,32,38,12,false,false,,
+244b4ec3-4b2e-5438-ba09-dce533555c09,Wraps,Chicken Quesadilla,,,390,32,38,12,false,false,,/images/menu/booster-juice/082-chicken-quesadilla.webp
 6103a245-1f1e-5934-bc54-449d6a994b38,Wraps,Chicken Kale Caesar,,,340,28,38,8,false,false,,
 31ad182f-1724-5d2d-b1fa-af1d7cfad1e7,Wraps,Maple Sweet Potato,,,480,12,36,22,false,false,,
 cf36d7a0-4522-51c5-8110-e0b4f9b70db3,Wraps,Egg & Cheese,,,340,18,35,14,false,false,,

@@ -1,54 +1,54 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
-efa6c042-a5b1-5721-adc2-7454700eda14,Burger,Teen Burger,,250,500,27,36,30,false,false,,
+efa6c042-a5b1-5721-adc2-7454700eda14,Burger,Teen Burger,,250,500,27,36,30,false,false,,/images/menu/aw/001-teen-burger.webp
 8d5649c5-1472-59e6-a2ba-4e0eda30fb19,Burger,Teen Burger (Lettuce-Wrapped),,200,340,20,9,22,false,false,,
-1977a6e7-0312-51f5-8545-981511f3b20f,Burger,Mozza Burger,,218,620,27,37,39,false,false,,
+1977a6e7-0312-51f5-8545-981511f3b20f,Burger,Mozza Burger,,218,620,27,37,39,false,false,,/images/menu/aw/003-mozza-burger.webp
 26c231b6-1a46-5a9f-af3a-2cde76ea8518,Burger,Mozza Burger (Lettuce-Wrapped),,188,460,22,7,36,false,false,,
-9cb6beb7-008f-57a6-8c0a-202cf4937d32,Burger,Double Teen Burger,,340,680,43,36,48,false,false,,
+9cb6beb7-008f-57a6-8c0a-202cf4937d32,Burger,Double Teen Burger,,340,680,43,36,48,false,false,,/images/menu/aw/005-double-teen-burger.webp
 b7ebd3d5-5249-5419-8f3e-6061152c52a4,Burger,Double Teen Burger (Lettuce-Wrapped),,260,520,34,9,35,false,false,,
-537a32eb-eb11-54aa-8750-d6659e619835,Burger,Double Mozza Burger,,278,800,41,37,52,false,false,,
+537a32eb-eb11-54aa-8750-d6659e619835,Burger,Double Mozza Burger,,278,800,41,37,52,false,false,,/images/menu/aw/007-double-mozza-burger.webp
 8fa85330-a3f5-5a58-b5ed-58c108bf92b1,Burger,Double Mozza Burger (Lettuce-Wrapped),,248,640,36,7,49,false,false,,
-2691d1bd-b15e-5727-8e97-051ac18784fb,Burger,Double Buddy Burger,,176,435,21,35,22,false,false,,
+2691d1bd-b15e-5727-8e97-051ac18784fb,Burger,Double Buddy Burger,,176,435,21,35,22,false,false,,/images/menu/aw/009-double-buddy-burger.webp
 96b5f9c1-371a-5334-8aa9-1c81ddf11e71,Burger,Double Buddy Burger (With Cheese),,190,460,24,35,22,false,false,,
 05689a98-5fe9-5b5f-90e3-c66c0bc6c10f,Burger,Double Buddy Burger (Lettuce-Wrapped),,166,270,17,11,17,false,false,,
 eae28cd3-4cc6-5620-9a1a-6be8302c9b66,Burger,"Double Buddy Burger (With Cheese, Lettuce-Wrapped)",,180,330,20,11,20,false,false,,
-d0eba5cf-f2c5-5b82-822a-7dea4e1503d1,Burger,Mama Burger,,170,400,20,35,24,false,false,,
+d0eba5cf-f2c5-5b82-822a-7dea4e1503d1,Burger,Mama Burger,,170,400,20,35,24,false,false,,/images/menu/aw/013-mama-burger.webp
 d006c6f5-d8f4-56d7-a0c4-0af191fe7adf,Burger,Mama Burger (With Cheese),,184,460,24,34,29,false,false,,
 1622f330-3807-5ab7-bc49-9fd88f084b47,Burger,Mama Burger (Lettuce-Wrapped),,155,250,15,8,17,false,false,,
 5f4f2672-a87e-5122-ac80-87ae716e8edc,Burger,"Mama Burger (With Cheese, Lettuce-Wrapped)",,169,310,18,8,20,false,false,,
-2938f2c2-e11a-51a7-a6f4-80dfed2fe335,Burger,Papa Burger,,230,580,40,35,40,false,false,,
+2938f2c2-e11a-51a7-a6f4-80dfed2fe335,Burger,Papa Burger,,230,580,40,35,40,false,false,,/images/menu/aw/017-papa-burger.webp
 27e1be0f-723d-5b7e-b834-0567e43abc44,Burger,Papa Burger (With Cheese),,244,640,40,34,42,false,false,,
 c2a6cdfa-12f3-57ae-9ccc-8eb97d25f72d,Burger,Papa Burger (Lettuce-Wrapped),,215,430,29,8,30,false,false,,
 d5601fe8-d75f-5d10-ad5e-dae4b8457662,Burger,"Papa Burger (With Cheese, Lettuce-Wrapped)",,229,490,32,8,33,false,false,,
-98d68cf8-30c7-59c7-a561-05b183bca231,Burger,Grandpa Burger,,290,760,53,35,58,false,false,,
+98d68cf8-30c7-59c7-a561-05b183bca231,Burger,Grandpa Burger,,290,760,53,35,58,false,false,,/images/menu/aw/021-grandpa-burger.webp
 3fa26d85-d862-564e-83d4-c7b02efdbb4e,Burger,Grandpa Burger (With Cheese),,304,820,56,34,54,false,false,,
 e47de4d6-2c07-554b-a953-64091134cd47,Burger,Grandpa Burger (Lettuce-Wrapped),,275,610,43,8,43,false,false,,
 2fc84ea4-3695-5dd5-b512-abd2aecdea05,Burger,"Grandpa Burger (With Cheese, Lettuce-Wrapped)",,289,670,46,8,46,false,false,,
-0f73cd67-bc14-5f6a-8b79-3704096e099e,Burger,Cheddar Bacon Uncle Burger,,287,740,38,38,53,false,false,,
+0f73cd67-bc14-5f6a-8b79-3704096e099e,Burger,Cheddar Bacon Uncle Burger,,287,740,38,38,53,false,false,,/images/menu/aw/025-cheddar-bacon-uncle-burger.webp
 a9471275-3642-5d6f-81ef-f3f1684e4e0e,Burger,Cheddar Bacon Uncle Burger (Lettuce-Wrapped),,257,610,34,8,45,false,false,,
 b1f9a848-b76b-5d56-9f42-889d445d1a6f,Burger,Baby Burger,,96,240,12,29,11,false,false,,
 78b22964-091c-5f4f-8855-087cc6cd0e80,Burger,Baby Burger (With Cheese),,110,298,13,29,16,false,false,,
 406989ad-bd51-5b40-aaee-35462f7b53e6,Burger,Baby Burger (Lettuce-Wrapped),,86,110,8,4,6,false,false,,
 f05fbfeb-75b0-5572-b9df-4381c12afb16,Burger,"Baby Burger (With Cheese, Lettuce-Wrapped)",,100,170,11,4,9,false,false,,
-03b7cdde-e673-55da-821a-323f94b19153,Breakfast,Bacon & Egger,,139,400,18,30,30,false,false,,
-613d4484-d66a-58a9-9b0b-ea9f7cd75786,Breakfast,Sausage & Egger,,185,530,24,34,34,false,false,,
-66b6f788-1ac5-5d83-a177-cfb41a773cbb,Breakfast,Cheese & Egger,,130,360,14,30,25,false,false,,
-3299b268-bd63-5cec-9ac9-d4f314984e88,Breakfast,Sausage & Cheddar,,138,460,17,33,29,false,false,,
-101d0b8c-b9fd-5f71-b73b-bbf8807ffbcb,Breakfast,Chicken & Cheddar,,140,410,14,35,30,false,false,,
-5fe01e25-5027-59da-9516-231bdb18b0f3,Breakfast,Spicy Chipotle Chicken & Cheddar,,140,410,14,35,25,false,false,,
+03b7cdde-e673-55da-821a-323f94b19153,Breakfast,Bacon & Egger,,139,400,18,30,30,false,false,,/images/menu/aw/031-bacon-and-egger.webp
+613d4484-d66a-58a9-9b0b-ea9f7cd75786,Breakfast,Sausage & Egger,,185,530,24,34,34,false,false,,/images/menu/aw/032-sausage-and-egger.webp
+66b6f788-1ac5-5d83-a177-cfb41a773cbb,Breakfast,Cheese & Egger,,130,360,14,30,25,false,false,,/images/menu/aw/033-cheese-and-egger.webp
+3299b268-bd63-5cec-9ac9-d4f314984e88,Breakfast,Sausage & Cheddar,,138,460,17,33,29,false,false,,/images/menu/aw/034-sausage-and-cheddar.webp
+101d0b8c-b9fd-5f71-b73b-bbf8807ffbcb,Breakfast,Chicken & Cheddar,,140,410,14,35,30,false,false,,/images/menu/aw/035-chicken-and-cheddar.webp
+5fe01e25-5027-59da-9516-231bdb18b0f3,Breakfast,Spicy Chipotle Chicken & Cheddar,,140,410,14,35,25,false,false,,/images/menu/aw/036-spicy-chipotle-chicken-and-cheddar.webp
 3f1c9eac-b539-5298-aebd-ed2098f6ff64,Breakfast,Classic Bacon & Eggs,,217,550,30,43,27,false,false,,
-07938fdf-fcea-5f32-957a-b5fbf2ccac2e,Breakfast,All-Canadian Special,,347,860,34,55,56,false,false,,
-90ed508a-3ccb-53fa-b3b7-75ace71f8870,Breakfast,Breakfast Wrap,,95,230,13,18,12,false,false,,
+07938fdf-fcea-5f32-957a-b5fbf2ccac2e,Breakfast,All-Canadian Special,,347,860,34,55,56,false,false,,/images/menu/aw/038-all-canadian-special.webp
+90ed508a-3ccb-53fa-b3b7-75ace71f8870,Breakfast,Breakfast Wrap,,95,230,13,18,12,false,false,,/images/menu/aw/039-breakfast-wrap.webp
 b122c460-a5d5-5669-9f9b-2c02178dc146,Breakfast,Pancakes with Syrup,,202,590,9,90,17,false,false,,
-75606ddc-fbec-5c68-ad4e-0a7ab7ce1450,Breakfast,Hash Brown,,70,180,2,18,11,false,false,,
-557545f5-1b35-5efb-bb5d-f2c5686d184c,Side,Russet Thick-Cut Fries,,155,340,5,54,18,false,false,,
-d6db860d-a1e5-5e9b-bebe-20ef99c73796,Side,Onion Rings,,150,520,7,50,32,false,false,,
-4aa73d2b-7c0f-593e-b51a-ec82c8a1cc46,Side,Sweet Potato Fries,,135,360,4,47,18,false,false,,
-e83db86e-e72e-543d-a0d0-e9b9b76c60b9,Side,Poutine,,333,610,23,58,33,false,false,,
+75606ddc-fbec-5c68-ad4e-0a7ab7ce1450,Breakfast,Hash Brown,,70,180,2,18,11,false,false,,/images/menu/aw/041-hash-brown.webp
+557545f5-1b35-5efb-bb5d-f2c5686d184c,Side,Russet Thick-Cut Fries,,155,340,5,54,18,false,false,,/images/menu/aw/042-russet-thick-cut-fries.webp
+d6db860d-a1e5-5e9b-bebe-20ef99c73796,Side,Onion Rings,,150,520,7,50,32,false,false,,/images/menu/aw/043-onion-rings.webp
+4aa73d2b-7c0f-593e-b51a-ec82c8a1cc46,Side,Sweet Potato Fries,,135,360,4,47,18,false,false,,/images/menu/aw/044-sweet-potato-fries.webp
+e83db86e-e72e-543d-a0d0-e9b9b76c60b9,Side,Poutine,,333,610,23,58,33,false,false,,/images/menu/aw/045-poutine.webp
 a941c00d-cb4c-5b19-b269-2191d85586e0,Side,Royale Beef Poutine,,700,1470,46,19,87,true,false,,
 cea97136-b867-51a5-9972-ac68ce342212,Side,Nashville Chicken Poutine,,820,1446,32,315,81,true,false,,
 df026c2d-cf22-58ce-92b5-94d64524e729,Side,Bacon and Onion Poutine,,650,1290,36,120,70,false,false,,
 b2f75ad9-5ec7-5cb7-b112-44afb43ccaf3,Side,Gravy,,236,100,2,20,2,false,false,,
-6707af61-4375-5f4e-8393-5b05667123a3,Side,Apple Turnover,,90,280,3,38,15,false,false,,
+6707af61-4375-5f4e-8393-5b05667123a3,Side,Apple Turnover,,90,280,3,38,15,false,false,,/images/menu/aw/050-apple-turnover.webp
 bd45edce-0f5c-5428-a5ed-8821006cb15b,Side,Chipotle Mayonnaise,,60,320,1,4,40,false,false,,
 05e928dc-f91e-5732-bc98-8f007a3d8a36,Side,Dipping Sauce,,32,60,0,14,0,false,false,,
 e249da59-3ed3-58e3-bd69-cbb6bbd4d323,Side,Root Beer Lollipops,,9,35,0,9,0,false,false,,

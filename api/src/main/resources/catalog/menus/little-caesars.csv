@@ -1,43 +1,43 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
-88530257-97fa-5efa-af37-5c528791c07e,Classic Pizzas,Pepperoni,"12"" Medium",,1590,75,182,63,false,true,,
-e6112353-e36a-5c65-b7d0-f6c5f2469472,Classic Pizzas,Cheese,"12"" Medium",,1400,66,181,46,false,true,,
-1c6b1a4e-7d57-502c-b214-d312d203ddb6,Specialty Pizzas,Ultimate Supreme,"12"" Medium",,1750,83,191,74,false,true,,
-4509d4d7-5262-5a27-96d0-19d78dc2af3f,Specialty Pizzas,3 Meat Treat,"12"" Medium",,1980,90,185,98,false,true,,
-a7d84085-95ef-5ff1-9386-e77631a98d2f,Specialty Pizzas,Canadian,"12"" Medium",,1820,83,185,84,false,true,,
-24c33d4c-86c3-570e-b3a7-ababc22242e3,Specialty Pizzas,Hula Hawaiian,"12"" Medium",,1590,83,207,49,false,true,,
-d32a6c00-de29-5833-91aa-0410556a9559,Specialty Pizzas,Veggie,"12"" Medium",,1520,70,195,53,false,true,,
-6e9b0bbf-e750-51ce-8791-06c7a0b43c9d,Specialty Pizzas,BBQ Chicken,"12"" Medium",,1550,84,198,48,false,true,,
+88530257-97fa-5efa-af37-5c528791c07e,Classic Pizzas,Pepperoni,"12"" Medium",,1590,75,182,63,false,true,,/images/menu/little-caesars/001-pepperoni.webp
+e6112353-e36a-5c65-b7d0-f6c5f2469472,Classic Pizzas,Cheese,"12"" Medium",,1400,66,181,46,false,true,,/images/menu/little-caesars/002-cheese.webp
+1c6b1a4e-7d57-502c-b214-d312d203ddb6,Specialty Pizzas,Ultimate Supreme,"12"" Medium",,1750,83,191,74,false,true,,/images/menu/little-caesars/003-ultimate-supreme.webp
+4509d4d7-5262-5a27-96d0-19d78dc2af3f,Specialty Pizzas,3 Meat Treat,"12"" Medium",,1980,90,185,98,false,true,,/images/menu/little-caesars/004-3-meat-treat.webp
+a7d84085-95ef-5ff1-9386-e77631a98d2f,Specialty Pizzas,Canadian,"12"" Medium",,1820,83,185,84,false,true,,/images/menu/little-caesars/005-canadian.webp
+24c33d4c-86c3-570e-b3a7-ababc22242e3,Specialty Pizzas,Hula Hawaiian,"12"" Medium",,1590,83,207,49,false,true,,/images/menu/little-caesars/006-hula-hawaiian.webp
+d32a6c00-de29-5833-91aa-0410556a9559,Specialty Pizzas,Veggie,"12"" Medium",,1520,70,195,53,false,true,,/images/menu/little-caesars/007-veggie.webp
+6e9b0bbf-e750-51ce-8791-06c7a0b43c9d,Specialty Pizzas,BBQ Chicken,"12"" Medium",,1550,84,198,48,false,true,,/images/menu/little-caesars/008-bbq-chicken.webp
 e5a5d3db-1ede-5d7e-bab4-d76d549cf730,Specialty Pizzas,Stuffed Crust Cheese,"12"" Medium",,1760,98,181,75,false,true,,
 006c0a9a-7331-5b15-9a88-9cd58e3b474c,Specialty Pizzas,Stuffed Crust Pepperoni,"12"" Medium",,1960,106,182,93,false,true,,
-533b4c74-481a-5537-9a4a-c23816789c27,Classic Pizzas,Pepperoni,"14"" Large",,2160,105,236,90,false,true,,
-4c974c1b-7ff6-5f82-a140-0f5d13a08b5e,Classic Pizzas,Cheese,"14"" Large",,1920,94,235,68,false,true,,
-0095c894-8737-5b54-bbc7-e51dfd28684d,Specialty Pizzas,Ultimate Supreme,"14"" Large",,2390,115,247,107,false,true,,
-adf66e84-5a18-5380-9cf9-194bc66c8df5,Specialty Pizzas,3 Meat Treat,"14"" Large",,2560,119,238,127,false,true,,
-fd69f6ee-5b4f-594a-9818-6481b1c811d2,Specialty Pizzas,Hula Hawaiian,"14"" Large",,2160,115,268,72,false,true,,
-487c4c33-9b0c-5e07-b1a4-0c96a2768822,Specialty Pizzas,Canadian,"14"" Large",,2460,115,241,116,false,true,,
-a5f6c7b3-b48a-5ad3-ad09-2b08b035dd96,Specialty Pizzas,Veggie,"14"" Large",,2070,100,253,76,false,true,,
-99919812-c7d9-51ef-99b3-22a12df4f2fd,Specialty Pizzas,BBQ Chicken,"14"" Large",,2110,120,252,70,false,true,,
+533b4c74-481a-5537-9a4a-c23816789c27,Classic Pizzas,Pepperoni,"14"" Large",,2160,105,236,90,false,true,,/images/menu/little-caesars/001-pepperoni.webp
+4c974c1b-7ff6-5f82-a140-0f5d13a08b5e,Classic Pizzas,Cheese,"14"" Large",,1920,94,235,68,false,true,,/images/menu/little-caesars/002-cheese.webp
+0095c894-8737-5b54-bbc7-e51dfd28684d,Specialty Pizzas,Ultimate Supreme,"14"" Large",,2390,115,247,107,false,true,,/images/menu/little-caesars/003-ultimate-supreme.webp
+adf66e84-5a18-5380-9cf9-194bc66c8df5,Specialty Pizzas,3 Meat Treat,"14"" Large",,2560,119,238,127,false,true,,/images/menu/little-caesars/004-3-meat-treat.webp
+fd69f6ee-5b4f-594a-9818-6481b1c811d2,Specialty Pizzas,Hula Hawaiian,"14"" Large",,2160,115,268,72,false,true,,/images/menu/little-caesars/006-hula-hawaiian.webp
+487c4c33-9b0c-5e07-b1a4-0c96a2768822,Specialty Pizzas,Canadian,"14"" Large",,2460,115,241,116,false,true,,/images/menu/little-caesars/005-canadian.webp
+a5f6c7b3-b48a-5ad3-ad09-2b08b035dd96,Specialty Pizzas,Veggie,"14"" Large",,2070,100,253,76,false,true,,/images/menu/little-caesars/007-veggie.webp
+99919812-c7d9-51ef-99b3-22a12df4f2fd,Specialty Pizzas,BBQ Chicken,"14"" Large",,2110,120,252,70,false,true,,/images/menu/little-caesars/008-bbq-chicken.webp
 2120d06f-e5ea-5940-bc22-c80749219bb1,Specialty Pizzas,Stuffed Crust Cheese,"14"" Large",,2380,136,235,105,false,true,,
 1ecf4ab8-129a-5735-a108-d953d10509a4,Specialty Pizzas,Stuffed Crust Pepperoni,"14"" Large",,2630,146,236,126,false,true,,
-73833866-beb4-5fe3-8c43-8acd43445aca,Classic Pizzas,Pepperoni,Deep Dish,,2790,129,309,117,false,true,,
-f1e46335-a1ae-57e8-aa35-935c710b2e3f,Classic Pizzas,Cheese,Deep Dish,,2540,118,308,94,false,true,,
-7c0dec36-af2d-5d0f-b092-7d9ab213d774,Specialty Pizzas,Ultimate Supreme,Deep Dish,,3130,144,322,142,false,true,,
-560bd224-2c97-5744-8b24-ecfb8f85712b,Specialty Pizzas,3 Meat Treat,Deep Dish,,3300,147,310,163,false,true,,
-14f6c9a1-f670-528a-a24e-17e0beecf2db,Specialty Pizzas,Hula Hawaiian,Deep Dish,,2750,139,333,98,false,true,,
-d4d3022b-8755-5fbd-a387-aca1b720376a,Specialty Pizzas,Canadian,Deep Dish,,3030,138,313,138,false,true,,
-49e32f25-d5bb-516a-abc4-244e9fbd4baa,Specialty Pizzas,Veggie,Deep Dish,,2670,123,325,99,false,true,,
+73833866-beb4-5fe3-8c43-8acd43445aca,Classic Pizzas,Pepperoni,Deep Dish,,2790,129,309,117,false,true,,/images/menu/little-caesars/001-pepperoni.webp
+f1e46335-a1ae-57e8-aa35-935c710b2e3f,Classic Pizzas,Cheese,Deep Dish,,2540,118,308,94,false,true,,/images/menu/little-caesars/002-cheese.webp
+7c0dec36-af2d-5d0f-b092-7d9ab213d774,Specialty Pizzas,Ultimate Supreme,Deep Dish,,3130,144,322,142,false,true,,/images/menu/little-caesars/003-ultimate-supreme.webp
+560bd224-2c97-5744-8b24-ecfb8f85712b,Specialty Pizzas,3 Meat Treat,Deep Dish,,3300,147,310,163,false,true,,/images/menu/little-caesars/004-3-meat-treat.webp
+14f6c9a1-f670-528a-a24e-17e0beecf2db,Specialty Pizzas,Hula Hawaiian,Deep Dish,,2750,139,333,98,false,true,,/images/menu/little-caesars/006-hula-hawaiian.webp
+d4d3022b-8755-5fbd-a387-aca1b720376a,Specialty Pizzas,Canadian,Deep Dish,,3030,138,313,138,false,true,,/images/menu/little-caesars/005-canadian.webp
+49e32f25-d5bb-516a-abc4-244e9fbd4baa,Specialty Pizzas,Veggie,Deep Dish,,2670,123,325,99,false,true,,/images/menu/little-caesars/007-veggie.webp
 da053e70-23f4-5b9c-925b-ef45aa4c815b,Specialty Pizzas,Lunch Combo (4 slices) Deep!Deep! Dish- Pepperoni,Deep Dish,,1400,65,154,58,false,false,,
-bd040c37-39bb-5c4d-9466-11856d07bf1c,Breads and Sides,Crazy Bread,8 pieces,,790,25,123,23,false,false,,
+bd040c37-39bb-5c4d-9466-11856d07bf1c,Breads and Sides,Crazy Bread,8 pieces,,790,25,123,23,false,false,,/images/menu/little-caesars/012-crazy-bread.webp
 ee775d27-ddd5-5f71-8348-c7eb0bcbcd11,Breads and Sides,Crazy Sauce (1 sauce cup),,,45,2,10,0,false,false,,
-7393da06-c94a-58ad-a720-9b501d5b8ff1,Breads and Sides,Italian Cheese Bread,10 pieces,,1400,62,148,62,false,false,,
-4a27543e-02c2-59e4-8593-232e5ed28e68,Breads and Sides,Stuffed Crazy Bread,4 pieces,,950,41,123,34,false,false,,
-fb2376bf-5445-56de-919b-e5d24ca07fba,Breads and Sides,Cinnamon Bites,10 pieces,,1180,23,190,44,false,false,,
+7393da06-c94a-58ad-a720-9b501d5b8ff1,Breads and Sides,Italian Cheese Bread,10 pieces,,1400,62,148,62,false,false,,/images/menu/little-caesars/014-italian-cheese-bread.webp
+4a27543e-02c2-59e4-8593-232e5ed28e68,Breads and Sides,Stuffed Crazy Bread,4 pieces,,950,41,123,34,false,false,,/images/menu/little-caesars/015-stuffed-crazy-bread.webp
+fb2376bf-5445-56de-919b-e5d24ca07fba,Breads and Sides,Cinnamon Bites,10 pieces,,1180,23,190,44,false,false,,/images/menu/little-caesars/016-cinnamon-bites.webp
 2251ab3d-1823-5ec3-abd7-38741dd017a1,Caesar Wings,Oven Roasted,,,560,56,2,36,false,false,,
 527bb793-e37e-523b-8665-50b9bbcc5c69,Caesar Wings,Buffalo (Hot),,,570,57,3,37,false,false,,
 ed94b316-d6c1-5146-aa21-797d62057935,Caesar Wings,Buffalo (Mild),,,560,56,3,37,false,false,,
 6724e746-1775-5a57-8039-4d127c9c1b0c,Caesar Wings,BBQ,,,600,57,11,37,false,false,,
 e04bccfb-3d7a-5dc6-95d5-cb171391821e,Caesar Dips,Creamy Garlic Flavour,,,250,0.4,2,27,false,false,,
 9eb510ee-5bd4-5894-b7d1-bf87e02c18c7,Caesar Dips,Ranch,,,190,1,3,20,false,false,,
-6ac8b567-d058-52e8-af40-24871ead0bdf,Classic Pizzas,3 Meat Treat,"12"" Medium",,2050,94,196,99,false,true,,
-6848768c-df9d-5a7f-bf5e-8232445e810c,Classic Pizzas,3 Meat Treat,Deep Dish,,1770,78,145,92,false,true,,
-a6667b31-6698-54ec-bb9e-a9bcdc82afa9,Breads and Sides,Crazy Bread,6 pieces,,620,20,92,20,false,false,,
+6ac8b567-d058-52e8-af40-24871ead0bdf,Classic Pizzas,3 Meat Treat,"12"" Medium",,2050,94,196,99,false,true,,/images/menu/little-caesars/004-3-meat-treat.webp
+6848768c-df9d-5a7f-bf5e-8232445e810c,Classic Pizzas,3 Meat Treat,Deep Dish,,1770,78,145,92,false,true,,/images/menu/little-caesars/004-3-meat-treat.webp
+a6667b31-6698-54ec-bb9e-a9bcdc82afa9,Breads and Sides,Crazy Bread,6 pieces,,620,20,92,20,false,false,,/images/menu/little-caesars/012-crazy-bread.webp

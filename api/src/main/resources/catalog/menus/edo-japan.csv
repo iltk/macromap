@@ -1,9 +1,9 @@
 id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shareable,description,image_url
-561adb3c-eea1-5db4-8e0e-25cbe01371a1,Rice Meals,Chicken & Beef,,,563.5,34.8,76.4,12.1,false,false,,
-455c201d-7069-54f1-8e30-3aa34e980b83,Rice Meals,Fresh Grilled Vegetables,,,412.7,12.4,88.8,1.2,false,false,,
-a2698840-d1bf-585b-a619-69b41ae3d312,Rice Meals,Hawaiian Chicken,,,491.7,32,75.5,5.7,false,false,,
-73fa5602-fcb8-57a8-99e9-c301abf62a7a,Rice Meals,Sukiyaki Beef,,,629,36.7,76.4,18.4,false,false,,
-05f461b1-54be-51fa-bb8e-021f023f2ab3,Rice Meals,Teriyaki Chicken,,,498,32.8,76.4,5.8,false,false,,
+561adb3c-eea1-5db4-8e0e-25cbe01371a1,Rice Meals,Chicken & Beef,,,563.5,34.8,76.4,12.1,false,false,,/images/menu/edo-japan/001-chicken-and-beef.webp
+455c201d-7069-54f1-8e30-3aa34e980b83,Rice Meals,Fresh Grilled Vegetables,,,412.7,12.4,88.8,1.2,false,false,,/images/menu/edo-japan/002-fresh-grilled-vegetables.webp
+a2698840-d1bf-585b-a619-69b41ae3d312,Rice Meals,Hawaiian Chicken,,,491.7,32,75.5,5.7,false,false,,/images/menu/edo-japan/003-hawaiian-chicken.webp
+73fa5602-fcb8-57a8-99e9-c301abf62a7a,Rice Meals,Sukiyaki Beef,,,629,36.7,76.4,18.4,false,false,,/images/menu/edo-japan/004-sukiyaki-beef.webp
+05f461b1-54be-51fa-bb8e-021f023f2ab3,Rice Meals,Teriyaki Chicken,,,498,32.8,76.4,5.8,false,false,,/images/menu/edo-japan/005-teriyaki-chicken.webp
 79c3cbc3-a98d-560d-957a-52894ab7f411,Rice Meals,Tofu Teriyaki,,,622,22.1,106.4,1.4,false,false,,
 01c317bb-fd34-53df-acaf-1d342d33f6d2,Noodle Meals,Veggie Noodlefull,,,529.7,18.4,97.3,9,false,false,,
 623119d5-1169-5af3-a743-3a3b00702a10,Chop Chop Bowls,Beef Chop Chop,,,679.6,39.2,80.2,20.9,false,false,,
@@ -32,7 +32,7 @@ cbcea9d2-b63e-5ecc-9bd3-05e11c8ea5a3,Sushi,Surf & Turf Rolls,4 pc,,186.2,9.3,25.
 ec4d58e0-a761-5e6a-8615-910a5678152a,Sushi,Volcano Rolls,4 pc,,256,6,34,10,false,false,,
 6c494be5-59bb-50f8-af47-8651da443570,Sushi,Yam Rolls,4 pc,,183.9,2.8,29.6,5.1,false,false,,
 0cd2f26f-c830-539a-bd52-eaff8fb5a1c0,Sushi,Yam Rolls,8 pc,,359.3,5.4,58.6,10.2,false,false,,
-cb1d8cce-d5a0-5fe7-9ed4-8fee1e925ceb,Sushi Meals,Easi Meal,,,698.2,19.5,103.3,20,false,false,,
+cb1d8cce-d5a0-5fe7-9ed4-8fee1e925ceb,Sushi Meals,Easi Meal,,,698.2,19.5,103.3,20,false,false,,/images/menu/edo-japan/028-easi-meal.webp
 8c2d6ce9-48fc-532f-b318-cee1460bd424,Sushi Meals,Veggie Meal,,,629.9,12.4,120.1,10.5,false,false,,
 f3a32a20-a698-5f2b-b941-7cd35d95b302,KIDS MEALS (Inc. Juice & Pocky),Veggie Meal (Kids Chicken with Rice),,,349.1,17.5,57.2,5.4,false,false,,
 b024cf79-eff0-5fc3-b2e7-48796884a5dc,KIDS MEALS (Inc. Juice & Pocky),Veggie Meal (Kids Beef with Rice),,,414.6,19.5,57.2,11.7,false,false,,
@@ -41,14 +41,14 @@ b024cf79-eff0-5fc3-b2e7-48796884a5dc,KIDS MEALS (Inc. Juice & Pocky),Veggie Meal
 dd25dbef-2a2b-590c-8d0e-58197cb69b62,KIDS MEALS (Inc. Juice & Pocky),Kids Chicken with Ramen Noodles,,,388.1,20.7,60.7,7.5,false,false,,
 1f6c0b1a-5322-5c18-9ba5-47cc14acf2d6,KIDS MEALS (Inc. Juice & Pocky),Kids Beef with Ramen Noodles,,,453.7,22.6,60.7,13.8,false,false,,
 5099ae08-01a9-50fc-a614-c9cc67410cf9,KIDS MEALS (Inc. Juice & Pocky),Kids Beef with Ramen Noodles (Kids Sushi Meal),,,425.4,8.1,78.1,7.1,false,false,,
-40a27bae-3310-5525-b04a-890284a57004,Sides & Snacks,Gyoza,3 pc,,138,5.8,19.6,4,false,false,,
-48f447fd-8415-5646-bdaf-680872d6f005,Sides & Snacks,Gyoza,5 pc,,230,9.6,32.6,6.7,false,false,,
+40a27bae-3310-5525-b04a-890284a57004,Sides & Snacks,Gyoza,3 pc,,138,5.8,19.6,4,false,false,,/images/menu/edo-japan/037-gyoza.webp
+48f447fd-8415-5646-bdaf-680872d6f005,Sides & Snacks,Gyoza,5 pc,,230,9.6,32.6,6.7,false,false,,/images/menu/edo-japan/037-gyoza.webp
 79d36fcc-2f56-5383-8d67-2ae2c50d1e94,Sides & Snacks,Spring Rolls,1 pc,,90,3,16,0.5,false,false,,
-48edef01-c3bf-592b-a302-ed1702f5ff78,Sides & Snacks,Tempura Shrimp,3 pc,,158.8,6.8,10.8,10.2,false,false,,
-64edb740-f240-5a6e-b529-c67f5782328d,Sides & Snacks,Tempura Shrimp,5 pc,,264.6,11.3,18,17,false,false,,
+48edef01-c3bf-592b-a302-ed1702f5ff78,Sides & Snacks,Tempura Shrimp,3 pc,,158.8,6.8,10.8,10.2,false,false,,/images/menu/edo-japan/039-tempura-shrimp.webp
+64edb740-f240-5a6e-b529-c67f5782328d,Sides & Snacks,Tempura Shrimp,5 pc,,264.6,11.3,18,17,false,false,,/images/menu/edo-japan/039-tempura-shrimp.webp
 0f079658-859d-54d5-a367-d8aa980d6ea7,Sides & Snacks,Yam Tempura,,,311.8,3.1,40.5,14,false,false,,
 3da283fb-6f78-51c2-b53c-cfab38b291c5,Common Substitutions,Sub Ramen Noodles for White Rice,,,115.2,7.2,14,4.9,false,false,,
-9b5646fd-2eee-50a4-9a77-7130e59be9f7,Bubble Tea,Brown Sugar Milk Tea,,,725.3,2.1,150.2,0,false,false,,
-370be19e-3666-585e-93f2-cc7596f33f48,Bubble Tea,Mango Bubble Tea,,,226,0,57,0,false,false,,
-547ce6d3-0656-5056-a3d3-e4d454e40c74,Bubble Tea,Taro Bubble Tea,,,606.8,1,121.7,11.6,false,false,,
-eaf7b001-3524-58d3-8f0c-3ae0cc6a5c48,Bubble Tea,Strawberry Green Tea,,,207.9,0,53.7,0,false,false,,
+9b5646fd-2eee-50a4-9a77-7130e59be9f7,Bubble Tea,Brown Sugar Milk Tea,,,725.3,2.1,150.2,0,false,false,,/images/menu/edo-japan/042-brown-sugar-milk-tea.webp
+370be19e-3666-585e-93f2-cc7596f33f48,Bubble Tea,Mango Bubble Tea,,,226,0,57,0,false,false,,/images/menu/edo-japan/043-mango-bubble-tea.webp
+547ce6d3-0656-5056-a3d3-e4d454e40c74,Bubble Tea,Taro Bubble Tea,,,606.8,1,121.7,11.6,false,false,,/images/menu/edo-japan/044-taro-bubble-tea.webp
+eaf7b001-3524-58d3-8f0c-3ae0cc6a5c48,Bubble Tea,Strawberry Green Tea,,,207.9,0,53.7,0,false,false,,/images/menu/edo-japan/045-strawberry-green-tea.webp

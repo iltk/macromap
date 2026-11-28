@@ -2,9 +2,9 @@ id,section,name,size,serving_g,calories,protein_g,carbs_g,fat_g,needs_check,shar
 6969f558-4254-5ca0-8036-f3fb12021499,Menu,Tblt Bagel Sandwich,,,278,10,24,18,false,false,,
 b24a2e76-0704-5314-b864-d0a18ac6dd74,Menu,Tempeh + Just Egg Bagel,,,378,16,27,25,false,false,,
 a231ceb4-c2ad-583d-9882-f44b0334fb57,Menu,Field Roast + Just Egg Bagel,,,327,16,26,18,false,false,,
-f9d9095c-b0a5-5d76-97b9-f8c3902371e8,Menu,Ultimate Bagel Sandwich,,,563,24,37,37,false,false,,
-43562fde-c540-534b-9045-4d53988a1011,Menu,Field Roast + Just Egg English Muffin,,,286,17,6,16,false,false,,
-1c4707e1-b9a7-5e76-a598-f08dc628520b,Menu,Just Egg Wrap,,,366,13,41,14,false,false,,
+f9d9095c-b0a5-5d76-97b9-f8c3902371e8,Menu,Ultimate Bagel Sandwich,,,563,24,37,37,false,false,,/images/menu/copper-branch/004-ultimate-bagel-sandwich.webp
+43562fde-c540-534b-9045-4d53988a1011,Menu,Field Roast + Just Egg English Muffin,,,286,17,6,16,false,false,,/images/menu/copper-branch/005-field-roast-and-just-egg-english-muffin.webp
+1c4707e1-b9a7-5e76-a598-f08dc628520b,Menu,Just Egg Wrap,,,366,13,41,14,false,false,,/images/menu/copper-branch/006-just-egg-wrap.webp
 f30a1529-90ba-5405-b9a4-f62f04dc5a4d,Menu,Hash Brown Side,,,130,1,15,8,false,false,,
 b1b22c42-4001-5a2c-8d20-d4043da6c07e,Menu,Tempeh Triangles,,,213,17,13,10,false,false,,
 966aacfb-e4d0-5990-b670-19ad528d3f94,Menu,Tofu Cubes,,,156,10,8,6,false,false,,
@@ -22,34 +22,34 @@ e3d2e3df-b5f9-5d58-83ee-977944705b78,Menu,Gluten-Free Bun,,,238,4,38,7,false,fal
 ac43a508-d628-5675-83f7-44afadb573a3,Menu,Tortilla Wrap,,,211,6,33,6,false,false,,
 4aea87ac-d14c-5ec9-83c5-b8b78bea35a3,Menu,Sandwiches - Smoked Tempeh (no bread),,,433,13,51,21,false,false,,
 ff43adf5-5060-5dcf-bbd0-5938254d4f8b,Menu,Sandwiches - Falafel (no wrap),,,272,7,27,17,false,false,,
-0f981d55-e5c8-59aa-b710-1b94f7e17772,Menu,Tacos Pura Vida,,,658,14,77,31,false,false,,
-b106984c-a0f3-510b-93b5-c5c6f8ae5a5f,Menu,General Tao Bao Buns,,,405,15,34,19,false,false,,
-4fc1e2e3-870c-5b3b-9aab-e94cea626594,Menu,Burrito Branchero,,,426,17,52,12,false,false,,
-85c07719-6fd7-5453-81dd-51c1a359579a,Menu,Fries,Regular,,363,14,67,6,false,false,,
-b555a77b-4766-574b-b7e4-85eff18879d5,Menu,Fries,Large,,519,20,96,9,false,false,,
-9224ae6b-9774-5bd1-a932-7b009476e2ae,Menu,Sweet Potato Cubes,Regular,,827,15,157,18,false,false,,
-bddefe03-6b1b-5bcd-adb4-89efa584fdca,Menu,Sweet Potato Cubes,Large,,1053,19,200,22,false,false,,
-1e2ed288-5931-5ac6-bff6-1a900f9a4489,Menu,Caesar Salad,,,246,5,9,23,false,false,,
+0f981d55-e5c8-59aa-b710-1b94f7e17772,Menu,Tacos Pura Vida,,,658,14,77,31,false,false,,/images/menu/copper-branch/024-tacos-pura-vida.webp
+b106984c-a0f3-510b-93b5-c5c6f8ae5a5f,Menu,General Tao Bao Buns,,,405,15,34,19,false,false,,/images/menu/copper-branch/025-general-tao-bao-buns.webp
+4fc1e2e3-870c-5b3b-9aab-e94cea626594,Menu,Burrito Branchero,,,426,17,52,12,false,false,,/images/menu/copper-branch/026-burrito-branchero.webp
+85c07719-6fd7-5453-81dd-51c1a359579a,Menu,Fries,Regular,,363,14,67,6,false,false,,/images/menu/copper-branch/027-fries.webp
+b555a77b-4766-574b-b7e4-85eff18879d5,Menu,Fries,Large,,519,20,96,9,false,false,,/images/menu/copper-branch/027-fries.webp
+9224ae6b-9774-5bd1-a932-7b009476e2ae,Menu,Sweet Potato Cubes,Regular,,827,15,157,18,false,false,,/images/menu/copper-branch/028-sweet-potato-cubes.webp
+bddefe03-6b1b-5bcd-adb4-89efa584fdca,Menu,Sweet Potato Cubes,Large,,1053,19,200,22,false,false,,/images/menu/copper-branch/028-sweet-potato-cubes.webp
+1e2ed288-5931-5ac6-bff6-1a900f9a4489,Menu,Caesar Salad,,,246,5,9,23,false,false,,/images/menu/copper-branch/029-caesar-salad.webp
 cfb730cd-692c-5b2c-8c36-b3e702ca7b3a,Menu,Sririacha Coleslaw,,,94,4,22,0,false,false,,
-3faf7efd-c844-521b-96dd-aae053241f6e,Menu,Poutine,Regular,,543,14,85,18,false,false,,
-5d0ae74b-b4df-56a1-bddc-735ef45524b4,Menu,Poutine,Large,,794,20,123,26,false,false,,
-62122666-d2a1-56e5-a2b0-72134691072a,Menu,Sweet Potato Poutine,Regular,,1008,15,174,29,false,false,,
-415ca752-9d8e-55fd-9b4a-df09f007e799,Menu,Sweet Potato Poutine,Large,,1328,19,227,40,false,false,,
+3faf7efd-c844-521b-96dd-aae053241f6e,Menu,Poutine,Regular,,543,14,85,18,false,false,,/images/menu/copper-branch/031-poutine.webp
+5d0ae74b-b4df-56a1-bddc-735ef45524b4,Menu,Poutine,Large,,794,20,123,26,false,false,,/images/menu/copper-branch/031-poutine.webp
+62122666-d2a1-56e5-a2b0-72134691072a,Menu,Sweet Potato Poutine,Regular,,1008,15,174,29,false,false,,/images/menu/copper-branch/032-sweet-potato-poutine.webp
+415ca752-9d8e-55fd-9b4a-df09f007e799,Menu,Sweet Potato Poutine,Large,,1328,19,227,40,false,false,,/images/menu/copper-branch/032-sweet-potato-poutine.webp
 7071cacb-debc-580f-80fc-97c5163449a5,Menu,Chili Cheez Fries,Regular,,595,18,93,17,false,false,,
 45a8d769-4a80-5d1e-be6e-0be2b595a450,Menu,Chili Cheez Fries,Large,,876,27,136,26,false,false,,
-96d2e784-ad4e-54b4-a9ac-d335a74f60e6,Menu,Buffalo Wings,,,239,14,18,9,false,false,,
-7722211f-a039-5746-abe9-8ee4c9bbbf15,Menu,Buffalo Wings,,,468,29,34,19,false,false,,
+96d2e784-ad4e-54b4-a9ac-d335a74f60e6,Menu,Buffalo Wings,,,239,14,18,9,false,false,,/images/menu/copper-branch/034-buffalo-wings.webp
+7722211f-a039-5746-abe9-8ee4c9bbbf15,Menu,Buffalo Wings,,,468,29,34,19,false,false,,/images/menu/copper-branch/034-buffalo-wings.webp
 86e02a22-967b-5368-8f9e-bb22a2e40287,Menu,Chicken Fingers (5) + Fries,,,926,32,117,40,false,false,,
-d27ea0b5-e094-52ed-a3af-29961106def4,Menu,Nachos,,,813,15,107,38,false,false,,
-78ff8e6d-2633-5aca-86bb-f6426827af83,Menu,Smoothie - Edison,,,278,5,48,8,false,false,,
-b6946b13-c02b-519e-9003-49d832c9fb20,Menu,Smoothie - Gandhi,,,233,6,53,1,false,false,,
-79b8ed78-3c9e-54f6-ae05-de2c06f26ad0,Menu,Smoothie - Phoenix,,,271,3,61,3,false,false,,
-391b388a-a69e-5291-a9fa-bee7cd6b02a2,Menu,Smoothie - Revolution,,,460,26,61,18,false,false,,
+d27ea0b5-e094-52ed-a3af-29961106def4,Menu,Nachos,,,813,15,107,38,false,false,,/images/menu/copper-branch/036-nachos.webp
+78ff8e6d-2633-5aca-86bb-f6426827af83,Menu,Smoothie - Edison,,,278,5,48,8,false,false,,/images/menu/copper-branch/037-smoothie-edison.webp
+b6946b13-c02b-519e-9003-49d832c9fb20,Menu,Smoothie - Gandhi,,,233,6,53,1,false,false,,/images/menu/copper-branch/038-smoothie-gandhi.webp
+79b8ed78-3c9e-54f6-ae05-de2c06f26ad0,Menu,Smoothie - Phoenix,,,271,3,61,3,false,false,,/images/menu/copper-branch/039-smoothie-phoenix.webp
+391b388a-a69e-5291-a9fa-bee7cd6b02a2,Menu,Smoothie - Revolution,,,460,26,61,18,false,false,,/images/menu/copper-branch/040-smoothie-revolution.webp
 f2a62884-c372-5840-a897-4e7538f6c6e1,Menu,Smoothie - Revolution (Kids - Chicken Fingers),,,542,19,68,23,false,false,,
 3a3672ae-b45f-5cc2-b804-5ee6fcdfc6d9,Menu,Smoothie - Revolution (Kids - Quesadilla),,,348,10,55,10,false,false,,
 a2459fad-39cc-5117-8547-28d84e24713d,Menu,Cheezecake,,,463,7,40,35,false,false,,
-52a64e6e-08e2-5f81-b966-481bc25050c6,Menu,Cinnamon Bun,,,314,4,50,12,false,false,,
-746ec7cc-ed8d-5153-86d9-cd4ceb646313,Menu,Coffee Cake Muffin,,,490,4,79,17,false,false,,
+52a64e6e-08e2-5f81-b966-481bc25050c6,Menu,Cinnamon Bun,,,314,4,50,12,false,false,,/images/menu/copper-branch/044-cinnamon-bun.webp
+746ec7cc-ed8d-5153-86d9-cd4ceb646313,Menu,Coffee Cake Muffin,,,490,4,79,17,false,false,,/images/menu/copper-branch/045-coffee-cake-muffin.webp
 a7093c86-c18b-57e8-9972-9e6f804a30be,Menu,Cookie Chocolate Chip,,,224,0,31,11,false,false,,
 e5f00552-d4b2-5c21-9f09-8f33a2d970d8,Menu,Cookie S'Mores,,,330,3,46,15,false,false,,
-9dff1e4c-12ce-54c6-9650-04e33395e13d,Menu,Zucchini Brownie,,,320,3,42,19,false,false,,
+9dff1e4c-12ce-54c6-9650-04e33395e13d,Menu,Zucchini Brownie,,,320,3,42,19,false,false,,/images/menu/copper-branch/048-zucchini-brownie.webp

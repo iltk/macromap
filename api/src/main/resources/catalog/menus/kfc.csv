@@ -14,31 +14,31 @@ c87cc565-180d-57aa-9f2a-c67aa83bb71c,Original Recipe Chicken,Wing,,,160,12,6,9,f
 89ac1547-7008-51d3-9d7e-573bfb3ad6b9,Extra Crispy Chicken,Drumstick,,,150,15,2,9,false,false,,
 4bdc680d-fc65-532e-838f-712c2b94ee43,Extra Crispy Chicken,Wing,,,190,14,4,13,false,false,,
 b314add0-d85f-5c02-82fa-d147ff90731b,Extra Crispy Chicken,Thigh,,,250,15,7,18,false,false,,
-edf8e729-7542-54ce-bc7e-69273d526976,Sandwiches & Wraps,Famous Chicken Sandwich,,,690,35,58,36,false,false,,
-9f7d2a6e-f3e3-5fb1-aeef-0de50222b4c3,Sandwiches & Wraps,Spicy Famous Chicken Sandwich,,,700,35,58,37,false,false,,
-29f8e537-8cd3-544d-92ae-83ed74cf1652,Sandwiches & Wraps,Deluxe Famous Chicken Sandwich,,,755,39,60,40,false,false,,
-7e3a47a8-b1a6-55d2-8a3f-d77553f9e857,Sandwiches & Wraps,Spicy Deluxe Famous Chicken Sandwich,,,760,39,61,41,false,false,,
-1cc329fd-af90-56ed-a55b-f19d0643bc78,Sandwiches & Wraps,Big Crunch,,,620,25,57,34,false,false,,
-fb3356db-570d-5b58-8379-46df407d245c,Sandwiches & Wraps,Spicy Big Crunch,,,630,25,57,34,false,false,,
+edf8e729-7542-54ce-bc7e-69273d526976,Sandwiches & Wraps,Famous Chicken Sandwich,,,690,35,58,36,false,false,,/images/menu/kfc/006-famous-chicken-sandwich.webp
+9f7d2a6e-f3e3-5fb1-aeef-0de50222b4c3,Sandwiches & Wraps,Spicy Famous Chicken Sandwich,,,700,35,58,37,false,false,,/images/menu/kfc/007-spicy-famous-chicken-sandwich.webp
+29f8e537-8cd3-544d-92ae-83ed74cf1652,Sandwiches & Wraps,Deluxe Famous Chicken Sandwich,,,755,39,60,40,false,false,,/images/menu/kfc/008-deluxe-famous-chicken-sandwich.webp
+7e3a47a8-b1a6-55d2-8a3f-d77553f9e857,Sandwiches & Wraps,Spicy Deluxe Famous Chicken Sandwich,,,760,39,61,41,false,false,,/images/menu/kfc/009-spicy-deluxe-famous-chicken-sandwich.webp
+1cc329fd-af90-56ed-a55b-f19d0643bc78,Sandwiches & Wraps,Big Crunch,,,620,25,57,34,false,false,,/images/menu/kfc/010-big-crunch.webp
+fb3356db-570d-5b58-8379-46df407d245c,Sandwiches & Wraps,Spicy Big Crunch,,,630,25,57,34,false,false,,/images/menu/kfc/011-spicy-big-crunch.webp
 a55a8ce0-549f-5d0e-8208-a48c7c5c9749,Sandwiches & Wraps,Deluxe Big Crunch,,,690,28,59,38,false,false,,
-0c23b017-a26c-5f8a-8a89-dcae89483e02,Sandwiches & Wraps,Spicy Deluxe Big Crunch,,,690,29,60,38,false,false,,
-ea8e5e81-6b18-586d-b832-0d80677936e4,Sandwiches & Wraps,Zinger Sandwich,,,640,25,59,35,false,false,,
-782ca744-ede6-5449-b212-2d5149668140,Sandwiches & Wraps,Zinger Twister,,,660,24,59,37,false,false,,
+0c23b017-a26c-5f8a-8a89-dcae89483e02,Sandwiches & Wraps,Spicy Deluxe Big Crunch,,,690,29,60,38,false,false,,/images/menu/kfc/013-spicy-deluxe-big-crunch.webp
+ea8e5e81-6b18-586d-b832-0d80677936e4,Sandwiches & Wraps,Zinger Sandwich,,,640,25,59,35,false,false,,/images/menu/kfc/014-zinger-sandwich.webp
+782ca744-ede6-5449-b212-2d5149668140,Sandwiches & Wraps,Zinger Twister,,,660,24,59,37,false,false,,/images/menu/kfc/015-zinger-twister.webp
 c72fb4e8-8086-5699-802f-20d0658e243a,Sandwiches & Wraps,Deluxe Zinger,,,680,32,60,35,false,false,,
 b9e1e534-924b-52f0-ad18-b27769025359,Sandwiches & Wraps,Cheese,,,80,5,0,6,false,false,,
 d2d19788-cc6b-561e-83c6-69b8aaa0e6c8,Sandwiches & Wraps,Deluxe It Up,,,60,4,2,5,false,false,,
 301fd5dc-928a-5d12-a100-afd0e8bc97e1,Snackables & Sides,Hot Wings 5 wings,,,380,27,15,24,false,false,,
 319261ef-91b0-5a1d-9ada-b7793e512b5d,Snackables & Sides,Hot Wings 10 wings,,,760,55,31,48,false,false,,
 b476ab24-895a-57c5-9a60-a90f6841bfac,Snackables & Sides,Hot Wings 20 wings,,,1520,109,62,95,false,false,,
-6dca50a5-5ba8-5eac-8a95-3c36553b749f,Snackables & Sides,Popcorn Chicken Individual size,,,170,9,12,10,false,false,,
-3bd525e7-9ad7-5ea4-8ca4-5db546670f5c,Snackables & Sides,Popcorn Chicken Small size,,,370,19,26,21,false,false,,
-1d85df92-e997-5c56-b4d0-142234aca9af,Snackables & Sides,Popcorn Chicken Large size,,,1000,52,71,57,false,false,,
+6dca50a5-5ba8-5eac-8a95-3c36553b749f,Snackables & Sides,Popcorn Chicken Individual size,,,170,9,12,10,false,false,,/images/menu/kfc/022-popcorn-chicken-individual-size.webp
+3bd525e7-9ad7-5ea4-8ca4-5db546670f5c,Snackables & Sides,Popcorn Chicken Small size,,,370,19,26,21,false,false,,/images/menu/kfc/023-popcorn-chicken-small-size.webp
+1d85df92-e997-5c56-b4d0-142234aca9af,Snackables & Sides,Popcorn Chicken Large size,,,1000,52,71,57,false,false,,/images/menu/kfc/024-popcorn-chicken-large-size.webp
 790086a8-491d-5214-805b-d2ef3db90528,Snackables & Sides,Seasoned French Fries Individual size,,,310,5,45,13,false,false,,
-cab8ce36-909c-5a67-aa3a-fdf147c2cc4e,Snackables & Sides,Seasoned French Fries Large size,,,1320,23,191,55,false,false,,
+cab8ce36-909c-5a67-aa3a-fdf147c2cc4e,Snackables & Sides,Seasoned French Fries Large size,,,1320,23,191,55,false,false,,/images/menu/kfc/026-seasoned-french-fries-large-size.webp
 eae971ac-64c2-50e5-93a7-3ef2b5d3495b,Snackables & Sides,Crispy Onion Rings Individual size,,,360,4,45,18,false,false,,
 e95bbf36-ca2c-51ef-ad27-36d46385b20f,Snackables & Sides,Crispy Onion Rings Large size,,,1180,13,150,61,false,false,,
-ff7a83c1-81df-512f-958b-226980cd9096,Snackables & Sides,Gravy Individual size,,,45,1,7,1,false,false,,
-09de0ea1-07ec-56bf-b7bb-c55131664982,Snackables & Sides,Gravy Large size,,,210,5,35,6,false,false,,
+ff7a83c1-81df-512f-958b-226980cd9096,Snackables & Sides,Gravy Individual size,,,45,1,7,1,false,false,,/images/menu/kfc/029-gravy-individual-size.webp
+09de0ea1-07ec-56bf-b7bb-c55131664982,Snackables & Sides,Gravy Large size,,,210,5,35,6,false,false,,/images/menu/kfc/030-gravy-large-size.webp
 875a8c3d-c1e3-5730-b2bf-7be8387a7ce2,Snackables & Sides,Original Recipe Corn Individual size,,,150,2,11,11,false,false,,
 ae70e0a6-74b8-568c-8539-f5b1470091e2,Snackables & Sides,Original Recipe Corn Large size,,,700,10,50,52,false,false,,
 4de8d843-5623-59c5-a326-3b8ee3c5f7e4,Snackables & Sides,Popcorn Chicken Poutine 1 Poutine,,,950,35,93,50,false,false,,
@@ -49,8 +49,8 @@ c608ba0f-ca85-50f0-83dd-97fc11b3d1a0,Snackables & Sides,Mash Potatoes & Gravy La
 47fa12e1-1190-58b2-a863-f9ebc4bbcd23,Snackables & Sides,Famous Bowl Individual size,,,600,16,62,33,false,false,,
 2582a890-856d-540d-9bf3-b0f571e1673a,Salads,Coleslaw Salad Individual size,,,220,1,7,21,false,false,,
 8d00c907-c50d-55c6-9667-e307bf82e10e,Salads,Coleslaw Salad Large size,,,940,4,31,91,false,false,,
-d2968001-d97b-5474-9baa-6458a8fe62e4,Salads,Macaroni Salad Individual size,,,300,3,20,24,false,false,,
-c5952b2d-228e-5a13-9359-c6ad4250ca3e,Salads,Macaroni Salad Large size,,,1050,12,70,86,false,false,,
+d2968001-d97b-5474-9baa-6458a8fe62e4,Salads,Macaroni Salad Individual size,,,300,3,20,24,false,false,,/images/menu/kfc/041-macaroni-salad-individual-size.webp
+c5952b2d-228e-5a13-9359-c6ad4250ca3e,Salads,Macaroni Salad Large size,,,1050,12,70,86,false,false,,/images/menu/kfc/042-macaroni-salad-large-size.webp
 13ba1d64-1f89-5e5b-b8fb-5cd54d8f4a03,Dips,Buttermilk Ranch Dipping Sauce 1 dip cup,,,220,0,3,23,false,false,,
 cc255768-dc71-5510-a09f-f150d8c0ec30,Dips,Sweet and Smokey BBQ Dipping Sauce 1 dip cup,,,100,1,23,0,false,false,,
 d5b5b95d-cdd1-5aa6-82e8-4d408f4646dd,Dips,Carolina Honey Mustard Dipping Sauce 1 dip cup,,,130,1,12,9,false,false,,
