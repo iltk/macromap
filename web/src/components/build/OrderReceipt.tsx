@@ -1,10 +1,7 @@
 import { useState } from "react";
 import { notify } from "../../stores/notify";
-import { clearPlan, saveOrder, setPlanQty, addToPlan, totalsOf, useOrder } from "../../stores/order";
-import { toItemRef } from "../../stores/compare";
-import type { MenuItem } from "../../types/venues";
+import { clearPlan, saveOrder, setPlanQty, totalsOf, useOrder } from "../../stores/order";
 import { MACRO_COLORS } from "../../utils/macros";
-import { lighterSwap } from "../../utils/swaps";
 import { FoodImage } from "../media/FoodImage";
 import { ui } from "../ui/styles";
 import { undoable } from "../ui/undoable";
@@ -13,7 +10,7 @@ import { QtyStepper } from "../ui/QtyStepper";
 
 const r = Math.round;
 
-export function OrderReceipt({ menus }: { menus: Map<string, MenuItem[]> }) {
+export function OrderReceipt() {
   const { plan } = useOrder();
   const [naming, setNaming] = useState<string | null>(null);
   const t = totalsOf(plan);
@@ -41,9 +38,6 @@ export function OrderReceipt({ menus }: { menus: Map<string, MenuItem[]> }) {
     <div>
       <ul className="divide-y divide-dashed divide-gray-200">
         {plan.map(({ item, qty }) => {
-          const menu = menus.get(item.restaurantSlug);
-          const full = menu?.find((m) => m.id === item.id);
-          const swap = full && menu ? lighterSwap({ ...full, section: full.menuCategory ?? "Other" }, menu) : null;
           return (
             <li key={item.id} className="px-5 py-3">
               <div className="flex items-center gap-3">
@@ -61,19 +55,6 @@ export function OrderReceipt({ menus }: { menus: Map<string, MenuItem[]> }) {
                   onIncrease={() => setPlanQty(item.id, qty + 1)}
                 />
               </div>
-              {swap && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setPlanQty(item.id, 0);
-                    for (let i = 0; i < qty; i++) addToPlan(toItemRef(swap.item, item.restaurantName, item.restaurantSlug));
-                  }}
-                  className="mt-2 ml-13 block text-left text-xs text-accent-ink hover:underline"
-                >
-                  Lighter swap: {swap.item.name} · −{r(swap.caloriesSaved * qty)} cal
-                  {swap.proteinChange !== 0 && `, ${swap.proteinChange > 0 ? "+" : "−"}${r(Math.abs(swap.proteinChange) * qty)} g protein`}
-                </button>
-              )}
             </li>
           );
         })}

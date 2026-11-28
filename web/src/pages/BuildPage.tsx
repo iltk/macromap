@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router";
 import { fetchRestaurantMenu, fetchRestaurants } from "../api/venues";
 import { MenuPicker } from "../components/build/MenuPicker";
@@ -10,7 +10,6 @@ import { Icon } from "../components/ui/icons";
 import { ui } from "../components/ui/styles";
 import { useApi } from "../hooks/useApi";
 import { totalsOf, useOrder } from "../stores/order";
-import type { MenuItem } from "../types/venues";
 
 export function BuildPage() {
   const [params, setParams] = useSearchParams();
@@ -24,13 +23,6 @@ export function BuildPage() {
   useEffect(() => {
     document.title = "Build a meal · MacroMap";
   }, []);
-
-  // swap hints need the full menu; only the open restaurant's is loaded
-  const menus = useMemo(() => {
-    const m = new Map<string, MenuItem[]>();
-    if (menu.data) m.set(menu.data.slug, menu.data.menu);
-    return m;
-  }, [menu.data]);
 
   const choose = (s: string | null) => setParams(s ? { r: s } : {}, { replace: false });
 
@@ -65,7 +57,7 @@ export function BuildPage() {
             <aside className="hidden lg:sticky lg:top-20 lg:block lg:self-start">
               <div className="overflow-hidden rounded-xl border border-gray-200 bg-white">
                 <h2 className="border-b border-gray-200 px-5 py-3 text-sm font-semibold text-gray-900">Your order</h2>
-                <OrderReceipt menus={menus} />
+                <OrderReceipt />
               </div>
             </aside>
           </div>
@@ -94,7 +86,7 @@ export function BuildPage() {
             </button>
           </div>
           <div className="flex-1 overflow-y-auto">
-            <OrderReceipt menus={menus} />
+            <OrderReceipt />
           </div>
         </div>
       )}

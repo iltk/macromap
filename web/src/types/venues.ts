@@ -117,5 +117,3 @@ export interface RestaurantMenu {
   locationCount: number;
   menu: MenuItem[];
 }
-
-/** GET /api/suggestions */
