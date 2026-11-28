@@ -56,7 +56,7 @@ public class SearchService {
     private List<MenuItemHit> findItems(SearchQuery q) {
         Comparator<Scored<MenuItem>> order = Comparator.comparingInt((Scored<MenuItem> s) -> s.score()).reversed();
         if (q.hasMacroFilter()) order = order.thenComparing(s -> -proteinOf(s.value()));
-        return menuItems.findAllWithRestaurant().stream()
+        return menuItems.findSearchCandidates(q).stream() // SQL narrows; Java still decides and ranks
                 .filter(m -> passesMacroFilters(m, q))
                 .map(m -> new Scored<>(m, q.matchScore(m.getName() + " " + Objects.toString(m.getMenuCategory(), "") + " " + m.getRestaurant().getName())))
                 .filter(s -> s.score() > 0)

@@ -9,7 +9,7 @@ import java.util.List;
 import java.util.UUID;
 
 @Repository
-public interface MenuItemRepository extends JpaRepository<MenuItem, UUID> {
+public interface MenuItemRepository extends JpaRepository<MenuItem, UUID>, MenuItemSearch {
 
     List<MenuItem> findByRestaurantIdOrderByMenuCategoryAscNameAsc(Long restaurantId);
 

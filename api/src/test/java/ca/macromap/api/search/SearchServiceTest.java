@@ -45,7 +45,7 @@ class SearchServiceTest {
         aw.setSlug("aw");
         aw.setName("A&W");
         aw.setCategory("restaurant");
-        when(items.findAllWithRestaurant()).thenReturn(List.of(
+        when(items.findSearchCandidates(any())).thenReturn(List.of(
                 item(aw, "Teen Burger", "Burger", 500, 27, 36),
                 item(aw, "Teen Burger (Lettuce-Wrapped)", "Burger", 340, 20, 9),
                 item(aw, "Grandpa Burger", "Burger", 760, 53, 35),
