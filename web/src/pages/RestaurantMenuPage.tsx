@@ -75,7 +75,7 @@ function MenuView({ restaurant }: { restaurant: RestaurantMenu }) {
             <h1 className="text-2xl font-bold text-gray-900">{restaurant.name}</h1>
             {restaurant.description && <p className="mt-0.5 text-gray-600">{restaurant.description}</p>}
             <p className="mt-1 text-sm text-gray-500">
-              {menu.length} menu items · {restaurant.locationCount} locations in Toronto
+              {menu.length} menu items · {restaurant.locationCount} locations in Ontario
             </p>
           </div>
         </div>

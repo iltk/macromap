@@ -47,7 +47,7 @@ export function RestaurantsPage() {
       <SiteHeader />
       <main className="mx-auto max-w-5xl px-4 pt-8 pb-16 sm:px-5">
         <h1 className="text-2xl font-bold text-gray-900">Restaurants</h1>
-        <p className="mt-1 text-gray-600">Fast-food menus in Toronto, with calories, protein, carbs and fat for every item.</p>
+        <p className="mt-1 text-gray-600">Fast-food menus in Ontario, with calories, protein, carbs and fat for every item.</p>
 
         <PrefsNote className="mt-4 text-sm" />
         <p className="mt-1 text-sm text-gray-700">

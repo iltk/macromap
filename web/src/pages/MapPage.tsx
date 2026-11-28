@@ -26,7 +26,9 @@ import { TORONTO, distanceMeters, nearest } from "../utils/geo";
 
 
 
-const COVERAGE_RADIUS_M = 60_000;
+// a position counts as covered when a location is this close
+const COVERAGE_RADIUS_M = 25_000;
+const FIT_RADIUS_M = 60_000;
 const isDesktop = () => window.matchMedia("(min-width: 768px)").matches;
 
 export function MapPage() {
@@ -49,6 +51,11 @@ export function MapPage() {
     chain: searchParams.get("chain"),
   }));
   const [center, setCenter] = useState<Coordinates>(TORONTO);
+  const isCovered = useCallback(
+    (p: Coordinates) => venues.some((v) => distanceMeters(p, { lat: v.latitude, lng: v.longitude }) <= COVERAGE_RADIUS_M),
+    [venues],
+  );
+  const origin = (): Coordinates => (userPosition && isCovered(userPosition) ? userPosition : center);
   const [mapReady, setMapReady] = useState(false);
   const { containerRef, height: sheetHeight, dragging, handleProps, snap, reveal } = useBottomSheet(
     searchParams.get("place") ? "half" : "peek",
@@ -106,18 +113,21 @@ export function MapPage() {
   }, [mapReady, details, flyTo]);
 
   useEffect(() => {
-    if (!mapReady || !userPosition || centeredOnUser.current) return;
+    if (!mapReady || !userPosition || centeredOnUser.current || venues.length === 0) return;
     centeredOnUser.current = true;
-    if (distanceMeters(userPosition, TORONTO) <= COVERAGE_RADIUS_M) {
+    if (isCovered(userPosition)) {
       mapRef.current?.flyTo({ center: [userPosition.lng, userPosition.lat], zoom: 15, duration: 1000 });
     }
-  }, [mapReady, userPosition]);
+  }, [mapReady, userPosition, venues.length, isCovered]);
 
   useEffect(() => {
     const slug = pendingFitChain.current;
     if (!mapReady || !slug || venues.length === 0) return;
     pendingFitChain.current = null;
-    const pts = venues.filter((v) => v.slug === slug && distanceMeters({ lat: v.latitude, lng: v.longitude }, TORONTO) <= COVERAGE_RADIUS_M);
+    const all = venues.filter((v) => v.slug === slug);
+    const from = userPosition && isCovered(userPosition) ? userPosition : center;
+    const near = all.filter((v) => distanceMeters({ lat: v.latitude, lng: v.longitude }, from) <= FIT_RADIUS_M);
+    const pts = near.length > 0 ? near : all;
     if (pts.length === 0) return;
     const lngs = pts.map((p) => p.longitude);
     const lats = pts.map((p) => p.latitude);
@@ -128,7 +138,7 @@ export function MapPage() {
       ],
       { padding: 60, maxZoom: 15, duration: 800 },
     );
-  }, [mapReady, venues]);
+  }, [mapReady, venues, userPosition, center, isCovered]);
 
   useEffect(() => {
     setSearchParams(
@@ -153,8 +163,6 @@ export function MapPage() {
     return () => window.removeEventListener("keydown", onKey);
   }, [selectLocation]);
 
-  const origin = (): Coordinates =>
-    userPosition && distanceMeters(userPosition, TORONTO) <= COVERAGE_RADIUS_M ? userPosition : center;
 
   const handleSelectRestaurant = (hit: RestaurantHit) => {
     setFilters((f) => ({ ...f, chain: hit.slug }));
@@ -190,7 +198,7 @@ export function MapPage() {
     else void copy(url, "Link copied");
   };
 
-  const outsideCoverage = userPosition !== null && distanceMeters(userPosition, TORONTO) > COVERAGE_RADIUS_M;
+  const outsideCoverage = userPosition !== null && venues.length > 0 && !isCovered(userPosition);
 
   return (
     <div className="flex h-dvh w-screen flex-col overflow-hidden">
@@ -260,7 +268,7 @@ export function MapPage() {
           <div className="pointer-events-none absolute top-3 left-3 flex max-w-[60%] flex-col items-start gap-1.5">
             {venuesLoading && <Note>Loading places…</Note>}
             {!HAS_MAP_KEY && <Note>Missing VITE_MAPTILER_KEY in web/.env.local</Note>}
-            {outsideCoverage && <Note>MacroMap covers Toronto for now</Note>}
+            {outsideCoverage && <Note>MacroMap covers Ontario for now</Note>}
             {fitsBySlug && (
               <Note>
                 <Icon name="tune" className="mr-1 inline h-3.5 w-3.5 align-[-2px]" />
