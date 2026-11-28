@@ -74,22 +74,42 @@ public class SuggestionService {
             if (q.proteinTopUp()) return; // single items only
 
             List<ComboSuggestion> chainCombos = new ArrayList<>();
+            // Classify each item once (regex work), instead of once per pair
+            List<Candidate> mains = new ArrayList<>();
+            List<Candidate> sides = new ArrayList<>();
             for (int i = 0; i < menu.size(); i++) {
-                for (int j = i + 1; j < menu.size(); j++) {
-                    MenuItem a = menu.get(i), b = menu.get(j);
-                    if (!SuggestionScorer.goodPair(a, b)) continue;
-                    List<MenuItem> pair = List.of(a, b);
-                    double cal = SuggestionScorer.sum(pair, MenuItem::getCalories);
-                    if (!SuggestionScorer.fitsCalories(cal, r)) continue;
+                MenuItem m = menu.get(i);
+                if (SuggestionScorer.condiment(m)) continue;
+                Candidate c = new Candidate(m, i, SuggestionScorer.baseName(m.getName()), m.getCalories() == null ? 0 : m.getCalories());
+                (SuggestionScorer.sideLike(m) ? sides : mains).add(c);
+            }
+            // A combo is always one main + one side, and sides sorted by calories let us stop early
+            sides.sort(Comparator.comparingDouble(Candidate::calories));
+            List<ScoredPair> scored = new ArrayList<>();
+            for (Candidate main : mains) {
+                for (Candidate side : sides) {
+                    double cal = main.calories() + side.calories();
+                    if (!SuggestionScorer.fitsCalories(cal, r)) break; // every later side is bigger
+                    if (main.base().equals(side.base())) continue;
+                    // keep the menu order inside the pair, as the response always had
+                    List<MenuItem> pair = main.index() < side.index() ? List.of(main.item(), side.item()) : List.of(side.item(), main.item());
                     double score = SuggestionScorer.score(pair, r);
                     if (score <= 0) continue; // same rule as single items
-                    chainCombos.add(new ComboSuggestion(
-                            pair.stream().map(MenuItemDto::from).toList(), ref, (int) cal,
-                            dec(SuggestionScorer.sumDecimal(pair, MenuItem::getProtein)),
-                            dec(SuggestionScorer.sumDecimal(pair, MenuItem::getCarbs)),
-                            dec(SuggestionScorer.sumDecimal(pair, MenuItem::getFat)),
-                            round(score), locs));
+                    scored.add(new ScoredPair(pair, cal, round(score), Math.min(main.index(), side.index()), Math.max(main.index(), side.index())));
                 }
+            }
+            // Build response objects only for the few pairs that will be returned
+            // ties break by menu order, the order the old all-pairs loop produced
+            scored.sort(Comparator.comparingDouble(ScoredPair::score).reversed()
+                    .thenComparingInt(ScoredPair::first).thenComparingInt(ScoredPair::second));
+            for (ScoredPair sp : scored.subList(0, Math.min(MAX_COMBOS_PER_CHAIN, scored.size()))) {
+                List<MenuItem> pair = sp.items();
+                chainCombos.add(new ComboSuggestion(
+                        pair.stream().map(MenuItemDto::from).toList(), ref, (int) sp.calories(),
+                        dec(SuggestionScorer.sumDecimal(pair, MenuItem::getProtein)),
+                        dec(SuggestionScorer.sumDecimal(pair, MenuItem::getCarbs)),
+                        dec(SuggestionScorer.sumDecimal(pair, MenuItem::getFat)),
+                        sp.score(), locs));
             }
             chainCombos.sort(Comparator.comparingDouble(ComboSuggestion::score).reversed());
             combos.addAll(chainCombos.stream().limit(MAX_COMBOS_PER_CHAIN).toList());
@@ -103,6 +123,12 @@ public class SuggestionService {
         return new SuggestionResponse(
                 items.stream().sorted(itemOrder).limit(q.limit()).toList(),
                 combos.stream().sorted(comboOrder).limit(Math.max(1, q.limit() / 2)).toList());
+    }
+
+    private record Candidate(MenuItem item, int index, String base, double calories) {
+    }
+
+    private record ScoredPair(List<MenuItem> items, double calories, double score, int first, int second) {
     }
 
     /** Nearest few locations of each chain within the radius, keyed by restaurant id. */
