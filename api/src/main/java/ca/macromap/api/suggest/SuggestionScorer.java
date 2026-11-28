@@ -99,7 +99,8 @@ public final class SuggestionScorer {
     private static final java.util.regex.Pattern SIDE_SECTION =
             java.util.regex.Pattern.compile("side|drink|beverage|dessert|snack|bakery|baked", java.util.regex.Pattern.CASE_INSENSITIVE);
     private static final java.util.regex.Pattern SIDE_NAME = java.util.regex.Pattern.compile(
-            "fries|hash ?brown|onion rings|poutine|salad|soup|coffee|tea|juice|milk|smoothie|shake|float|turnover|cookie|muffin|donut|timbits|hash bites",
+            // whole words only, so "McMuffin" isn't mistaken for a muffin
+            "\\b(fries|hash ?browns?|onion rings|poutine|salad|soup|coffee|tea|juice|milk|smoothie|shake|float|turnover|cookie|muffin|donut|timbits|hash bites)\\b",
             java.util.regex.Pattern.CASE_INSENSITIVE);
     private static final java.util.regex.Pattern CONDIMENT = java.util.regex.Pattern.compile(
             "sauce|mayo|mayonnaise|gravy|spread|dip\\b|dressing|ketchup|lollipop|syrup cup",
