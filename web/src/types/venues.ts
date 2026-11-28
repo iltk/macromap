@@ -8,6 +8,7 @@ export interface Venue {
   name: string;
   category: VenueCategory;
   brandColor: string | null;
+  logoUrl: string | null;
   latitude: number;
   longitude: number;
   /** Raw OpenStreetMap opening_hours; null when unknown. */

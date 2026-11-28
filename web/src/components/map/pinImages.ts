@@ -9,6 +9,7 @@ const H = 42;
 export interface PinBrand {
   color: string;
   initials: string;
+  logoUrl?: string | null;
 }
 
 /**
@@ -16,7 +17,7 @@ export interface PinBrand {
  * works inside MapLibre's `styleimagemissing` handler, which also fires after a style switch.
  * Image ids: `pin-<slug>` and `pin-<slug>-selected`.
  */
-function drawPin(brand: PinBrand, selectedColor: string | null): ImageData | null {
+function drawPin(brand: PinBrand, selectedColor: string | null, logo?: HTMLImageElement): ImageData | null {
   const color = selectedColor ?? brand.color;
   const canvas = document.createElement("canvas");
   canvas.width = W * PIXEL_RATIO;
@@ -40,6 +41,17 @@ function drawPin(brand: PinBrand, selectedColor: string | null): ImageData | nul
   ctx.fillStyle = "#ffffff";
   ctx.fill();
 
+  if (logo) {
+    // logo clipped into the white circle
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(16, 15, 9, 0, Math.PI * 2);
+    ctx.clip();
+    ctx.drawImage(logo, 7, 6, 18, 18);
+    ctx.restore();
+    return ctx.getImageData(0, 0, canvas.width, canvas.height);
+  }
+
   const text = brand.initials;
   const size = text.length >= 3 ? 7.5 : text.length === 2 ? 9 : 11;
   ctx.font = `800 ${size}px Roboto, "Helvetica Neue", Arial, sans-serif`;
@@ -52,6 +64,21 @@ function drawPin(brand: PinBrand, selectedColor: string | null): ImageData | nul
 }
 
 const registered = new WeakSet<MaplibreMap>();
+const logos = new Map<string, Promise<HTMLImageElement>>();
+
+function loadLogo(url: string): Promise<HTMLImageElement> {
+  let p = logos.get(url);
+  if (!p) {
+    p = new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = reject;
+      img.src = url;
+    });
+    logos.set(url, p);
+  }
+  return p;
+}
 const FALLBACK: PinBrand = { color: "#5f6368", initials: "•" };
 
 // Safe to call more than once. Call before the style loads so no pin is requested too early.
@@ -65,7 +92,18 @@ export function registerPinImages(
   map.on("styleimagemissing", (e: { id: string }) => {
     const m = /^pin-(.+?)(-selected)?$/.exec(e.id);
     if (!m || map.hasImage(e.id)) return;
-    const img = drawPin(brandFor(m[1]) ?? FALLBACK, m[2] ? selectedColor() : null);
+    const brand = brandFor(m[1]) ?? FALLBACK;
+    const selected = m[2] ? selectedColor() : null;
+    // initials right away (the handler must add the image synchronously), the logo once it loads
+    const img = drawPin(brand, selected);
     if (img) map.addImage(e.id, img, { pixelRatio: PIXEL_RATIO });
+    if (brand.logoUrl) {
+      loadLogo(brand.logoUrl)
+        .then((logo) => {
+          const withLogo = drawPin(brand, selected, logo);
+          if (withLogo && map.hasImage(e.id)) map.updateImage(e.id, withLogo);
+        })
+        .catch(() => {});
+    }
   });
 }

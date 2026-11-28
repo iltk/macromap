@@ -43,7 +43,7 @@ class RestaurantControllerTest {
     @Test
     void pinsReturnsAllFields() throws Exception {
         when(service.getAllPins()).thenReturn(List.of(new RestaurantPin(
-                LOC_ID, 1L, "aw", "A&W", "restaurant", "#e36b0a", new BigDecimal("43.648832"), new BigDecimal("-79.372345"), "24/7")));
+                LOC_ID, 1L, "aw", "A&W", "restaurant", "#e36b0a", "/logos/aw.png", new BigDecimal("43.648832"), new BigDecimal("-79.372345"), "24/7")));
 
         mvc.perform(get("/api/restaurants/pins"))
                 .andExpect(status().isOk())

@@ -97,7 +97,7 @@ export function NearbyList({
                 onClick={() => onPick(venue.locationId, pick?.id ?? null)}
                 className="flex min-w-0 flex-1 gap-3 py-3 pl-4 text-left"
               >
-                <RestaurantLogo name={venue.name} brandColor={venue.brandColor} category={venue.category} size="sm" />
+                <RestaurantLogo name={venue.name} brandColor={venue.brandColor} category={venue.category} logoUrl={venue.logoUrl} size="sm" />
                 <span className="min-w-0 flex-1">
                   <span className="flex items-baseline justify-between gap-2">
                     <span className="truncate text-sm font-semibold text-gray-900">{venue.name}</span>

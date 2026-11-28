@@ -86,7 +86,7 @@ export function MapContainer({
   useEffect(() => {
     for (const v of venues) {
       if (!brands.current.has(v.slug)) {
-        brands.current.set(v.slug, { color: brandColorFor(v.brandColor, v.category), initials: initialsFor(v.name) });
+        brands.current.set(v.slug, { color: brandColorFor(v.brandColor, v.category), initials: initialsFor(v.name), logoUrl: v.logoUrl });
       }
     }
   }, [venues]);

@@ -11,6 +11,7 @@ public record RestaurantPin(
         String name,
         String category,
         String brandColor,
+        String logoUrl,
         BigDecimal latitude,
         BigDecimal longitude,
         /* raw OpenStreetMap opening_hours, null when unknown */
