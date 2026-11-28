@@ -8,8 +8,8 @@ import ca.macromap.api.dto.SuggestionResponse.NearbyLocation;
 import ca.macromap.api.dto.SuggestionResponse.RestaurantRef;
 import ca.macromap.api.entity.MenuItem;
 import ca.macromap.api.entity.Restaurant;
-import ca.macromap.api.entity.RestaurantLocation;
 import ca.macromap.api.repository.MenuItemRepository;
+import ca.macromap.api.repository.NearbyLocationRow;
 import ca.macromap.api.repository.RestaurantLocRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -131,28 +131,15 @@ public class SuggestionService {
     private record ScoredPair(List<MenuItem> items, double calories, double score, int first, int second) {
     }
 
-    /** Nearest few locations of each chain within the radius, keyed by restaurant id. */
+    /** Nearest few locations of each chain within the radius, keyed by restaurant id (one PostGIS query). */
     private Map<Long, List<NearbyLocation>> nearbyByChain(SuggestionQuery q) {
         Map<Long, List<NearbyLocation>> out = new HashMap<>();
-        for (RestaurantLocation l : locations.findAllWithRestaurant()) {
-            int d = (int) Math.round(haversineMeters(q.lat(), q.lng(), l.getLatitude().doubleValue(), l.getLongitude().doubleValue()));
-            if (d > q.radiusKm() * 1000) continue;
-            out.computeIfAbsent(l.getRestaurant().getId(), k -> new ArrayList<>())
-                    .add(new NearbyLocation(l.getId(), l.getAddress(), l.getLatitude(), l.getLongitude(), d, l.getOpeningHours()));
+        for (NearbyLocationRow l : locations.findNearestPerChain(q.lat(), q.lng(), q.radiusKm() * 1000, LOCATIONS_PER_CHAIN)) {
+            out.computeIfAbsent(l.getRestaurantId(), k -> new ArrayList<>())
+                    .add(new NearbyLocation(l.getId(), l.getAddress(), l.getLatitude(), l.getLongitude(),
+                            (int) Math.round(l.getDistanceMeters()), l.getOpeningHours()));
         }
-        out.replaceAll((k, list) -> list.stream()
-                .sorted(Comparator.comparingInt(NearbyLocation::distanceMeters))
-                .limit(LOCATIONS_PER_CHAIN).toList());
         return out;
-    }
-
-    static double haversineMeters(double lat1, double lng1, double lat2, double lng2) {
-        double R = 6_371_000;
-        double dLat = Math.toRadians(lat2 - lat1);
-        double dLng = Math.toRadians(lng2 - lng1);
-        double h = Math.pow(Math.sin(dLat / 2), 2)
-                + Math.cos(Math.toRadians(lat1)) * Math.cos(Math.toRadians(lat2)) * Math.pow(Math.sin(dLng / 2), 2);
-        return 2 * R * Math.asin(Math.sqrt(h));
     }
 
     private static int distance(List<NearbyLocation> locs) {

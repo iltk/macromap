@@ -28,4 +28,23 @@ public interface RestaurantLocRepository extends JpaRepository<RestaurantLocatio
 
     @Query("SELECT rl FROM RestaurantLocation rl JOIN FETCH rl.restaurant")
     List<RestaurantLocation> findAllWithRestaurant();
+
+    /**
+     * The nearest {@code perChain} locations of each chain within {@code meters} of the point, closest first.
+     * ST_DWithin uses the GiST index on geog; distances are on a sphere, like the old haversine code.
+     */
+    @Query(value = """
+        SELECT id, restaurant_id AS restaurantId, address, latitude, longitude,
+               distance AS distanceMeters, opening_hours AS openingHours
+        FROM (
+            SELECT l.*, ST_Distance(l.geog, p.g, false) AS distance,
+                   row_number() OVER (PARTITION BY l.restaurant_id ORDER BY ST_Distance(l.geog, p.g, false)) AS rn
+            FROM restaurant_locations l,
+                 (SELECT ST_SetSRID(ST_MakePoint(:lng, :lat), 4326)::geography AS g) p
+            WHERE ST_DWithin(l.geog, p.g, :meters, false)
+        ) ranked
+        WHERE rn <= :perChain
+        ORDER BY restaurant_id, distance
+        """, nativeQuery = true)
+    List<NearbyLocationRow> findNearestPerChain(double lat, double lng, double meters, int perChain);
 }
